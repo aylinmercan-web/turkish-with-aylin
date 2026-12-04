@@ -7,6 +7,111 @@ export const categories = [
 
 const posts = [
   {
+    slug: 'kadin-erkek-esitligi',
+    seoTitle: 'Gender Equality – B2 Turkish Reading',
+    category: 'readings',
+    date: '2026-12-04',
+    level: 'B2',
+    minutes: 6,
+    title: 'Kadın Erkek Eşitliği: 300 Yıl Beklemek Zorunda mıyız?',
+    titleEn: 'Gender Equality: Do We Have to Wait 300 Years?',
+    summaryTr: 'Pembe ve mavi oyuncaklardan “erkek adam ağlamaz” sözüne, meclisten iş hayatına: Kadın erkek eşitliği neden bu kadar yavaş ilerliyor?',
+    summary: 'From pink and blue toys to “real men don’t cry”, from parliament to the workplace: why is gender equality moving so slowly? A B2 Turkish reading with a video, key words and discussion questions.',
+    blocks: [
+      {
+        p: {
+          tr: 'Türkiye’de kadınlar 1934’te milletvekili seçme ve seçilme hakkı kazandı. Bu, Fransa’dan on yıl, İtalya’dan on iki yıl önceydi. Ertesi yıl mecliste 18 kadın milletvekili vardı. Peki aradan neredeyse yüz yıl geçtikten sonra, dünyada ve Türkiye’de kadın erkek eşitliği ne durumda?',
+          en: 'In Turkey, women gained the right to vote and stand in parliamentary elections in 1934. That was ten years before France and twelve years before Italy. The following year there were 18 women MPs in parliament. So, almost a hundred years later, where does gender equality stand in the world and in Turkey?',
+        },
+      },
+      { h: { tr: '“Yerimizde Sayıyoruz”', en: '“We Are Running on the Spot”' } },
+      {
+        p: {
+          tr: 'Birleşmiş Milletler Genel Sekreteri Antonio Guterres 2023’te çok çarpıcı bir uyarı yaptı: Bu hızla gidersek, toplumsal cinsiyet eşitliğine ulaşmak neredeyse 300 yıl sürecek. Guterres’e göre anne sağlığı ve kadınların eğitime erişimi gibi konularda ilerleme kaydedilmiyor, aksine dünya “yerinde sayıyor”. 2030 için koyulan hedefler ise “raydan çıkmış” durumda.',
+          en: 'In 2023, UN Secretary-General António Guterres made a striking warning: at the rate we are going, it will take almost 300 years to achieve gender equality. According to Guterres, no progress is being made on issues such as maternal health and women’s access to education; on the contrary, the world is “running on the spot”. The goals set for 2030 have “gone off the rails”.',
+        },
+      },
+      {
+        p: {
+          tr: 'Rakamlar da bu uyarıyı destekliyor. Dünyadaki milletvekillerinin yalnızca dörtte biri kadın. Okuma yazma bilmeyen yetişkinlerin yaklaşık üçte ikisi kadın. Türkiye’de ise bugün mecliste her beş milletvekilinden yalnızca biri kadın. 1935’te 18 olan kadın milletvekili sayısı artmış olsa da, nüfusun yarısını oluşturan kadınlar karar verilen masalarda hâlâ azınlıkta.',
+          en: 'The numbers support this warning. Only a quarter of the world’s members of parliament are women. About two thirds of adults who cannot read or write are women. In Turkey today, only one in five members of parliament is a woman. Although the number of women MPs has grown since the 18 of 1935, women, who make up half the population, are still a minority at the tables where decisions are made.',
+        },
+      },
+      { h: { tr: 'Her Şey Oyuncaklarla Başlıyor', en: 'It All Starts With Toys' } },
+      {
+        p: {
+          tr: 'Uzmanlara göre cinsiyet ayrımcılığı çok erken yaşta, hatta bebeklikte başlıyor. Kız bebeklere pembe, erkek bebeklere mavi kıyafetler alınıyor. Oyuncak mağazalarında bebekler ve mutfak setleri “kız” reyonunda, arabalar, bloklar ve bilim setleri ise “erkek” reyonunda duruyor. Bu ayrım masum görünse de çocuklara farkında olmadan bir mesaj veriyor: Kızlar evle ve bakımla, erkekler ise teknikle ve keşifle ilgilenmeli.',
+          en: 'According to experts, gender discrimination starts at a very early age, even in infancy. Baby girls are bought pink clothes, baby boys blue. In toy shops, dolls and kitchen sets stand in the “girls” aisle, while cars, building blocks and science kits are in the “boys” aisle. This division may look innocent, but it sends children a message without them noticing: girls should be interested in the home and in caring for others, boys in technology and discovery.',
+        },
+      },
+      {
+        p: {
+          tr: 'Bu yüzden birçok eğitimci, çocukların cinsiyetlerine bakılmaksızın her türlü oyuncakla oynamaya teşvik edilmesi gerektiğini söylüyor. Bebekle oynayan bir erkek çocuk empati öğreniyor, blokla kule yapan bir kız çocuk ise mühendis olmayı hayal edebiliyor.',
+          en: 'That is why many educators say children should be encouraged to play with all kinds of toys, regardless of their gender. A boy who plays with a doll learns empathy, and a girl who builds a tower with blocks can dream of becoming an engineer.',
+        },
+      },
+      { h: { tr: 'Günlük Dildeki Kalıp Yargılar', en: 'Stereotypes in Everyday Language' } },
+      {
+        p: {
+          tr: '“Erkek adam ağlamaz.” “Kadınlar futboldan ne anlar?” “Kız gibi koşuyorsun!” Bu cümleleri hepimiz bir yerlerde duymuşuzdur. Şaka gibi söylense de bu kalıp yargılar hem kadınlara hem de erkeklere zarar veriyor. Duygularını göstermesi ayıp sayılan erkekler, yardım istemekte zorlanıyor. Bir alanda “başarısız olması beklenen” kadınlar ise o alana girmekten çekinebiliyor.',
+          en: '“Real men don’t cry.” “What do women know about football?” “You run like a girl!” We have all heard these sentences somewhere. Even if they are said as a joke, these stereotypes harm both women and men. Men for whom showing their feelings is considered shameful find it hard to ask for help. And women who are “expected to fail” in a field may hesitate to enter it.',
+        },
+      },
+      {
+        video: {
+          id: 'YwfCKCOFUnc',
+          title: 'Günlük hayatta cinsiyetçilik',
+          caption: 'Günlük hayatta cinsiyetçilik üzerine kısa bir skeç · A short sketch about sexism in everyday life. Video: YouTube',
+        },
+      },
+      { h: { tr: 'Çözüm Nerede?', en: 'Where Is the Solution?' } },
+      {
+        p: {
+          tr: 'Uzmanların önerileri genellikle üç başlıkta toplanıyor: eğitim, bilinçlendirme ve görünürlük. Kız çocuklarının okula gitmesi, kadınların iş hayatında ve yönetimde daha fazla yer alması ve başarılı kadınların rol model olarak daha çok görülmesi gerekiyor. Bazı ülkeler meclislerde ve şirket yönetimlerinde kadınlar için kota uyguluyor. Bu konu ise kendi içinde tartışmalı: Kimine göre kota adaleti hızlandırıyor, kimine göre ise asıl önemli olan liyakat.',
+          en: 'Experts’ suggestions usually fall under three headings: education, awareness and visibility. Girls need to go to school, women need to play a bigger role in working life and management, and successful women need to be seen more as role models. Some countries apply quotas for women in parliament and on company boards. This issue is itself controversial: for some, quotas speed up fairness; for others, what really matters is merit.',
+        },
+      },
+      {
+        p: {
+          tr: 'Guterres’in de dediği gibi, cinsiyete dayalı ayrımcılık yalnızca kadınlara değil herkese zarar veriyor. Belki de 300 yılı beklemek zorunda değiliz; değişim, evde çocuğumuza aldığımız oyuncakla ve ağzımızdan çıkan küçük bir cümleyle başlayabilir.',
+          en: 'As Guterres said, gender-based discrimination harms not only women but everyone. Perhaps we don’t have to wait 300 years; change can start with the toy we buy our child and with a small sentence that comes out of our mouth.',
+        },
+      },
+      { h: { tr: 'Tartışalım', en: 'Let’s Discuss' } },
+      {
+        p: {
+          tr: '1. Sizin ülkenizde “erkek işi” ya da “kadın işi” diye görülen meslekler var mı? 2. Çocukken hangi oyuncaklarla oynardınız? Size bu konuda bir şey söylenir miydi? 3. Kadınlar için kota uygulamasını doğru buluyor musunuz? Neden?',
+          en: '1. In your country, are there professions seen as “men’s work” or “women’s work”? 2. What toys did you play with as a child? Did anyone ever say anything to you about it? 3. Do you think quotas for women are a good idea? Why?',
+        },
+      },
+    ],
+    glossary: [
+      ['eşitlik', 'equality'],
+      ['toplumsal cinsiyet', 'gender'],
+      ['seçme ve seçilme hakkı', 'the right to vote and stand for election'],
+      ['milletvekili', 'member of parliament'],
+      ['çarpıcı', 'striking'],
+      ['bu hızla gidersek', 'at the rate we are going'],
+      ['yerinde saymak', 'to make no progress, to run on the spot'],
+      ['raydan çıkmak', 'to go off the rails'],
+      ['erişim', 'access'],
+      ['azınlık', 'minority'],
+      ['ayrımcılık', 'discrimination'],
+      ['reyon', '(shop) aisle, section'],
+      ['teşvik etmek', 'to encourage'],
+      ['kalıp yargı', 'stereotype'],
+      ['ayıp sayılmak', 'to be considered shameful'],
+      ['çekinmek', 'to hesitate, to shy away'],
+      ['bilinçlendirme', 'raising awareness'],
+      ['liyakat', 'merit'],
+      ['cinsiyete dayalı', 'gender-based'],
+    ],
+    note: {
+      tr: '“Yerinde saymak” deyimi, askerlikteki “yerinde say!” komutundan gelir: Askerler adım atar ama hiç ilerlemez. Günlük dilde, çok çaba harcanıp ilerleme kaydedilemeyen durumlar için kullanılır: “Üç aydır bu projede yerimizde sayıyoruz.”',
+      en: 'The idiom “yerinde saymak” comes from the military command “mark time!”: soldiers march but don’t move forward. In everyday language it is used for situations where a lot of effort is made but no progress: “We’ve been running on the spot with this project for three months.”',
+    },
+  },
+  {
     slug: 'yapay-zeka-dunyayi-degistirecek-mi',
     seoTitle: 'Artificial Intelligence – B2 Turkish Reading',
     category: 'readings',
