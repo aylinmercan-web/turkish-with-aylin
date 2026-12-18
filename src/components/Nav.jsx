@@ -9,6 +9,7 @@ const links = [
   { href: '/#book', label: 'My Books' },
   { href: '/#conjugation', label: 'Practice' },
   { href: '/blog', label: 'Blog' },
+  { href: '/membership', label: 'Membership' },
   { href: '/#booking', label: 'Book a Lesson' },
 ]
 
@@ -26,7 +27,9 @@ export default function Nav() {
   }
 
   const linkStyle = (href) => {
-    const active = href === '/blog' && path.startsWith('/blog')
+    const active = (href === '/blog' && path.startsWith('/blog')) || (href === '/membership' && path === '/membership')
+    if (href === '/membership' && !active)
+      return 'rounded-full bg-yellow-300 px-3.5 py-2 text-sm font-bold text-gray-900 shadow-sm hover:bg-yellow-200 transition-colors'
     return active
       ? 'rounded-full bg-white px-3.5 py-2 text-sm font-semibold text-teal-700 shadow-sm hover:bg-amber-50 transition-colors'
       : 'rounded-full border border-white/30 bg-white/10 px-3.5 py-2 text-sm font-medium text-white hover:bg-white hover:text-teal-700 hover:border-white transition-colors'
