@@ -93,7 +93,20 @@ function Block({ block, showAll }) {
     )
   }
 
-  if (block.source) {
+  if (block.guide) {
+    return (
+      <a href={block.guide.link} className="my-8 flex items-center gap-4 rounded-2xl border border-line bg-card p-5 hover:border-brand transition-colors">
+        <span className="text-3xl">📘</span>
+        <span className="flex-1">
+          <span className="block font-bold text-ink">{block.guide.title}</span>
+          <span className="block text-sm text-muted">{block.guide.text}</span>
+        </span>
+        <span className="hidden sm:inline-flex rounded-full bg-brand px-4 py-2 text-sm font-semibold text-white">{block.guide.button}</span>
+      </a>
+    )
+  }
+
+    if (block.source) {
     return (
       <p className="mt-6 text-sm text-muted">
         <a href={block.source.url} target="_blank" rel="noopener noreferrer" className="hover:underline">

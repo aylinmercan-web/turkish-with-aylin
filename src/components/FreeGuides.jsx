@@ -1,0 +1,125 @@
+import { useState } from 'react'
+import expatsCover from '../assets/guide-expats-cover.jpg'
+import { sendForm } from '../api/axiosInstance'
+
+const guides = [
+  {
+    id: 'expats',
+    title: 'Survival Turkish for Expats',
+    level: 'A1',
+    pages: '21 pages',
+    cover: expatsCover,
+    file: '/guides/survival-turkish-for-expats.pdf',
+    text: '78 everyday phrases for life in Turkey: neighbours, the pazar, deliveries, paperwork, the pharmacy and getting around. With short conversations and culture notes.',
+  },
+]
+
+const validEmail = (email) => /^\S+@\S+\.\S+$/.test(email)
+
+function GuideCard({ guide }) {
+  const [email, setEmail] = useState('')
+  const [news, setNews] = useState(false)
+  const [status, setStatus] = useState('idle')
+
+  const download = () => {
+    const a = document.createElement('a')
+    a.href = guide.file
+    a.download = ''
+    document.body.appendChild(a)
+    a.click()
+    a.remove()
+  }
+
+  const handleSubmit = async (e) => {
+    e.preventDefault()
+    if (!validEmail(email)) {
+      setStatus('invalid')
+      return
+    }
+    setStatus('sending')
+    try {
+      await sendForm(`Free guide: ${guide.title}`, {
+        email,
+        Guide: guide.title,
+        Newsletter: news ? 'Yes' : 'No',
+      })
+    } catch {
+      setStatus('idle')
+    }
+    download()
+    setStatus('done')
+  }
+
+  return (
+    <div className="bg-card rounded-2xl border border-line p-6 md:p-8 shadow-sm md:flex md:gap-8 md:items-center">
+      <img
+        src={guide.cover}
+        alt={`${guide.title} cover`}
+        loading="lazy"
+        className="w-40 md:w-48 mx-auto md:mx-0 rounded-lg shadow-lg flex-shrink-0 mb-6 md:mb-0"
+      />
+      <div className="flex-1">
+        <p className="text-xs font-bold uppercase tracking-wider text-brand mb-1">
+          Free PDF · {guide.level} · {guide.pages}
+        </p>
+        <h3 className="text-xl md:text-2xl font-bold text-ink mb-2">{guide.title}</h3>
+        <p className="text-sm text-muted mb-5">{guide.text}</p>
+
+        {status === 'done' ? (
+          <p className="text-sm text-green-700 dark:text-green-400">
+            Thank you! Your download has started. If it didn't,{' '}
+            <a href={guide.file} download className="font-semibold underline">
+              click here
+            </a>
+            .
+          </p>
+        ) : (
+          <form onSubmit={handleSubmit} noValidate className="max-w-md">
+            <div className="flex flex-col sm:flex-row gap-2">
+              <input
+                type="email"
+                value={email}
+                onChange={(e) => {
+                  setEmail(e.target.value)
+                  setStatus('idle')
+                }}
+                placeholder="you@example.com"
+                aria-label="Email"
+                className="field-input"
+              />
+              <button type="submit" disabled={status === 'sending'} className="btn-primary whitespace-nowrap disabled:opacity-60">
+                Get the free PDF
+              </button>
+            </div>
+            {status === 'invalid' && <p className="field-error">Please enter a valid email address.</p>}
+            <label className="mt-3 flex gap-2 items-start text-xs text-muted cursor-pointer">
+              <input type="checkbox" checked={news} onChange={(e) => setNews(e.target.checked)} className="mt-0.5 accent-teal-700" />
+              <span>
+                Yes, email me when there is a new blog post or a new free guide. No spam, and you can unsubscribe at any
+                time.
+              </span>
+            </label>
+          </form>
+        )}
+      </div>
+    </div>
+  )
+}
+
+export default function FreeGuides() {
+  return (
+    <section id="guides" className="px-6 py-16 md:py-20">
+      <div className="max-w-4xl mx-auto">
+        <h2 className="text-2xl md:text-3xl font-bold text-ink mb-2 text-center">Free Guides</h2>
+        <p className="text-muted mb-10 text-center max-w-xl mx-auto">
+          Practical Turkish you can use today. Enter your email and the PDF is yours.
+        </p>
+        <div className="space-y-6">
+          {guides.map((g) => (
+            <GuideCard key={g.id} guide={g} />
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}

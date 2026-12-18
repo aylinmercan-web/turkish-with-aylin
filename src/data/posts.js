@@ -173,6 +173,14 @@ const posts = [
         t: 'You don’t need to learn all 25 phrases at once. Start with “Kolay gelsin” and “Bu ne kadar?” this week, and use them every day. You will be surprised how warmly people react. When you want to go further, practise these situations with the flashcard game on this site, or let’s practise them together in a lesson.',
       },
       {
+        guide: {
+          title: 'Free PDF: Survival Turkish for Expats',
+          text: '78 everyday phrases with short conversations and culture notes, ready to print or keep on your phone.',
+          button: 'Get it free',
+          link: '/#guides',
+        },
+      },
+      {
         cta: {
           tr: 'Türkiye’deki hayatınızı Türkçe yaşayın!',
           en: 'Live your life in Turkey in Turkish! Lessons for expats, focused on the real situations you face every day.',
