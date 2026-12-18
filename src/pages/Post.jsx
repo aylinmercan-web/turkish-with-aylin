@@ -28,6 +28,22 @@ function Paragraph({ block, showAll }) {
 }
 
 function Block({ block, showAll }) {
+  if (block.t) {
+    return (
+      <p lang="en" className="py-3 text-lg leading-relaxed text-ink">
+        {block.t}
+      </p>
+    )
+  }
+
+  if (block.h2) {
+    return (
+      <h2 lang="en" className="mt-8 mb-1 text-xl font-bold text-ink">
+        {block.h2}
+      </h2>
+    )
+  }
+
   if (block.h) {
     return (
       <h2 className="mt-8 mb-1">
@@ -152,11 +168,12 @@ export default function Post({ slug }) {
           <div className="mt-6 mb-3">
             <PostMeta post={post} long />
           </div>
-          <h1 lang="tr" className="text-3xl md:text-4xl font-extrabold text-ink">
+          <h1 lang={post.lang || 'tr'} className="text-3xl md:text-4xl font-extrabold text-ink">
             {post.title}
           </h1>
-          <p className="text-lg text-muted mt-1 mb-6">{post.titleEn}</p>
+          <p lang={post.lang === 'en' ? 'tr' : 'en'} className="text-lg text-muted mt-1 mb-6">{post.titleEn}</p>
 
+          {post.lang !== 'en' && (
           <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-mint border border-line px-4 py-3 mb-4">
             <p className="text-sm text-ink">
               <span lang="tr" className="font-semibold">
@@ -172,6 +189,7 @@ export default function Post({ slug }) {
               {showAll ? 'Hide all translations' : 'Show all translations'}
             </button>
           </div>
+          )}
 
           <div>
             {post.blocks.map((b, i) => (

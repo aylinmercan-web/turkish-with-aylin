@@ -7,6 +7,186 @@ export const categories = [
 
 const posts = [
   {
+    slug: 'is-turkish-hard-to-learn',
+    lang: 'en',
+    seoTitle: 'Is Turkish Hard to Learn? An Honest Answer from a Turkish Teacher',
+    category: 'learning',
+    date: '2026-12-18',
+    minutes: 6,
+    title: 'Is Turkish Hard to Learn?',
+    titleEn: 'Türkçe öğrenmek zor mu?',
+    summaryTr: 'An honest answer from a Turkish teacher: what makes Turkish easier than you think, what really takes time, and how long it takes to get there.',
+    summary: 'Is Turkish hard for English speakers? An honest answer from a Turkish teacher: what makes Turkish easier than you think, what really takes time, how long it takes and how to start.',
+    blocks: [
+      {
+        t: 'I have been teaching Turkish to learners from all over the world since 2016, and almost every new student asks me the same question in the first lesson: “Is Turkish hard?” My honest answer is: some parts are much easier than you think, and some parts really do take time. Here is what to expect.',
+      },
+      { h2: 'What makes Turkish easier than you think' },
+      {
+        t: 'You read it the way you write it. Turkish has used the Latin alphabet since 1928, and every letter has one sound. Once you learn the alphabet, which takes a day or two, you can read any word out loud correctly, even if you don’t know what it means. No silent letters, no surprises.',
+      },
+      {
+        t: 'There is no grammatical gender. You don’t need to remember whether a table is masculine or feminine. Even “he”, “she” and “it” are the same word in Turkish: o.',
+      },
+      {
+        t: 'The grammar is very regular. Turkish has almost no irregular verbs. Once you learn how a tense works, it works the same way for nearly every verb. Compare that with English, where you have to memorise go, went, gone and hundreds more.',
+      },
+      {
+        t: 'Words are built like Lego. Turkish adds small pieces called suffixes to the end of a word, and each piece has one job. Once you know the pieces, you can understand and build long words yourself:',
+      },
+      {
+        examples: [
+          { tr: 'ev', en: 'house' },
+          { tr: 'evler', en: 'houses' },
+          { tr: 'evlerim', en: 'my houses' },
+          { tr: 'evlerimde', en: 'in my houses' },
+          { tr: 'evlerimdeyiz', en: 'we are in my houses' },
+        ],
+      },
+      { h2: 'What really takes time' },
+      {
+        t: 'The word order is different. English says “I drink tea”. Turkish says “I tea drink”: Ben çay içiyorum. The verb usually comes at the end of the sentence. At first you have to wait for the end of a sentence to understand what is happening, but your brain gets used to it surprisingly quickly.',
+      },
+      {
+        t: 'Vowel harmony. Many suffixes change their vowel to match the word they join. That is why it is evde (in the house) but okulda (at school). It sounds complicated, but it follows a few simple rules, and after some practice you start to hear what sounds right.',
+      },
+      {
+        t: 'The vocabulary is new. Turkish is not related to English, so most words won’t look familiar. There are some gifts, though: otobüs, taksi, televizyon, kuaför and many others come from French or English. But you will need regular vocabulary practice, especially at the beginning.',
+      },
+      {
+        t: 'Cases. Turkish uses endings where English uses prepositions: Okula gidiyorum (I’m going to school), Okuldan geliyorum (I’m coming from school). Each verb takes a certain case, and this is the part my students ask me about most often. That is actually why I wrote a whole book about it, Hangi Durum Eki?',
+      },
+      {
+        tip: {
+          tr: 'Uzun kelimelerden korkmayın! Her parçanın bir görevi var.',
+          en: 'Don’t be afraid of long words! Every piece has one job. Learn the pieces, not the long words.',
+        },
+      },
+      { h2: 'So how long does it take?' },
+      {
+        t: 'The US Foreign Service Institute puts Turkish in the same group as Russian and Hindi: it estimates about 44 weeks of full-time study for an English speaker to reach professional level. But you don’t need professional level to enjoy Turkish. With two or three lessons a week and some practice in between, most of my students can handle everyday situations like shopping, ordering food and chatting with neighbours within a few months.',
+      },
+      { h2: 'How to start' },
+      {
+        t: 'Learn the alphabet and the sounds first. Then learn the most common suffixes as patterns, not as rules. Read easy texts at your level and listen to them at the same time. And speak from the first week, even if you only know ten words. Turkish people are famously happy when a foreigner tries to speak their language, and every “Merhaba!” will be rewarded with a big smile.',
+      },
+      {
+        t: 'You can start right here: on this site you will find free graded readings from A1 to B2, a conjugation practice and a flashcard game with everyday Turkish phrases.',
+      },
+      {
+        cta: {
+          tr: 'Türkçeye birlikte başlayalım mı?',
+          en: 'Shall we start Turkish together? Tell me your level and your goals, and we’ll plan your first lesson.',
+          button: 'Write to me on WhatsApp',
+          message: 'Merhaba Aylin! I read your post “Is Turkish Hard to Learn?” and I would like to start learning Turkish.',
+        },
+      },
+    ],
+    note: {
+      tr: 'Türkçede “Afyonkarahisarlılaştıramadıklarımızdanmışsınız” gibi çok uzun bir kelime var. Ama merak etmeyin, günlük hayatta kimse böyle konuşmuyor!',
+      en: 'There is a famous, very long Turkish word: “Afyonkarahisarlılaştıramadıklarımızdanmışsınız” (roughly: “you seem to be one of those we couldn’t make into a person from Afyonkarahisar”). Don’t worry, nobody talks like this in real life!',
+    },
+  },
+  {
+    slug: 'turkish-phrases-for-expats',
+    lang: 'en',
+    seoTitle: '25 Turkish Phrases Every Expat in Turkey Needs',
+    category: 'words',
+    date: '2026-12-18',
+    level: 'A1',
+    minutes: 5,
+    title: 'Living in Turkey? 25 Turkish Phrases Every Expat Needs',
+    titleEn: 'Türkiye’de mi yaşıyorsunuz? 25 temel cümle',
+    summaryTr: 'From your neighbours to the market, the post office and the pharmacy: 25 Turkish phrases that make everyday life in Turkey much easier.',
+    summary: 'Living in Turkey or moving there soon? 25 everyday Turkish phrases for expats: neighbours, the market, official offices, deliveries, the pharmacy and emergencies, with English translations.',
+    blocks: [
+      {
+        t: 'English will get you far in the tourist areas of Turkey. But once you live here, you deal with neighbours, the building manager, the market, the cargo company and the pharmacy, and that is where a few Turkish phrases make life much easier. Here are the 25 phrases my expat students find most useful.',
+      },
+      { h2: '1. Everyday courtesy' },
+      {
+        t: 'Turkish has a special phrase for almost every situation. Using them is the quickest way to make people smile.',
+      },
+      {
+        examples: [
+          { tr: 'Kolay gelsin!', en: 'May it be easy! (to anyone who is working: a shopkeeper, a cleaner, a builder)' },
+          { tr: 'Afiyet olsun!', en: 'Enjoy your meal!' },
+          { tr: 'Geçmiş olsun!', en: 'Get well soon! (also when something bad has happened)' },
+          { tr: 'Elinize sağlık!', en: 'Thank you for the food! (literally: health to your hands)' },
+          { tr: 'Hayırlı olsun!', en: 'Congratulations! (on a new home, car or job)' },
+        ],
+      },
+      { h2: '2. At home and with neighbours' },
+      {
+        examples: [
+          { tr: 'Merhaba, ben yeni komşunuzum.', en: 'Hello, I’m your new neighbour.' },
+          { tr: 'Aidat ne kadar?', en: 'How much is the monthly building fee?' },
+          { tr: 'Sular kesik mi?', en: 'Is the water cut off?' },
+          { tr: 'Elektrikler ne zaman gelecek?', en: 'When will the electricity come back?' },
+          { tr: 'Çöpler ne zaman toplanıyor?', en: 'When is the rubbish collected?' },
+        ],
+      },
+      {
+        tip: {
+          tr: 'Yeni taşındınız mı? Komşularınıza küçük bir tatlı götürün.',
+          en: 'Just moved in? Take a small box of sweets to your neighbours. In Turkey, good relations with neighbours matter a lot, and this small gesture opens many doors.',
+        },
+      },
+      { h2: '3. At the market and in shops' },
+      {
+        examples: [
+          { tr: 'Bu ne kadar?', en: 'How much is this?' },
+          { tr: 'Bir kilo domates, lütfen.', en: 'A kilo of tomatoes, please.' },
+          { tr: 'Biraz indirim yapar mısınız?', en: 'Could you give me a small discount?' },
+          { tr: 'Poşet istemiyorum, teşekkürler.', en: 'I don’t need a bag, thanks.' },
+          { tr: 'Kartla ödeyebilir miyim?', en: 'Can I pay by card?' },
+        ],
+      },
+      { h2: '4. Offices, bills and deliveries' },
+      {
+        examples: [
+          { tr: 'Randevu almak istiyorum.', en: 'I’d like to make an appointment.' },
+          { tr: 'İkamet izni için geldim.', en: 'I’m here about my residence permit.' },
+          { tr: 'Faturayı nereden ödeyebilirim?', en: 'Where can I pay the bill?' },
+          { tr: 'Kargom hâlâ gelmedi.', en: 'My parcel still hasn’t arrived.' },
+          { tr: 'Burada İngilizce bilen biri var mı?', en: 'Is there anyone here who speaks English?' },
+        ],
+      },
+      { h2: '5. Health and emergencies' },
+      {
+        examples: [
+          { tr: 'En yakın eczane nerede?', en: 'Where is the nearest pharmacy?' },
+          { tr: 'Nöbetçi eczane hangisi?', en: 'Which pharmacy is on duty tonight?' },
+          { tr: 'Doktora gitmem lazım.', en: 'I need to see a doctor.' },
+          { tr: 'Yardım edin, lütfen!', en: 'Please help!' },
+          { tr: 'Ambulans çağırın, 112’yi arayın!', en: 'Call an ambulance, call 112!' },
+        ],
+      },
+      {
+        tip: {
+          tr: 'Nöbetçi eczane: Gece ve hafta sonu açık olan eczane.',
+          en: 'Pharmacies in Turkey take turns staying open at night and on Sundays. This is the nöbetçi eczane (pharmacy on duty). Every closed pharmacy has a list on its door showing which one is open tonight.',
+        },
+      },
+      { h2: 'Start small' },
+      {
+        t: 'You don’t need to learn all 25 phrases at once. Start with “Kolay gelsin” and “Bu ne kadar?” this week, and use them every day. You will be surprised how warmly people react. When you want to go further, practise these situations with the flashcard game on this site, or let’s practise them together in a lesson.',
+      },
+      {
+        cta: {
+          tr: 'Türkiye’deki hayatınızı Türkçe yaşayın!',
+          en: 'Live your life in Turkey in Turkish! Lessons for expats, focused on the real situations you face every day.',
+          button: 'Write to me on WhatsApp',
+          message: 'Merhaba Aylin! I live in Turkey and I read your post about phrases for expats. I would like to learn Turkish.',
+        },
+      },
+    ],
+    note: {
+      tr: '“Kolay gelsin”in İngilizcede tam bir karşılığı yok. Çalışan herkese söylenebilir ve Türkler bunu çok sever.',
+      en: '“Kolay gelsin” has no real English equivalent. You can say it to anyone who is working, from a waiter to a builder, and Turkish people love hearing it from a foreigner.',
+    },
+  },
+  {
     slug: 'kadin-erkek-esitligi',
     seoTitle: 'Gender Equality – B2 Turkish Reading',
     category: 'readings',
