@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { sendForm } from '../api/axiosInstance'
+import TrialBanner from './TrialBanner'
 
 const initialForm = { name: '', email: '', type: 'private', level: '', date: '', reason: '', message: '' }
 
@@ -61,7 +62,8 @@ export default function BookingForm() {
   }
 
   return (
-    <section id="booking" className="px-6 py-16 md:py-20">
+    <section id="booking" className="px-6 pb-16 md:pb-20">
+      <TrialBanner className="-mx-6 mb-16 md:mb-20" />
       <div className="max-w-xl mx-auto">
         <h2 className="text-2xl md:text-3xl font-bold text-ink mb-2 text-center">Book a Lesson</h2>
         <p className="text-muted mb-8 text-center">Pick a level and a date that works for you, and I'll get back to you.</p>

@@ -1,5 +1,6 @@
 import { site } from '../config'
 import WhatsAppIcon from './WhatsAppIcon'
+import TrialBanner from './TrialBanner'
 
 const features = [
   'Lessons planned around your goals',
@@ -17,7 +18,8 @@ export default function PrivateLessons() {
   }
 
   return (
-    <section id="lessons" className="px-6 py-16 md:py-20">
+    <section id="lessons" className="px-6 pb-16 md:pb-20">
+      <TrialBanner className="-mx-6 mb-16 md:mb-20" />
       <div className="max-w-4xl mx-auto">
         <h2 className="text-2xl md:text-3xl font-bold text-ink mb-2 text-center">1-to-1 Lessons</h2>
         <p className="text-muted mb-10 text-center max-w-xl mx-auto">
