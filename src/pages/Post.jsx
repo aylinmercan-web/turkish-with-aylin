@@ -80,12 +80,13 @@ function Block({ block, showAll }) {
   }
 
   if (block.cta) {
-    const href = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(block.cta.message)}`
+    const href = block.cta.link || `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(block.cta.message)}`
+    const external = !block.cta.link
     return (
       <div className="my-10 rounded-2xl border border-line bg-soft p-6 text-center">
         <p lang="tr" className="text-xl font-bold text-ink">{block.cta.tr}</p>
         <p className="mt-1 text-sm text-muted">{block.cta.en}</p>
-        <a href={href} target="_blank" rel="noopener noreferrer" className="mt-4 inline-block rounded-full bg-brand px-6 py-3 font-semibold text-white hover:opacity-90">
+        <a href={href} target={external ? '_blank' : undefined} rel={external ? 'noopener noreferrer' : undefined} className="mt-4 inline-block rounded-full bg-brand px-6 py-3 font-semibold text-white hover:opacity-90">
           {block.cta.button}
         </a>
       </div>

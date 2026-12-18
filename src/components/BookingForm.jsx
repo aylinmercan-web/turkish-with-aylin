@@ -1,14 +1,15 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { sendForm } from '../api/axiosInstance'
 
-const initialForm = { name: '', email: '', type: 'private', level: '', date: '', message: '' }
+const initialForm = { name: '', email: '', type: 'private', level: '', date: '', reason: '', message: '' }
 
 function validate(form) {
   const errors = {}
   if (form.name.trim().length < 3) errors.name = 'Name must be at least 3 characters.'
   if (!/^\S+@\S+\.\S+$/.test(form.email)) errors.email = 'Please enter a valid email address.'
   if (!form.level) errors.level = 'Please select a level.'
-  if (form.type === 'private' && !form.date) errors.date = 'Please select a date.'
+  if (form.type !== 'group' && !form.date) errors.date = 'Please select a date.'
+  if (form.type === 'trial' && form.reason.trim().length < 10) errors.reason = 'Please tell me a little about why you want to learn Turkish.'
   return errors
 }
 
@@ -16,6 +17,17 @@ export default function BookingForm() {
   const [form, setForm] = useState(initialForm)
   const [errors, setErrors] = useState({})
   const [status, setStatus] = useState('idle')
+
+  useEffect(() => {
+    const openTrial = () => {
+      if (window.location.hash !== '#trial') return
+      setForm((f) => ({ ...f, type: 'trial' }))
+      document.getElementById('booking')?.scrollIntoView({ behavior: 'smooth' })
+    }
+    openTrial()
+    window.addEventListener('hashchange', openTrial)
+    return () => window.removeEventListener('hashchange', openTrial)
+  }, [])
 
   const handleChange = (e) => {
     const { name, value } = e.target
@@ -31,12 +43,14 @@ export default function BookingForm() {
 
     setStatus('sending')
     try {
-      await sendForm(`${form.type === 'group' ? 'Group class' : 'Lesson'} request from ${form.name}`, {
+      const typeName = { private: 'Private lesson', group: 'Group class', trial: 'Free trial lesson (25 min)' }[form.type]
+      await sendForm(`${typeName} request from ${form.name}`, {
         Name: form.name,
         email: form.email,
-        'Lesson type': form.type === 'group' ? 'Group class' : 'Private lesson',
+        'Lesson type': typeName,
         Level: form.level,
         'Preferred date': form.date || '-',
+        'Why Turkish': form.reason || '-',
         Message: form.message || '-',
       })
       setStatus('success')
@@ -68,6 +82,7 @@ export default function BookingForm() {
           <div>
             <label className="field-label" htmlFor="type">Lesson Type</label>
             <select id="type" name="type" value={form.type} onChange={handleChange} className="field-input">
+              <option value="trial">Free trial lesson (25 min)</option>
               <option value="private">Private lesson</option>
               <option value="group">Group class</option>
             </select>
@@ -86,6 +101,14 @@ export default function BookingForm() {
             </select>
             {errors.level && <p className="field-error">{errors.level}</p>}
           </div>
+
+          {form.type === 'trial' && (
+            <div>
+              <label className="field-label" htmlFor="reason">Why do you want to learn Turkish?</label>
+              <textarea id="reason" name="reason" value={form.reason} onChange={handleChange} rows={2} className="field-input" placeholder="Work, family, moving to Turkey, travel..." />
+              {errors.reason && <p className="field-error">{errors.reason}</p>}
+            </div>
+          )}
 
           <div>
             <label className="field-label" htmlFor="date">Preferred Date{form.type === 'group' && ' (optional)'}</label>

@@ -4,6 +4,7 @@ import Post from './pages/Post'
 import CatCityAudio from './pages/CatCityAudio'
 import Nav from './components/Nav'
 import Footer from './components/Footer'
+import TrialBanner from './components/TrialBanner'
 import WhatsAppButton from './components/WhatsAppButton'
 import { currentPath } from './utils/path'
 
@@ -19,6 +20,7 @@ function App() {
   return (
     <div>
       <Nav />
+      {currentPath() !== '/cat-city/dinle' && <TrialBanner />}
       {getPage()}
       <Footer />
       <WhatsAppButton />
