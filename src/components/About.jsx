@@ -3,7 +3,7 @@ const facts = [
   'Teaching online since 2020',
   'Over 6,000 online lessons',
   'BA in Translation and Interpreting',
-  'MA in Interpersonal Communication',
+  'MA in Cross-Cultural Communication',
   'Certificate in Teaching Turkish as a Foreign Language',
   'Native speaker from Turkey',
 ]
@@ -13,6 +13,16 @@ export default function About() {
     <section id="about" className="px-6 py-16 md:py-20">
       <div className="max-w-3xl mx-auto">
         <h2 className="text-2xl md:text-3xl font-bold text-ink mb-6 text-center">Merhaba, I'm Aylin!</h2>
+
+        <video
+          controls
+          playsInline
+          preload="none"
+          poster="/video/aylin-tanitim-poster.jpg"
+          className="w-full rounded-2xl shadow-lg border border-line mb-8 bg-black aspect-video"
+        >
+          <source src="/video/aylin-tanitim.mp4" type="video/mp4" />
+        </video>
 
         <ul className="flex flex-wrap justify-center gap-2 mb-8">
           {facts.map((f) => (
