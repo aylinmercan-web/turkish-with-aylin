@@ -6,7 +6,7 @@ const links = [
   { href: '/#about', label: 'About' },
   { href: '/#lessons', label: 'Lessons' },
   { href: '/#book', label: 'My Books' },
-  { href: '/#conjugation', label: 'Practice' },
+  { href: '/#guides', label: 'Free Resources' },
   { href: '/blog', label: 'Blog' },
   { href: '/membership', label: 'Membership' },
   { href: '/#booking', label: 'Book a Lesson' },
