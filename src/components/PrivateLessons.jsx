@@ -9,6 +9,7 @@ const features = [
   '30 or 60-minute lessons at flexible times',
   'Homework and feedback',
   'All lesson materials included',
+  'Fun, age-appropriate lessons for children (7+) and teens',
 ]
 
 export default function PrivateLessons() {
@@ -23,7 +24,7 @@ export default function PrivateLessons() {
       <div className="max-w-4xl mx-auto">
         <h2 className="section-title mb-2 text-center">1-to-1 Lessons</h2>
         <p className="text-muted mb-10 text-center max-w-xl mx-auto">
-          Private online lessons, just you and me. We work on what you need, at your own pace.
+          Private online lessons for adults and young learners. We work on what you need, at your own pace.
         </p>
 
         <div className="bg-card rounded-2xl border border-line p-6 md:p-8 shadow-sm md:flex md:items-center md:gap-10">
