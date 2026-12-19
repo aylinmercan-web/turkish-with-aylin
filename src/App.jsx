@@ -6,6 +6,7 @@ import Membership from './pages/Membership'
 import Nav from './components/Nav'
 import Footer from './components/Footer'
 import TrialBanner from './components/TrialBanner'
+import BackToTop from './components/BackToTop'
 import WhatsAppButton from './components/WhatsAppButton'
 import { currentPath } from './utils/path'
 
@@ -25,6 +26,7 @@ function App() {
       {currentPath() !== '/cat-city/dinle' && <TrialBanner />}
       {getPage()}
       <Footer />
+      <BackToTop />
       <WhatsAppButton />
     </div>
   )

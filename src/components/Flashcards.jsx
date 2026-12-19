@@ -61,7 +61,7 @@ export default function Flashcards() {
   return (
     <section id="flashcards" className="px-6 py-16 md:py-20">
       <div className="max-w-2xl mx-auto text-center">
-        <h2 className="text-2xl md:text-3xl font-bold text-ink mb-2">What Do You Say?</h2>
+        <h2 className="section-title mb-2">What Do You Say?</h2>
         <p className="text-muted mb-8">
           Everyday situations in Turkey. Think of the right phrase, then click the card to check.
         </p>

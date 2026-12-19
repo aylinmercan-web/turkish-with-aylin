@@ -41,7 +41,7 @@ export default function GroupClasses() {
   return (
     <section id="groups" className="px-6 py-16 md:py-20 bg-mint">
       <div className="max-w-4xl mx-auto">
-        <h2 className="text-2xl md:text-3xl font-bold text-ink mb-2 text-center">Group Classes</h2>
+        <h2 className="section-title mb-2 text-center">Group Classes</h2>
         <p className="text-muted mb-10 text-center max-w-xl mx-auto">
           Learn together with other students in small groups. A fun way to practise more and keep motivated.
         </p>
@@ -50,9 +50,9 @@ export default function GroupClasses() {
           {groups.map((g) => (
             <div key={g.level} className="bg-card rounded-2xl border border-line p-6 shadow-sm flex flex-col">
               <div className="flex items-center gap-2 mb-3">
-                <span className="rounded-lg bg-accent px-3 py-1 text-sm font-extrabold text-teal-900">{g.level}</span>
+                <span className="rounded-lg bg-accent px-3 py-1 text-sm font-extrabold text-deep">{g.level}</span>
                 {(g.start || g.tag) && (
-                  <span className="whitespace-nowrap rounded-full bg-rose-500 px-3 py-1 text-xs font-bold uppercase tracking-wide text-white">
+                  <span className="whitespace-nowrap rounded-full bg-primary px-3 py-1 text-xs font-bold uppercase tracking-wide text-white">
                     {g.start ? `New group · ${g.start}` : g.tag}
                   </span>
                 )}

@@ -33,7 +33,7 @@ const included = [
 
 const compare = [
   ['Blog readings', true, true],
-  ['Practice games and conjugation', true, true],
+  ['Conjugation practice', true, true],
   ['Free PDF guides', true, true],
   ['Turkish Word of the Day email', true, true],
   ['Members-only video lessons', false, true],
@@ -76,7 +76,7 @@ function Waitlist() {
   }
 
   if (status === 'done') {
-    return <p className="text-center font-semibold text-green-700 dark:text-green-400">Thank you! I'll email you when Turkish with Aylin+ opens.</p>
+    return <p className="text-center font-semibold text-brand">Thank you! I'll email you when Turkish with Aylin+ opens.</p>
   }
 
   return (
@@ -111,11 +111,11 @@ export default function Membership() {
   return (
     <main>
       <section className="px-6 pt-14 pb-12 md:pt-20 text-center">
-        <span className="inline-block rounded-full bg-yellow-300 px-4 py-1 text-xs font-bold uppercase tracking-wider text-gray-900 mb-5">
+        <span className="inline-block rounded-full bg-accent px-4 py-1 text-xs font-bold uppercase tracking-wider text-deep mb-5">
           Opening soon
         </span>
-        <h1 className="text-3xl md:text-5xl font-extrabold text-primary mb-2">
-          Turkish with Aylin<svg viewBox="0 0 10 10" aria-label="plus" className="ml-1 inline-block h-[0.7em] w-[0.7em] align-[0.02em] text-amber-400"><path d="M5 0.5v9M0.5 5h9" stroke="currentColor" strokeWidth="2.6" /></svg>
+        <h1 className="text-3xl md:text-5xl font-extrabold text-brand mb-2">
+          Turkish with Aylin<svg viewBox="0 0 10 10" aria-label="plus" className="ml-1 inline-block h-[0.7em] w-[0.7em] align-[0.02em] text-[#C9A24A]"><path d="M5 0.5v9M0.5 5h9" stroke="currentColor" strokeWidth="2.6" /></svg>
         </h1>
         <p className="text-sm md:text-base font-semibold uppercase tracking-[0.2em] text-muted mb-6">More Turkish. More progress.</p>
         <p className="text-lg text-muted max-w-xl mx-auto mb-8">
@@ -128,7 +128,7 @@ export default function Membership() {
 
       <section className="px-6 py-12 bg-mint/40">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-2xl md:text-3xl font-bold text-ink mb-8 text-center">What members get</h2>
+          <h2 className="section-title mb-8 text-center">What members get</h2>
           <div className="grid sm:grid-cols-2 gap-4 max-w-3xl mx-auto">
             {included.map((i) => (
               <div key={i.title} className="rounded-2xl border border-line bg-card p-5 shadow-sm">
@@ -143,7 +143,7 @@ export default function Membership() {
 
       <section className="px-6 py-12">
         <div className="max-w-2xl mx-auto">
-          <h2 className="text-2xl md:text-3xl font-bold text-ink mb-2 text-center">Free and members</h2>
+          <h2 className="section-title mb-2 text-center">Free and members</h2>
           <p className="text-muted text-center mb-8">The blog and the free guides stay free for everyone. Turkish with Aylin+ is for learning with me every week.</p>
           <div className="overflow-hidden rounded-2xl border border-line bg-card">
             <div className="grid grid-cols-[1fr_5rem_5rem] bg-mint/60 px-5 py-3 text-xs font-bold uppercase tracking-wider text-brand">
@@ -164,17 +164,17 @@ export default function Membership() {
 
       <section className="px-6 py-12 bg-mint/40">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-2xl md:text-3xl font-bold text-ink mb-8 text-center">Plans</h2>
+          <h2 className="section-title mb-8 text-center">Plans</h2>
           <div className="grid gap-4 max-w-sm mx-auto">
             {plans.map((p) => (
               <div
                 key={p.name}
                 className={`relative rounded-2xl p-6 text-center shadow-sm ${
-                  p.highlight ? 'border-2 border-red-600 bg-card' : 'border border-line bg-card'
+                  p.highlight ? 'border-2 border-primary bg-card' : 'border border-line bg-card'
                 }`}
               >
                 {p.highlight && (
-                  <span className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-red-600 px-3 py-1 text-xs font-bold text-white">
+                  <span className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-primary px-3 py-1 text-xs font-bold text-white">
                     Limited
                   </span>
                 )}
@@ -192,7 +192,7 @@ export default function Membership() {
 
       <section className="px-6 py-12">
         <div className="max-w-2xl mx-auto">
-          <h2 className="text-2xl md:text-3xl font-bold text-ink mb-6 text-center">Questions</h2>
+          <h2 className="section-title mb-6 text-center">Questions</h2>
           <div className="space-y-3">
             {faq.map(([q, a]) => (
               <details key={q} className="rounded-xl border border-line bg-card px-5 py-4">

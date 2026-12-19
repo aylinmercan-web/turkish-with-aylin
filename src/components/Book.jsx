@@ -90,7 +90,7 @@ function AmazonLinks({ links }) {
           href={links.kindle}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center justify-center rounded-lg border-2 border-primary px-6 py-3 text-sm font-semibold text-primary transition-colors hover:bg-primary hover:text-white"
+          className="inline-flex items-center justify-center rounded-lg border-2 border-primary px-6 py-3 text-sm font-semibold text-primary dark:border-accent dark:text-accent transition-colors hover:bg-primary hover:text-white"
         >
           Kindle e-book
         </a>
@@ -143,7 +143,7 @@ function CatCityA2() {
         loading="lazy"
       />
       <div lang="en">
-        <span className="inline-block rounded-full bg-rose-500 px-3 py-1 text-xs font-bold uppercase tracking-wide text-white mb-2">
+        <span className="inline-block rounded-full bg-accent px-3 py-1 text-xs font-bold uppercase tracking-wide text-deep mb-2">
           <span lang="tr">Yakında</span> · Coming soon
         </span>
         <h3 className="text-xl md:text-2xl font-extrabold text-ink">
@@ -211,7 +211,7 @@ export default function Book() {
     <section id="book" className="px-6 py-16 md:py-20 bg-cream">
       <div className="max-w-4xl mx-auto">
         <div className="text-center mb-12">
-          <h2 className="text-2xl md:text-3xl font-bold text-ink mb-1">My Books</h2>
+          <h2 className="section-title mb-1">My Books</h2>
           <p lang="tr" className="text-brand font-semibold">Kitaplarım</p>
         </div>
         <div className="space-y-16">

@@ -12,7 +12,7 @@ export default function WhatsAppButton() {
       target="_blank"
       rel="noreferrer"
       aria-label="Message me on WhatsApp"
-      className="fixed bottom-5 right-5 z-50 flex items-center gap-2 rounded-full bg-[#25D366] px-4 py-3 text-sm font-semibold text-white shadow-lg hover:bg-[#1EBE5A] transition-colors"
+      className="fixed bottom-5 right-5 z-50 flex items-center gap-2 rounded-full bg-[#1E9E5A] px-4 py-3 text-sm font-semibold text-white shadow-lg ring-1 ring-white/15 hover:bg-[#1A8A4F] transition-colors"
     >
       <WhatsAppIcon />
       WhatsApp

@@ -24,7 +24,7 @@ export function WordSignup({ dark = false }) {
 
   if (status === 'done') {
     return (
-      <p className={`text-sm font-semibold ${dark ? 'text-white' : 'text-green-700 dark:text-green-400'}`}>
+      <p className={`text-sm font-semibold ${dark ? 'text-white' : 'text-brand'}`}>
         Almost there! Please check your inbox and click the link to confirm your subscription.
         <span className={`block mt-1 font-normal ${dark ? 'text-white/80' : 'text-muted'}`}>
           Can't find it? Check your spam or promotions folder.
@@ -50,7 +50,7 @@ export function WordSignup({ dark = false }) {
         <button
           type="submit"
           disabled={status === 'sending'}
-          className="whitespace-nowrap rounded-lg bg-red-600 px-5 py-3 text-sm font-bold text-white shadow hover:bg-red-700 disabled:opacity-60"
+          className="whitespace-nowrap rounded-lg bg-primary px-5 py-3 text-sm font-bold text-white shadow hover:bg-primary-dark disabled:opacity-60"
         >
           Subscribe free
         </button>
@@ -67,8 +67,8 @@ export default function WordOfTheDay() {
     <section id="word-of-the-day" className="px-6 py-16 md:py-20 bg-mint/40">
       <div className="max-w-4xl mx-auto md:flex md:items-center md:gap-10">
         <div className="flex-1 mb-8 md:mb-0">
-          <p className="text-xs font-bold uppercase tracking-wider text-red-600 mb-2">Free · Every day</p>
-          <h2 className="text-2xl md:text-3xl font-bold text-ink mb-3">Turkish Word of the Day</h2>
+          <p className="text-xs font-bold uppercase tracking-wider text-brand mb-2">Free · Every day</p>
+          <h2 className="section-title mb-3">Turkish Word of the Day</h2>
           <p className="text-muted mb-6">
             A new Turkish word or expression in your inbox every day, with real examples and a little tip from me. And
             it's free!
@@ -77,9 +77,9 @@ export default function WordOfTheDay() {
         </div>
 
         <div className="flex-1 max-w-sm mx-auto rounded-2xl border border-line bg-card p-6 shadow-lg rotate-1">
-          <p className="text-[11px] font-bold uppercase tracking-wider text-red-600">Turkish word of the day</p>
-          <p lang="tr" className="mt-2 text-3xl font-extrabold text-primary">kolay gelsin</p>
-          <span className="mt-2 inline-block rounded-full bg-yellow-200 px-3 py-0.5 text-xs font-bold text-gray-900">
+          <p className="text-[11px] font-bold uppercase tracking-wider text-brand">Turkish word of the day</p>
+          <p lang="tr" className="mt-2 text-3xl font-extrabold text-brand">kolay gelsin</p>
+          <span className="mt-2 inline-block rounded-full bg-accent px-3 py-0.5 text-xs font-bold text-deep">
             A1 · Everyday expression
           </span>
           <p className="mt-4 text-sm text-ink">May it be easy for you. We say it to anyone who is working.</p>
@@ -87,8 +87,8 @@ export default function WordOfTheDay() {
             <p lang="tr" className="font-bold text-ink">Kolay gelsin, abi!</p>
             <p className="text-sm text-muted">Have a good day at work!</p>
           </div>
-          <p className="mt-4 rounded-lg bg-yellow-100 px-3 py-2 text-xs text-gray-800">
-            <b className="text-red-700">Aylin's tip:</b> The answer is always “Sağ ol!”
+          <p className="mt-4 rounded-lg bg-cream px-3 py-2 text-xs text-ink">
+            <b className="text-brand">Aylin's tip:</b> The answer is always “Sağ ol!”
           </p>
         </div>
       </div>

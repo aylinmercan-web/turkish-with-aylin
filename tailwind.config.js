@@ -8,10 +8,11 @@ export default {
     extend: {
       colors: {
         primary: {
-          DEFAULT: '#0D9488',
-          dark: '#0F766E',
+          DEFAULT: token('primary'),
+          dark: token('primary-dark'),
         },
-        accent: '#F59E0B',
+        accent: token('accent'),
+        deep: '#0B3D45',
         ink: token('ink'),
         muted: token('muted'),
         page: token('page'),

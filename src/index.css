@@ -8,25 +8,31 @@
   --c-page: 255 255 255;
   --c-card: 255 255 255;
   --c-soft: 249 250 251;
-  --c-mint: 240 253 250;
-  --c-cream: 255 251 235;
+  --c-mint: 241 246 247;
+  --c-cream: 251 246 232;
   --c-line: 229 231 235;
-  --c-brand: 15 118 110;
-  --c-hero: 13 148 136;
+  --c-brand: 11 85 99;
+  --c-hero: 11 85 99;
+  --c-primary: 11 85 99;
+  --c-primary-dark: 8 68 80;
+  --c-accent: 243 223 162;
   color-scheme: light;
 }
 
 .dark {
   --c-ink: 226 232 240;
-  --c-muted: 148 163 184;
-  --c-page: 15 23 42;
-  --c-card: 30 41 59;
-  --c-soft: 21 31 50;
-  --c-mint: 16 42 46;
-  --c-cream: 24 39 66;
-  --c-line: 51 65 85;
-  --c-brand: 94 234 212;
-  --c-hero: 17 94 89;
+  --c-muted: 200 218 220;
+  --c-page: 8 58 68;
+  --c-card: 18 90 104;
+  --c-soft: 11 73 86;
+  --c-mint: 11 73 86;
+  --c-cream: 11 73 86;
+  --c-line: 52 122 135;
+  --c-brand: 243 223 162;
+  --c-hero: 11 85 99;
+  --c-primary: 20 128 146;
+  --c-primary-dark: 16 112 128;
+  --c-accent: 243 223 162;
   color-scheme: dark;
 }
 
@@ -83,4 +89,42 @@ h1, h2, h3 {
   .hero-up {
     animation: none;
   }
+}
+
+
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url('/fonts/fraunces-latin-ext-500-normal.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url('/fonts/fraunces-latin-500-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Fraunces';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/fraunces-latin-400-italic.woff2') format('woff2');
+}
+
+.font-serif {
+  font-family: 'Fraunces', Georgia, serif;
+}
+
+.section-title {
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  @apply text-3xl md:text-4xl text-ink;
 }

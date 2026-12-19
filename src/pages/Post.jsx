@@ -231,7 +231,7 @@ export default function Post({ slug }) {
           )}
 
           {post.note && (
-            <aside className="mt-10 rounded-2xl bg-cream border border-amber-200 dark:border-line p-5">
+            <aside className="mt-10 rounded-2xl bg-cream border border-line p-5">
               <h2 className="font-bold text-ink mb-1">
                 <span lang="tr">Biliyor muydunuz?</span> <span className="text-sm font-normal text-muted">· Did you know?</span>
               </h2>
@@ -251,7 +251,7 @@ export default function Post({ slug }) {
             </p>
             <a
               href="/#booking"
-              className="inline-flex rounded-lg bg-white px-6 py-3 text-sm font-bold text-teal-700 shadow-md hover:bg-gray-50"
+              className="inline-flex rounded-lg bg-white px-6 py-3 text-sm font-bold text-deep shadow-md hover:bg-gray-50"
             >
               Book a Lesson
             </a>

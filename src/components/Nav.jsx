@@ -1,5 +1,4 @@
 import { useState } from 'react'
-import TurkishFlag from './TurkishFlag'
 import ThemeToggle from './ThemeToggle'
 import { currentPath } from '../utils/path'
 
@@ -28,16 +27,16 @@ export default function Nav() {
 
   const linkStyle = (href) => {
     const active = (href === '/blog' && path.startsWith('/blog')) || (href === '/membership' && path === '/membership')
-    if (href === '/membership' && !active)
-      return 'rounded-full bg-yellow-300 px-3.5 py-2 text-sm font-bold text-gray-900 shadow-sm hover:bg-yellow-200 transition-colors'
-    return active
-      ? 'rounded-full bg-white px-3.5 py-2 text-sm font-semibold text-teal-700 shadow-sm hover:bg-amber-50 transition-colors'
-      : 'rounded-full border border-white/30 bg-white/10 px-3.5 py-2 text-sm font-medium text-white hover:bg-white hover:text-teal-700 hover:border-white transition-colors'
+    if (href === '/#booking')
+      return 'whitespace-nowrap rounded-full bg-[#F3DFA2] px-4 py-1.5 text-sm font-semibold text-[#0B3D45] shadow-sm hover:bg-[#F7E8BC] transition-colors'
+    if (href === '/membership')
+      return `whitespace-nowrap rounded-full border px-4 py-1.5 text-sm font-semibold transition-colors ${active ? 'border-[#F3DFA2] border-2 bg-[#F3DFA2]/15 text-[#F3DFA2]' : 'border-[#F3DFA2]/60 text-[#F3DFA2] hover:bg-[#F3DFA2]/10'}`
+    return `whitespace-nowrap rounded-full border px-3.5 py-1.5 text-sm font-medium transition-colors ${active ? 'border-[#F3DFA2] bg-white/15 text-white' : 'border-white/15 text-white/85 hover:border-white/40 hover:text-white'}`
   }
 
   return (
     <div className="sticky top-0 z-40 bg-hero shadow-sm">
-      <nav className="max-w-5xl mx-auto px-6 py-3 flex items-center gap-2">
+      <nav className="max-w-6xl mx-auto px-6 py-3 flex items-center gap-2">
         <a
           href="/"
           onClick={(e) => {
@@ -48,14 +47,17 @@ export default function Nav() {
           }}
           className="mr-auto flex items-center gap-2 text-white font-bold text-lg"
         >
-          <TurkishFlag className="h-6 w-9 rounded shadow" />
-          <span className="flex flex-col whitespace-nowrap leading-tight">
-            <span className="font-display text-base font-extrabold tracking-wide">TURKISH WITH <span lang="tr">AYLİN</span></span>
-            <span className="text-[11px] font-medium tracking-wide text-white/80">Real Turkish Real Progress</span>
+          <span className="flex flex-col whitespace-nowrap">
+            <span className="font-serif font-medium text-[1.35rem] leading-none tracking-[-0.01em]">
+              Turkish with <em lang="tr" className="font-serif font-normal italic text-[#F3DFA2]">Aylin</em>
+            </span>
+            <span className="mt-1.5 border-t border-[#F3DFA2]/50 pt-1 text-[10px] font-medium tracking-[0.2em] text-white/75">
+              Real Turkish. Real Progress.
+            </span>
           </span>
         </a>
 
-        <div className="hidden lg:flex items-center gap-2">
+        <div className="hidden lg:flex items-center gap-1.5">
           {links.map((l) => (
             <a key={l.href} href={l.href} onClick={(e) => handleClick(e, l.href)} className={linkStyle(l.href)}>
               {l.label}
@@ -70,7 +72,7 @@ export default function Nav() {
           onClick={() => setOpen((o) => !o)}
           aria-label="Menu"
           aria-expanded={open}
-          className="lg:hidden flex h-9 w-9 items-center justify-center rounded-full border border-white/30 bg-white/10 text-white hover:bg-white hover:text-teal-700 transition-colors"
+          className="lg:hidden flex h-9 w-9 items-center justify-center rounded-full border border-white/30 bg-white/10 text-white hover:bg-white hover:text-deep transition-colors"
         >
           <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
             {open ? <path d="M6 6l12 12M18 6L6 18" /> : <path d="M4 7h16M4 12h16M4 17h16" />}
@@ -79,7 +81,7 @@ export default function Nav() {
       </nav>
 
       {open && (
-        <div className="lg:hidden max-w-5xl mx-auto px-6 pb-4 flex flex-wrap gap-2">
+        <div className="lg:hidden max-w-5xl mx-auto px-6 pb-5 flex flex-wrap items-center gap-x-2 gap-y-3">
           {links.map((l) => (
             <a key={l.href} href={l.href} onClick={(e) => handleClick(e, l.href)} className={linkStyle(l.href)}>
               {l.label}

@@ -5,7 +5,7 @@ export default function BlogPreview() {
   return (
     <section id="blog" className="px-6 py-16 md:py-20">
       <div className="max-w-4xl mx-auto">
-        <h2 className="text-2xl md:text-3xl font-bold text-ink mb-2 text-center">
+        <h2 className="section-title mb-2 text-center">
           <span lang="tr">Blog</span>
         </h2>
         <p className="text-muted mb-10 text-center max-w-xl mx-auto">

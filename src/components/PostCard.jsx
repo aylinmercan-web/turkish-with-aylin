@@ -1,10 +1,10 @@
 import { categoryOf, formatDate } from '../data/posts'
 
 const levelColors = {
-  A1: 'bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-200',
-  A2: 'bg-sky-100 text-sky-800 dark:bg-sky-900/50 dark:text-sky-200',
-  B1: 'bg-violet-100 text-violet-800 dark:bg-violet-900/50 dark:text-violet-200',
-  B2: 'bg-rose-100 text-rose-800 dark:bg-rose-900/50 dark:text-rose-200',
+  A1: 'bg-primary/10 text-brand dark:bg-primary/40',
+  A2: 'bg-primary/10 text-brand dark:bg-primary/40',
+  B1: 'bg-primary/10 text-brand dark:bg-primary/40',
+  B2: 'bg-primary/10 text-brand dark:bg-primary/40',
 }
 
 export function LevelBadge({ level }) {

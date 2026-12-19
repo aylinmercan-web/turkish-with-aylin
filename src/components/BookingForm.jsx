@@ -65,7 +65,7 @@ export default function BookingForm() {
     <section id="booking" className="px-6 pb-16 md:pb-20">
       <TrialBanner className="-mx-6 mb-16 md:mb-20" />
       <div className="max-w-xl mx-auto">
-        <h2 className="text-2xl md:text-3xl font-bold text-ink mb-2 text-center">Book a Lesson</h2>
+        <h2 className="section-title mb-2 text-center">Book a Lesson</h2>
         <p className="text-muted mb-8 text-center">Pick a level and a date that works for you, and I'll get back to you.</p>
 
         <form onSubmit={handleSubmit} noValidate className="bg-card rounded-2xl border border-line p-6 md:p-8 space-y-5">
@@ -128,7 +128,7 @@ export default function BookingForm() {
           </button>
 
           {status === 'success' && (
-            <p className="text-sm text-green-600 dark:text-green-400 text-center">Thanks! Your request has been sent. I'll reply by email soon.</p>
+            <p className="text-sm font-semibold text-brand text-center">Thanks! Your request has been sent. I'll reply by email soon.</p>
           )}
           {status === 'error' && (
             <p className="text-sm text-red-600 dark:text-red-400 text-center">Something went wrong, please try again.</p>

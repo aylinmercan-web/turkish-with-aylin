@@ -68,7 +68,7 @@ function GuideCard({ guide }) {
         <p className="text-sm text-muted mb-5">{guide.text}</p>
 
         {status === 'done' ? (
-          <p className="text-sm text-green-700 dark:text-green-400">
+          <p className="text-sm font-semibold text-brand">
             Thank you! Your download has started. If it didn't,{' '}
             <a href={guide.file} download className="font-semibold underline">
               click here
@@ -101,7 +101,7 @@ function GuideCard({ guide }) {
             </div>
             {status === 'invalid' && <p className="field-error">Please enter a valid email address.</p>}
             <label className="mt-3 flex gap-2 items-start text-xs text-muted cursor-pointer">
-              <input type="checkbox" checked={news} onChange={(e) => setNews(e.target.checked)} className="mt-0.5 accent-teal-700" />
+              <input type="checkbox" checked={news} onChange={(e) => setNews(e.target.checked)} className="mt-0.5 accent-primary" />
               <span>
                 Yes, send me the free Turkish Word of the Day email, and tell me about new free guides. Unsubscribe at any
                 time.
@@ -118,7 +118,7 @@ export default function FreeGuides() {
   return (
     <section id="guides" className="px-6 py-16 md:py-20">
       <div className="max-w-4xl mx-auto">
-        <h2 className="text-2xl md:text-3xl font-bold text-ink mb-2 text-center">Free Guides</h2>
+        <h2 className="section-title mb-2 text-center">Free Guides</h2>
         <p className="text-muted mb-10 text-center max-w-xl mx-auto">
           Practical Turkish you can use today. Enter your email and the PDF is yours.
         </p>
