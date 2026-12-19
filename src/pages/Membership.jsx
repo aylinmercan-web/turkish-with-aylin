@@ -5,14 +5,14 @@ import { sendForm } from '../api/axiosInstance'
 export const membershipMeta = {
   title: 'Turkish with Aylin+ (Plus): Weekly Turkish Video Lessons | Membership',
   description:
-    'Turkish with Aylin Plus: a short Turkish video lesson and an interactive listening every week, one free Conversation Club session a month and 10% off private lessons. $8.99 a month.',
+    'Turkish with Aylin Plus: a short Turkish video lesson and an interactive listening every week, one free 45-minute Speaking Club a month and 10% off private lessons. $7 a month.',
 }
 
 const included = [
   {
     icon: '🎬',
-    title: 'A short video lesson every week',
-    text: 'Just 6 to 8 minutes. Mostly grammar, explained simply with real examples, plus everyday Turkish and culture now and then.',
+    title: 'Members-only video lessons',
+    text: 'A short lesson every week, just 6 to 8 minutes. Mostly grammar, explained simply with real examples. Every past lesson stays in your library.',
   },
   {
     icon: '🎧',
@@ -21,18 +21,13 @@ const included = [
   },
   {
     icon: '💬',
-    title: 'One free Conversation Club session a month',
-    text: 'Join one of our Friday Conversation Club sessions for free every month. 90 minutes of real speaking practice.',
+    title: 'One free 45-minute Speaking Club every month',
+    text: 'A live online speaking session for members, once a month. It doesn’t carry over to the next month.',
   },
   {
     icon: '🏷️',
     title: '10% off private lessons',
     text: 'On the lesson price, as long as you are a member.',
-  },
-  {
-    icon: '🗂️',
-    title: 'The full library',
-    text: 'Every past video lesson and listening, from the first day you join.',
   },
 ]
 
@@ -40,24 +35,21 @@ const compare = [
   ['Blog readings', true, true],
   ['Practice games and conjugation', true, true],
   ['Free PDF guides', true, true],
-  ['Short weekly video lesson', false, true],
+  ['Turkish Word of the Day email', true, true],
+  ['Members-only video lessons', false, true],
   ['Weekly interactive listening', false, true],
-  ['One free Conversation Club session a month', false, true],
+  ['Monthly 45-minute Speaking Club', false, true],
   ['10% off private lessons', false, true],
-  ['Full library', false, true],
 ]
 
-const plans = [
-  { name: 'Monthly', price: '$8.99', period: '/ month', note: 'Cancel any time.' },
-  { name: 'Yearly', price: '$89', period: '/ year', note: 'About 2 months free.' },
-]
+const plans = [{ name: 'Monthly', price: '$7', period: '/ month', note: 'Cancel any time.' }]
 
 const faq = [
   ['When does Turkish with Aylin+ open?', 'Very soon. Leave your email and you will be the first to know.'],
   ['What level do I need?', 'The lessons start from A1 and grow step by step. Every video and listening shows its level.'],
   [
-    'How does the free Conversation Club session work?',
-    'Every month you can join one Friday Conversation Club session (9 pm Istanbul time, 90 minutes) for free. Just tell me which Friday you would like to come.',
+    'How does the Speaking Club work?',
+    'Once a month we meet online for 45 minutes and speak Turkish together. If you miss it, it doesn’t carry over to the next month.',
   ],
   ['Can I cancel?', 'Yes, any time, with one click. No questions asked.'],
 ]
@@ -128,16 +120,16 @@ export default function Membership() {
         <p className="text-sm md:text-base font-semibold uppercase tracking-[0.2em] text-muted mb-6">More Turkish. More progress.</p>
         <p className="text-lg text-muted max-w-xl mx-auto mb-8">
           Learn Turkish with me every week: a short video lesson, an interactive listening in my voice, and one free
-          Conversation Club session every month.
+          45-minute Speaking Club every month.
         </p>
         <Waitlist />
-        <p className="text-xs text-muted mt-3">$8.99 a month or $89 a year. Leave your email and I'll tell you when it opens.</p>
+        <p className="text-xs text-muted mt-3">$7 a month. Leave your email and I'll tell you when it opens.</p>
       </section>
 
       <section className="px-6 py-12 bg-mint/40">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-2xl md:text-3xl font-bold text-ink mb-8 text-center">What members get</h2>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div className="grid sm:grid-cols-2 gap-4 max-w-3xl mx-auto">
             {included.map((i) => (
               <div key={i.title} className="rounded-2xl border border-line bg-card p-5 shadow-sm">
                 <div className="text-3xl mb-2">{i.icon}</div>
@@ -173,7 +165,7 @@ export default function Membership() {
       <section className="px-6 py-12 bg-mint/40">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-2xl md:text-3xl font-bold text-ink mb-8 text-center">Plans</h2>
-          <div className="grid sm:grid-cols-2 gap-4 max-w-2xl mx-auto">
+          <div className="grid gap-4 max-w-sm mx-auto">
             {plans.map((p) => (
               <div
                 key={p.name}
