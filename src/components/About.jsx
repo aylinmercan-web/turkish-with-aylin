@@ -12,7 +12,8 @@ export default function About() {
   return (
     <section id="about" className="px-6 py-16 md:py-20">
       <div className="max-w-3xl mx-auto">
-        <h2 className="text-2xl md:text-3xl font-bold text-ink mb-6 text-center">Merhaba, I'm Aylin!</h2>
+        <h2 lang="tr" className="text-2xl md:text-3xl font-bold text-ink mb-1 text-center">Merhaba, ben Aylin!</h2>
+        <p className="text-muted text-center mb-6">A little bit about me</p>
 
         <video
           controls
