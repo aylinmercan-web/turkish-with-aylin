@@ -1,9 +1,7 @@
-import { useState } from 'react'
 import catCityCover from '../assets/cat-city-cover.jpg'
 import caseCover from '../assets/hangi-durum-eki-cover.jpg'
 import catCityA2Cover from '../assets/cat-city-a2-cover.jpg'
 import { site } from '../config'
-import { sendForm } from '../api/axiosInstance'
 
 const catCityFeatures = [
   '8 short illustrated stories',
@@ -19,49 +17,6 @@ const caseFeatures = [
   'Simple everyday examples, Turkish first',
   'Exercises with an answer key',
 ]
-
-const samplePdf = '/hangi-durum-eki-ornek.pdf'
-const validEmail = (email) => /^\S+@\S+\.\S+$/.test(email)
-
-function EmailForm({ subject, label, button, onDone }) {
-  const [email, setEmail] = useState('')
-  const [status, setStatus] = useState('idle')
-
-  const handleSubmit = async (e) => {
-    e.preventDefault()
-    if (!validEmail(email)) {
-      setStatus('invalid')
-      return
-    }
-    setStatus('sending')
-    try {
-      await sendForm(subject, { email })
-    } catch {
-      setStatus('idle')
-    }
-    onDone()
-  }
-
-  return (
-    <form onSubmit={handleSubmit} noValidate className="max-w-sm">
-      <p className="text-sm font-semibold text-ink mb-2">{label}</p>
-      <div className="flex gap-2">
-        <input
-          type="email"
-          value={email}
-          onChange={(e) => setEmail(e.target.value)}
-          placeholder="you@example.com"
-          aria-label="Email"
-          className="field-input"
-        />
-        <button type="submit" disabled={status === 'sending'} className="btn-primary whitespace-nowrap disabled:opacity-60">
-          {button}
-        </button>
-      </div>
-      {status === 'invalid' && <p className="field-error">Please enter a valid email address.</p>}
-    </form>
-  )
-}
 
 function Features({ items }) {
   return (
@@ -159,8 +114,6 @@ function CatCityA2() {
 }
 
 function CaseBook() {
-  const [done, setDone] = useState(false)
-
   return (
     <div className="flex flex-col md:flex-row-reverse gap-10 md:gap-14 items-center">
       <img
@@ -171,14 +124,14 @@ function CaseBook() {
       />
 
       <div lang="en">
-        <p className="text-xs font-bold uppercase tracking-widest text-brand mb-2">All levels · Free sample</p>
+        <p className="text-xs font-bold uppercase tracking-widest text-brand mb-2">All levels · Turkish grammar</p>
         <h3 lang="tr" className="text-3xl md:text-4xl font-extrabold text-ink mb-1">Hangi Durum Eki?</h3>
         <p className="text-lg font-semibold text-brand mb-5">Which Grammatical Case?</p>
 
         <p className="text-ink leading-relaxed mb-5">
           <span lang="tr">Saate bakmak, köpekten korkmak, Ahmet'le evlenmek…</span> Which case does a Turkish verb
-          take? This book answers the question my students ask me every week. Download the free sample with 30 verbs
-          and practise with 30 exercises.
+          take? This book answers the question my students ask me every week: 500 verbs, over 1,000 example sentences
+          and 315 exercises.
         </p>
 
         <Features items={caseFeatures} />
@@ -189,18 +142,9 @@ function CaseBook() {
           </div>
         )}
 
-        {done ? (
-          <a href={samplePdf} download className="btn-primary px-6">
-            Download the free PDF
-          </a>
-        ) : (
-          <EmailForm
-            subject="Hangi Durum Eki? – free sample"
-            label="Get the free sample (PDF, 22 pages):"
-            button="Get the PDF"
-            onDone={() => setDone(true)}
-          />
-        )}
+        <a href="#guides" className="text-sm font-semibold text-brand underline underline-offset-4 hover:no-underline">
+          Not sure yet? Try 30 verbs free →
+        </a>
       </div>
     </div>
   )

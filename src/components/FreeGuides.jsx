@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import expatsCover from '../assets/guide-expats-cover.jpg'
+import caseCover from '../assets/hangi-durum-eki-cover.jpg'
 import { sendForm } from '../api/axiosInstance'
 import { subscribeWordOfTheDay } from '../api/newsletter'
 
@@ -7,11 +8,20 @@ const guides = [
   {
     id: 'expats',
     title: 'Survival Turkish for Expats',
-    level: 'A1',
-    pages: '21 pages',
+    label: 'Free PDF · A1 · 21 pages',
     cover: expatsCover,
     file: '/guides/survival-turkish-for-expats.pdf',
     text: '78 everyday phrases for life in Turkey: neighbours, the pazar, deliveries, paperwork, the pharmacy and getting around. With short conversations and culture notes.',
+  },
+  {
+    id: 'case',
+    title: 'Hangi Durum Eki?',
+    titleLang: 'tr',
+    label: 'Free sample · All levels · 22 pages',
+    cover: caseCover,
+    file: '/hangi-durum-eki-ornek.pdf',
+    text: '30 Turkish verbs and the case they take, with everyday examples and 30 exercises. A free taste of my grammar book.',
+    more: { href: '#book', text: 'See the full book: 500 verbs →' },
   },
 ]
 
@@ -62,10 +72,20 @@ function GuideCard({ guide }) {
       />
       <div className="flex-1">
         <p className="text-xs font-bold uppercase tracking-wider text-brand mb-1">
-          Free PDF · {guide.level} · {guide.pages}
+          {guide.label}
         </p>
-        <h3 className="text-xl md:text-2xl font-bold text-ink mb-2">{guide.title}</h3>
-        <p className="text-sm text-muted mb-5">{guide.text}</p>
+        <h3 lang={guide.titleLang} className="text-xl md:text-2xl font-bold text-ink mb-2">{guide.title}</h3>
+        <p className="text-sm text-muted mb-5">
+          {guide.text}
+          {guide.more && (
+            <>
+              {' '}
+              <a href={guide.more.href} className="font-semibold text-brand underline underline-offset-4 hover:no-underline">
+                {guide.more.text}
+              </a>
+            </>
+          )}
+        </p>
 
         {status === 'done' ? (
           <p className="text-sm font-semibold text-brand">
