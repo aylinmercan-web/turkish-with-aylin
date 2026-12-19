@@ -4,6 +4,7 @@ import posts from './data/posts'
 import { blogMeta } from './pages/Blog'
 import { catCityAudioMeta } from './pages/CatCityAudio'
 import { membershipMeta } from './pages/Membership'
+import { levelTestMeta } from './pages/LevelTest'
 
 export const siteUrl = 'https://turkishwithaylin.com'
 
@@ -16,6 +17,7 @@ export const pages = [
   },
   { path: '/blog', ...blogMeta },
   { path: '/membership', ...membershipMeta },
+  { path: '/level-test', ...levelTestMeta },
   { path: '/cat-city/dinle', ...catCityAudioMeta, noindex: true },
   ...posts.map((p) => ({
     path: `/blog/${p.slug}`,

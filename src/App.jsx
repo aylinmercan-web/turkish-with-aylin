@@ -3,6 +3,7 @@ import Blog from './pages/Blog'
 import Post from './pages/Post'
 import CatCityAudio from './pages/CatCityAudio'
 import Membership from './pages/Membership'
+import LevelTest from './pages/LevelTest'
 import Nav from './components/Nav'
 import Footer from './components/Footer'
 import TrialBanner from './components/TrialBanner'
@@ -14,6 +15,7 @@ function getPage() {
   const path = currentPath()
   if (path === '/blog') return <Blog />
   if (path === '/membership') return <Membership />
+  if (path === '/level-test') return <LevelTest />
   if (path === '/cat-city/dinle') return <CatCityAudio />
   if (path.startsWith('/blog/')) return <Post slug={path.split('/')[2]} />
   return <Home />

@@ -22,7 +22,8 @@ export default function BookingForm() {
   useEffect(() => {
     const openTrial = () => {
       if (window.location.hash !== '#trial') return
-      setForm((f) => ({ ...f, type: 'trial' }))
+      const level = new URLSearchParams(window.location.search).get('level')
+      setForm((f) => ({ ...f, type: 'trial', level: ['A1', 'A2', 'B1', 'B2', 'C1'].includes(level) ? level : f.level }))
       document.getElementById('booking')?.scrollIntoView({ behavior: 'smooth' })
     }
     openTrial()
@@ -88,6 +89,14 @@ export default function BookingForm() {
               <option value="private">Private lesson</option>
               <option value="group">Group class</option>
             </select>
+            {form.type === 'trial' && (
+              <p className="mt-2 text-xs text-muted">
+                Not sure of your level?{' '}
+                <a href="/level-test" className="font-semibold text-brand underline underline-offset-2">
+                  Take the free level test first (15 min) →
+                </a>
+              </p>
+            )}
           </div>
 
           <div>

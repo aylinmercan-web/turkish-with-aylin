@@ -134,18 +134,44 @@ function GuideCard({ guide }) {
   )
 }
 
+function LevelTestCard() {
+  return (
+    <a
+      href="/level-test"
+      className="group block bg-card rounded-2xl border border-line p-6 md:p-8 shadow-sm md:flex md:gap-8 md:items-center hover:border-primary transition-colors"
+    >
+      <div className="w-40 md:w-48 aspect-[3/4] mx-auto md:mx-0 rounded-lg bg-hero shadow-lg flex-shrink-0 mb-6 md:mb-0 flex flex-col items-center justify-center text-center">
+        <span className="text-[10px] font-semibold tracking-[0.2em] uppercase text-accent mb-2">Level test</span>
+        <span className="font-serif text-4xl text-white">A1–C1</span>
+        <span className="mt-3 h-px w-10 bg-accent/60" />
+        <span className="mt-3 text-xs text-white/75">30 questions</span>
+      </div>
+      <div className="flex-1">
+        <p className="text-xs font-bold uppercase tracking-wider text-brand mb-1">Free test · 30 questions · 15 minutes</p>
+        <h3 className="text-xl md:text-2xl font-bold text-ink mb-2">What's my Turkish level?</h3>
+        <p className="text-sm text-muted mb-5">
+          Grammar, vocabulary and reading from A1 to C1. You see your level as soon as you finish, with tips on what to
+          work on next.
+        </p>
+        <span className="btn-primary px-6">Start the level test →</span>
+      </div>
+    </a>
+  )
+}
+
 export default function FreeGuides() {
   return (
     <section id="guides" className="px-6 py-16 md:py-20">
       <div className="max-w-4xl mx-auto">
         <h2 className="section-title mb-2 text-center">Free Guides</h2>
         <p className="text-muted mb-10 text-center max-w-xl mx-auto">
-          Practical Turkish you can use today. Enter your email and the PDF is yours.
+          Practical Turkish you can use today, and a quick test to find your level.
         </p>
         <div className="space-y-6">
           {guides.map((g) => (
             <GuideCard key={g.id} guide={g} />
           ))}
+          <LevelTestCard />
         </div>
       </div>
     </section>
