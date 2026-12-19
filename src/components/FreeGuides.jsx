@@ -140,11 +140,27 @@ function LevelTestCard() {
       href="/level-test"
       className="group block bg-card rounded-2xl border border-line p-6 md:p-8 shadow-sm md:flex md:gap-8 md:items-center hover:border-primary transition-colors"
     >
-      <div className="w-40 md:w-48 aspect-[3/4] mx-auto md:mx-0 rounded-lg bg-hero shadow-lg flex-shrink-0 mb-6 md:mb-0 flex flex-col items-center justify-center text-center">
-        <span className="text-[10px] font-semibold tracking-[0.2em] uppercase text-accent mb-2">Level test</span>
-        <span className="font-serif text-4xl text-white">A1–C1</span>
-        <span className="mt-3 h-px w-10 bg-accent/60" />
-        <span className="mt-3 text-xs text-white/75">30 questions</span>
+      <div className="w-40 md:w-48 aspect-[3/4] mx-auto md:mx-0 rounded-lg bg-[#FBF6E8] shadow-lg flex-shrink-0 mb-6 md:mb-0 p-4 flex flex-col text-[#0B3D45]">
+        <div className="flex justify-between border-b border-[#0B3D45]/15 pb-1.5 text-[7px] font-semibold tracking-[0.15em] uppercase text-[#0B3D45]/60">
+          <span>Turkish with Aylin</span>
+          <span>Free test</span>
+        </div>
+        <p className="mt-3 font-serif text-[1.35rem] leading-[1.05]">
+          What's my
+          <br />
+          <em className="italic text-[#B5563E]">level?</em>
+        </p>
+        <div className="mt-auto flex items-end justify-between gap-1.5 h-[42%]">
+          {['A1', 'A2', 'B1', 'B2', 'C1'].map((l, i) => (
+            <div key={l} className="flex-1 flex flex-col items-center gap-1">
+              <div className={`w-full rounded-t-sm ${i === 4 ? 'bg-[#C9A24A]' : 'bg-[#0B5563]'}`} style={{ height: `${28 + i * 16}px`, opacity: 0.55 + i * 0.1 }} />
+              <span className="text-[8px] font-semibold">{l}</span>
+            </div>
+          ))}
+        </div>
+        <p className="mt-2 border-t border-[#0B3D45]/15 pt-1.5 text-[7px] font-semibold tracking-[0.15em] uppercase text-[#0B3D45]/60 text-center">
+          30 questions · 15 min
+        </p>
       </div>
       <div className="flex-1">
         <p className="text-xs font-bold uppercase tracking-wider text-brand mb-1">Free test · 30 questions · 15 minutes</p>
