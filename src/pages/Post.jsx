@@ -3,6 +3,7 @@ import PostCard, { PostMeta } from '../components/PostCard'
 import posts, { sortedPosts } from '../data/posts'
 import { setPageMeta } from '../utils/meta'
 import { site } from '../config'
+import { WordSignup } from '../components/WordOfTheDay'
 
 function Translation({ text, show }) {
   if (!show) return null
@@ -256,6 +257,14 @@ export default function Post({ slug }) {
             </a>
           </section>
         </article>
+
+        <section className="max-w-2xl mx-auto mt-12 rounded-2xl border border-line bg-card p-6 text-center">
+          <h2 className="text-lg font-bold text-ink mb-1">Get a Turkish word every day</h2>
+          <p className="text-sm text-muted mb-4">A new word or expression in your inbox every morning, with examples. Free.</p>
+          <div className="flex justify-center">
+            <WordSignup />
+          </div>
+        </section>
 
         {related.length > 0 && (
           <section className="max-w-4xl mx-auto mt-16">

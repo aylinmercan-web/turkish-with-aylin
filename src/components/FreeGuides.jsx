@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import expatsCover from '../assets/guide-expats-cover.jpg'
 import { sendForm } from '../api/axiosInstance'
+import { subscribeWordOfTheDay } from '../api/newsletter'
 
 const guides = [
   {
@@ -43,6 +44,7 @@ function GuideCard({ guide }) {
         Guide: guide.title,
         Newsletter: news ? 'Yes' : 'No',
       })
+      if (news) await subscribeWordOfTheDay(email)
     } catch {
       setStatus('idle')
     }
@@ -72,6 +74,12 @@ function GuideCard({ guide }) {
               click here
             </a>
             .
+            {news && (
+              <span className="block mt-1 text-muted">
+                To get the Word of the Day, please confirm the email I've just sent you. Can't find it? Check your spam
+                or promotions folder.
+              </span>
+            )}
           </p>
         ) : (
           <form onSubmit={handleSubmit} noValidate className="max-w-md">
@@ -95,7 +103,7 @@ function GuideCard({ guide }) {
             <label className="mt-3 flex gap-2 items-start text-xs text-muted cursor-pointer">
               <input type="checkbox" checked={news} onChange={(e) => setNews(e.target.checked)} className="mt-0.5 accent-teal-700" />
               <span>
-                Yes, email me when there is a new blog post or a new free guide. No spam, and you can unsubscribe at any
+                Yes, send me the free Turkish Word of the Day email, and tell me about new free guides. Unsubscribe at any
                 time.
               </span>
             </label>
