@@ -1,6 +1,8 @@
-import { useEffect, useState } from 'react'
+import { useEffect } from 'react'
 import { setPageMeta } from '../utils/meta'
 import { sendForm } from '../api/axiosInstance'
+import useEmailForm from '../hooks/useEmailForm'
+import EmailField from '../components/forms/EmailField'
 
 export const membershipMeta = {
   title: 'Turkish with Aylin+ (Plus): Weekly Turkish Video Lessons | Membership',
@@ -54,51 +56,16 @@ const faq = [
   ['Can I cancel?', 'Yes, any time, with one click. No questions asked.'],
 ]
 
-const validEmail = (email) => /^\S+@\S+\.\S+$/.test(email)
-
 function Waitlist() {
-  const [email, setEmail] = useState('')
-  const [status, setStatus] = useState('idle')
+  const form = useEmailForm((email) => sendForm('Turkish with Aylin+: launch list', { email }))
 
-  const handleSubmit = async (e) => {
-    e.preventDefault()
-    if (!validEmail(email)) {
-      setStatus('invalid')
-      return
-    }
-    setStatus('sending')
-    try {
-      await sendForm('Turkish with Aylin+: launch list', { email })
-      setStatus('done')
-    } catch {
-      setStatus('error')
-    }
-  }
-
-  if (status === 'done') {
+  if (form.status === 'done') {
     return <p className="text-center font-semibold text-brand">Thank you! I'll email you when Turkish with Aylin+ opens.</p>
   }
 
   return (
-    <form onSubmit={handleSubmit} noValidate className="max-w-md mx-auto">
-      <div className="flex flex-col sm:flex-row gap-2">
-        <input
-          type="email"
-          value={email}
-          onChange={(e) => {
-            setEmail(e.target.value)
-            setStatus('idle')
-          }}
-          placeholder="you@example.com"
-          aria-label="Email"
-          className="field-input"
-        />
-        <button type="submit" disabled={status === 'sending'} className="btn-primary whitespace-nowrap disabled:opacity-60">
-          Notify me
-        </button>
-      </div>
-      {status === 'invalid' && <p className="field-error">Please enter a valid email address.</p>}
-      {status === 'error' && <p className="field-error">Something went wrong. Please try again.</p>}
+    <form onSubmit={form.handleSubmit} noValidate className="max-w-md mx-auto">
+      <EmailField form={form} buttonText="Notify me" />
     </form>
   )
 }
@@ -115,7 +82,7 @@ export default function Membership() {
           Opening soon
         </span>
         <h1 className="text-3xl md:text-5xl font-extrabold text-brand mb-2">
-          Turkish with Aylin<svg viewBox="0 0 10 10" aria-label="plus" className="ml-1 inline-block h-[0.7em] w-[0.7em] align-[0.02em] text-[#C9A24A]"><path d="M5 0.5v9M0.5 5h9" stroke="currentColor" strokeWidth="2.6" /></svg>
+          Turkish with Aylin<svg viewBox="0 0 10 10" aria-label="plus" className="ml-1 inline-block h-[0.7em] w-[0.7em] align-[0.02em] text-gold"><path d="M5 0.5v9M0.5 5h9" stroke="currentColor" strokeWidth="2.6" /></svg>
         </h1>
         <p className="text-sm md:text-base font-semibold uppercase tracking-[0.2em] text-muted mb-6">More Turkish. More progress.</p>
         <p className="text-lg text-muted max-w-xl mx-auto mb-8">

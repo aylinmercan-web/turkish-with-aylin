@@ -71,7 +71,7 @@ const posts = [
         t: 'Learn the alphabet and the sounds first. Then learn the most common suffixes as patterns, not as rules. Read easy texts at your level and listen to them at the same time. And speak from the first week, even if you only know ten words. Turkish people are famously happy when a foreigner tries to speak their language, and every “Merhaba!” will be rewarded with a big smile.',
       },
       {
-        t: 'You can start right here: on this site you will find free graded readings from A1 to B2, a conjugation practice and a flashcard game with everyday Turkish phrases.',
+        t: 'You can start right here: on this site you will find free graded readings from A1 to B2, a conjugation practice and a free level test.',
       },
       {
         cta: {
@@ -170,7 +170,7 @@ const posts = [
       },
       { h2: 'Start small' },
       {
-        t: 'You don’t need to learn all 25 phrases at once. Start with “Kolay gelsin” and “Bu ne kadar?” this week, and use them every day. You will be surprised how warmly people react. When you want to go further, practise these situations with the flashcard game on this site, or let’s practise them together in a lesson.',
+        t: 'You don’t need to learn all 25 phrases at once. Start with “Kolay gelsin” and “Bu ne kadar?” this week, and use them every day. You will be surprised how warmly people react. When you want to go further, get the free PDF guide below, or let’s practise them together in a lesson.',
       },
       {
         guide: {

@@ -28,10 +28,10 @@ export default function Nav() {
   const linkStyle = (href) => {
     const active = (href === '/blog' && path.startsWith('/blog')) || (href === '/membership' && path === '/membership')
     if (href === '/#booking')
-      return 'whitespace-nowrap rounded-full bg-[#F3DFA2] px-4 py-1.5 text-sm font-semibold text-[#0B3D45] shadow-sm hover:bg-[#F7E8BC] transition-colors'
+      return 'whitespace-nowrap rounded-full bg-accent px-4 py-1.5 text-sm font-semibold text-deep shadow-sm hover:bg-accent-light transition-colors'
     if (href === '/membership')
-      return `whitespace-nowrap rounded-full border px-4 py-1.5 text-sm font-semibold transition-colors ${active ? 'border-[#F3DFA2] border-2 bg-[#F3DFA2]/15 text-[#F3DFA2]' : 'border-[#F3DFA2]/60 text-[#F3DFA2] hover:bg-[#F3DFA2]/10'}`
-    return `whitespace-nowrap rounded-full border px-3.5 py-1.5 text-sm font-medium transition-colors ${active ? 'border-[#F3DFA2] bg-white/15 text-white' : 'border-white/15 text-white/85 hover:border-white/40 hover:text-white'}`
+      return `whitespace-nowrap rounded-full border px-4 py-1.5 text-sm font-semibold transition-colors ${active ? 'border-accent border-2 bg-accent/15 text-accent' : 'border-accent/60 text-accent hover:bg-accent/10'}`
+    return `whitespace-nowrap rounded-full border px-3.5 py-1.5 text-sm font-medium transition-colors ${active ? 'border-accent bg-white/15 text-white' : 'border-white/15 text-white/85 hover:border-white/40 hover:text-white'}`
   }
 
   return (
@@ -49,9 +49,9 @@ export default function Nav() {
         >
           <span className="flex flex-col whitespace-nowrap">
             <span className="font-serif font-medium text-[1.35rem] leading-none tracking-[-0.01em]">
-              Turkish with <em lang="tr" className="font-serif font-normal italic text-[#F3DFA2]">Aylin</em>
+              Turkish with <em lang="tr" className="font-serif font-normal italic text-accent">Aylin</em>
             </span>
-            <span className="mt-1.5 border-t border-[#F3DFA2]/50 pt-1 text-[10px] font-medium tracking-[0.2em] text-white/75">
+            <span className="mt-1.5 border-t border-accent/50 pt-1 text-[10px] font-medium tracking-[0.2em] text-white/75">
               Real Turkish. Real Progress.
             </span>
           </span>

@@ -1,28 +1,11 @@
-import { useState } from 'react'
 import { subscribeWordOfTheDay } from '../api/newsletter'
-
-const validEmail = (email) => /^\S+@\S+\.\S+$/.test(email)
+import useEmailForm from '../hooks/useEmailForm'
+import EmailField from './forms/EmailField'
 
 export function WordSignup({ dark = false }) {
-  const [email, setEmail] = useState('')
-  const [status, setStatus] = useState('idle')
+  const form = useEmailForm(subscribeWordOfTheDay)
 
-  const handleSubmit = async (e) => {
-    e.preventDefault()
-    if (!validEmail(email)) {
-      setStatus('invalid')
-      return
-    }
-    setStatus('sending')
-    try {
-      await subscribeWordOfTheDay(email)
-      setStatus('done')
-    } catch {
-      setStatus('error')
-    }
-  }
-
-  if (status === 'done') {
+  if (form.status === 'done') {
     return (
       <p className={`text-sm font-semibold ${dark ? 'text-white' : 'text-brand'}`}>
         Almost there! Please check your inbox and click the link to confirm your subscription.
@@ -34,29 +17,12 @@ export function WordSignup({ dark = false }) {
   }
 
   return (
-    <form onSubmit={handleSubmit} noValidate className="w-full max-w-md">
-      <div className="flex flex-col sm:flex-row gap-2">
-        <input
-          type="email"
-          value={email}
-          onChange={(e) => {
-            setEmail(e.target.value)
-            setStatus('idle')
-          }}
-          placeholder="you@example.com"
-          aria-label="Email"
-          className="field-input"
-        />
-        <button
-          type="submit"
-          disabled={status === 'sending'}
-          className="whitespace-nowrap rounded-lg bg-primary px-5 py-3 text-sm font-bold text-white shadow hover:bg-primary-dark disabled:opacity-60"
-        >
-          Subscribe free
-        </button>
-      </div>
-      {status === 'invalid' && <p className="field-error">Please enter a valid email address.</p>}
-      {status === 'error' && <p className="field-error">Something went wrong. Please try again.</p>}
+    <form onSubmit={form.handleSubmit} noValidate className="w-full max-w-md">
+      <EmailField
+        form={form}
+        buttonText="Subscribe free"
+        buttonClassName="rounded-lg bg-primary px-5 py-3 text-sm font-bold text-white shadow hover:bg-primary-dark"
+      />
       <p className={`mt-2 text-xs ${dark ? 'text-white/80' : 'text-muted'}`}>One email a day. Unsubscribe any time.</p>
     </form>
   )

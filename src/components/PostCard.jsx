@@ -1,16 +1,9 @@
 import { categoryOf, formatDate } from '../data/posts'
 
-const levelColors = {
-  A1: 'bg-primary/10 text-brand dark:bg-primary/40',
-  A2: 'bg-primary/10 text-brand dark:bg-primary/40',
-  B1: 'bg-primary/10 text-brand dark:bg-primary/40',
-  B2: 'bg-primary/10 text-brand dark:bg-primary/40',
-}
-
 export function LevelBadge({ level }) {
   if (!level) return null
   return (
-    <span className={`rounded-md px-2 py-0.5 text-xs font-extrabold ${levelColors[level] || 'bg-soft text-ink'}`}>
+    <span className="rounded-md bg-primary/10 px-2 py-0.5 text-xs font-extrabold text-brand dark:bg-primary/40">
       {level}
     </span>
   )

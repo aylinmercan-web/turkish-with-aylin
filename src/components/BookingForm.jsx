@@ -1,5 +1,8 @@
 import { useEffect, useState } from 'react'
 import { sendForm } from '../api/axiosInstance'
+import { isValidEmail } from '../utils/validation'
+import { onTrialRequest } from '../utils/trial'
+import { levels } from '../data/levelTest'
 import TrialBanner from './TrialBanner'
 
 const initialForm = { name: '', email: '', type: 'private', level: '', date: '', reason: '', message: '' }
@@ -7,7 +10,7 @@ const initialForm = { name: '', email: '', type: 'private', level: '', date: '',
 function validate(form) {
   const errors = {}
   if (form.name.trim().length < 3) errors.name = 'Name must be at least 3 characters.'
-  if (!/^\S+@\S+\.\S+$/.test(form.email)) errors.email = 'Please enter a valid email address.'
+  if (!isValidEmail(form.email)) errors.email = 'Please enter a valid email address.'
   if (!form.level) errors.level = 'Please select a level.'
   if (form.type !== 'group' && !form.date) errors.date = 'Please select a date.'
   if (form.type === 'trial' && form.reason.trim().length < 10) errors.reason = 'Please tell me a little about why you want to learn Turkish.'
@@ -19,17 +22,15 @@ export default function BookingForm() {
   const [errors, setErrors] = useState({})
   const [status, setStatus] = useState('idle')
 
-  useEffect(() => {
-    const openTrial = () => {
-      if (window.location.hash !== '#trial') return
-      const level = new URLSearchParams(window.location.search).get('level')
-      setForm((f) => ({ ...f, type: 'trial', level: ['A1', 'A2', 'B1', 'B2', 'C1'].includes(level) ? level : f.level }))
-      document.getElementById('booking')?.scrollIntoView({ behavior: 'smooth' })
-    }
-    openTrial()
-    window.addEventListener('hashchange', openTrial)
-    return () => window.removeEventListener('hashchange', openTrial)
-  }, [])
+  useEffect(
+    () =>
+      onTrialRequest(() => {
+        const level = new URLSearchParams(window.location.search).get('level')
+        setForm((f) => ({ ...f, type: 'trial', level: levels.includes(level) ? level : f.level }))
+        document.getElementById('booking')?.scrollIntoView({ behavior: 'smooth' })
+      }),
+    [],
+  )
 
   const handleChange = (e) => {
     const { name, value } = e.target
