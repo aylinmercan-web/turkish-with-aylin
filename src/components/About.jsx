@@ -19,10 +19,10 @@ export default function About() {
           controls
           playsInline
           preload="none"
-          poster="/video/aylin-tanitim-poster.jpg"
+          poster="/video/aylin-intro-poster.jpg"
           className="w-full rounded-2xl shadow-lg border border-line mb-8 bg-black aspect-video"
         >
-          <source src="/video/aylin-tanitim.mp4" type="video/mp4" />
+          <source src="/video/aylin-intro.mp4" type="video/mp4" />
         </video>
 
         <ul className="flex flex-wrap justify-center gap-2 mb-8">
