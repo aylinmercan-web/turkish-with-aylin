@@ -64,6 +64,8 @@ export const questions = [
   { level: 'C1', prompt: 'Bu sorunun çözümü için henüz ___ bir adım atılmadı.', options: ['somut', 'katı', 'sert', 'yoğun'] },
 ]
 
+export const displayLevel = (result) => (levels.includes(result) ? result : 'A1')
+
 export function scoreTest(answers) {
   const byLevel = Object.fromEntries(levels.map((l) => [l, 0]))
   questions.forEach((q, i) => {
