@@ -37,7 +37,8 @@
 }
 
 html {
-  scroll-padding-top: 4.5rem;
+  scroll-padding-top: 5.5rem;
+  @apply lg:[scroll-padding-top:4.5rem];
 }
 
 body {

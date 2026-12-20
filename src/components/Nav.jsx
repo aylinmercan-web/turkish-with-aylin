@@ -22,7 +22,7 @@ export default function Nav() {
     setOpen(false)
     if (!href.startsWith('/#') || !isHome()) return
     e.preventDefault()
-    document.querySelector(href.slice(1))?.scrollIntoView({ behavior: 'smooth' })
+    requestAnimationFrame(() => document.querySelector(href.slice(1))?.scrollIntoView({ behavior: 'smooth' }))
   }
 
   const linkStyle = (href) => {

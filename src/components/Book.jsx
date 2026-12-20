@@ -60,6 +60,8 @@ function CatCity() {
       <img
         src={catCityCover}
         alt="Cat City İstanbul book cover"
+        width="510"
+        height="720"
         className="w-56 md:w-72 rounded-lg shadow-xl rotate-[-2deg] flex-shrink-0"
         loading="lazy"
       />
@@ -94,6 +96,8 @@ function CatCityA2() {
       <img
         src={catCityA2Cover}
         alt="Cat City İstanbul A2 book cover"
+        width="600"
+        height="849"
         className="w-24 md:w-32 rounded-md shadow-lg flex-shrink-0"
         loading="lazy"
       />
@@ -119,6 +123,8 @@ function CaseBook() {
       <img
         src={caseCover}
         alt="Hangi Durum Eki? book cover"
+        width="636"
+        height="900"
         className="w-56 md:w-72 rounded-lg shadow-xl rotate-[2deg] flex-shrink-0"
         loading="lazy"
       />

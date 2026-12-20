@@ -13,6 +13,8 @@ const guides = [
     title: 'Survival Turkish for Expats',
     label: 'Free PDF · A1 · 21 pages',
     cover: expatsCover,
+    width: 560,
+    height: 794,
     file: '/guides/survival-turkish-for-expats.pdf',
     text: '78 everyday phrases for life in Turkey: neighbours, the pazar, deliveries, paperwork, the pharmacy and getting around. With short conversations and culture notes.',
   },
@@ -22,6 +24,8 @@ const guides = [
     titleLang: 'tr',
     label: 'Free sample · All levels · 22 pages',
     cover: caseCover,
+    width: 636,
+    height: 900,
     file: '/hangi-durum-eki-ornek.pdf',
     text: '30 Turkish verbs and the case they take, with everyday examples and 30 exercises. A free taste of my grammar book.',
     more: { href: '#book', text: 'See the full book: 500 verbs →' },
@@ -54,6 +58,8 @@ function GuideCard({ guide }) {
       <img
         src={guide.cover}
         alt={`${guide.title} cover`}
+        width={guide.width}
+        height={guide.height}
         loading="lazy"
         className="w-40 md:w-48 mx-auto md:mx-0 rounded-lg shadow-lg flex-shrink-0 mb-6 md:mb-0"
       />
