@@ -57,7 +57,7 @@ export default function GroupClasses() {
                   </span>
                 )}
               </div>
-              <h3 className="text-lg font-bold text-ink mb-2">{g.title}</h3>
+              <h3 className="text-lg font-medium text-ink mb-2">{g.title}</h3>
               <p className="text-sm text-ink leading-relaxed mb-4 flex-1">{g.text}</p>
               <ul className="text-xs font-semibold text-brand mb-4 space-y-1">
                 {g.info.map((i) => (

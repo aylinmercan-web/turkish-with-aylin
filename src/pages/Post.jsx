@@ -39,7 +39,7 @@ function Block({ block, showAll }) {
 
   if (block.h2) {
     return (
-      <h2 lang="en" className="mt-8 mb-1 text-xl font-bold text-ink">
+      <h2 lang="en" className="mt-8 mb-1 text-xl font-medium text-ink">
         {block.h2}
       </h2>
     )
@@ -161,7 +161,7 @@ export default function Post({ slug }) {
     return (
       <>
         <main className="px-6 py-20 text-center">
-          <h1 className="text-2xl font-bold text-ink mb-4">Yazı bulunamadı · Post not found</h1>
+          <h1 className="text-2xl font-medium text-ink mb-4">Yazı bulunamadı · Post not found</h1>
           <a href="/blog" className="text-brand font-semibold underline">
             Blog
           </a>
@@ -183,7 +183,7 @@ export default function Post({ slug }) {
           <div className="mt-6 mb-3">
             <PostMeta post={post} long />
           </div>
-          <h1 lang={post.lang || 'tr'} className="text-3xl md:text-4xl font-extrabold text-ink">
+          <h1 lang={post.lang || 'tr'} className="text-3xl md:text-4xl font-medium text-ink">
             {post.title}
           </h1>
           <p lang={post.lang === 'en' ? 'tr' : 'en'} className="text-lg text-muted mt-1 mb-6">{post.titleEn}</p>
@@ -214,7 +214,7 @@ export default function Post({ slug }) {
 
           {post.glossary && (
             <section className="mt-10">
-              <h2 className="text-xl font-bold text-ink mb-4">
+              <h2 className="text-xl font-medium text-ink mb-4">
                 <span lang="tr">Kelimeler</span> <span className="text-sm font-normal text-muted">· Key words</span>
               </h2>
               <dl className="grid sm:grid-cols-2 gap-x-6 gap-y-2">
@@ -232,7 +232,7 @@ export default function Post({ slug }) {
 
           {post.note && (
             <aside className="mt-10 rounded-2xl bg-cream border border-line p-5">
-              <h2 className="font-bold text-ink mb-1">
+              <h2 className="font-medium text-ink mb-1">
                 <span lang="tr">Biliyor muydunuz?</span> <span className="text-sm font-normal text-muted">· Did you know?</span>
               </h2>
               <p lang="tr" className="text-sm text-ink leading-relaxed">
@@ -243,7 +243,7 @@ export default function Post({ slug }) {
           )}
 
           <section className="mt-10 rounded-2xl bg-hero p-6 text-center text-white">
-            <h2 className="text-xl font-bold mb-1" lang="tr">
+            <h2 className="text-xl font-medium mb-1" lang="tr">
               Bu konuyu Türkçe konuşalım mı?
             </h2>
             <p className="text-white/90 text-sm mb-5">
@@ -259,7 +259,7 @@ export default function Post({ slug }) {
         </article>
 
         <section className="max-w-2xl mx-auto mt-12 rounded-2xl border border-line bg-card p-6 text-center">
-          <h2 className="text-lg font-bold text-ink mb-1">Get a Turkish word every day</h2>
+          <h2 className="text-lg font-medium text-ink mb-1">Get a Turkish word every day</h2>
           <p className="text-sm text-muted mb-4">A new word or expression in your inbox every morning, with examples. Free.</p>
           <div className="flex justify-center">
             <WordSignup />
@@ -268,7 +268,7 @@ export default function Post({ slug }) {
 
         {related.length > 0 && (
           <section className="max-w-4xl mx-auto mt-16">
-            <h2 lang="tr" className="text-xl font-bold text-ink mb-6 text-center">
+            <h2 lang="tr" className="text-xl font-medium text-ink mb-6 text-center">
               Diğer yazılar
             </h2>
             <div className="grid md:grid-cols-2 gap-6 max-w-2xl mx-auto">

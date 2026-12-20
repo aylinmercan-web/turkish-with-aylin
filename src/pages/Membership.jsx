@@ -81,7 +81,7 @@ export default function Membership() {
         <span className="inline-block rounded-full bg-accent px-4 py-1 text-xs font-bold uppercase tracking-wider text-deep mb-5">
           Opening soon
         </span>
-        <h1 className="text-3xl md:text-5xl font-extrabold text-brand mb-2">
+        <h1 className="font-display text-3xl md:text-5xl font-extrabold text-brand mb-2">
           Turkish with Aylin<svg viewBox="0 0 10 10" aria-label="plus" className="ml-1 inline-block h-[0.7em] w-[0.7em] align-[0.02em] text-gold"><path d="M5 0.5v9M0.5 5h9" stroke="currentColor" strokeWidth="2.6" /></svg>
         </h1>
         <p className="text-sm md:text-base font-semibold uppercase tracking-[0.2em] text-muted mb-6">More Turkish. More progress.</p>
@@ -100,7 +100,7 @@ export default function Membership() {
             {included.map((i) => (
               <div key={i.title} className="rounded-2xl border border-line bg-card p-5 shadow-sm">
                 <div className="text-3xl mb-2">{i.icon}</div>
-                <h3 className="font-bold text-ink mb-1">{i.title}</h3>
+                <h3 className="font-medium text-ink mb-1">{i.title}</h3>
                 <p className="text-sm text-muted">{i.text}</p>
               </div>
             ))}
@@ -145,7 +145,7 @@ export default function Membership() {
                     Limited
                   </span>
                 )}
-                <h3 className="font-bold text-ink mb-2">{p.name}</h3>
+                <h3 className="font-medium text-ink mb-2">{p.name}</h3>
                 <p className="mb-2">
                   <span className="text-4xl font-extrabold text-ink">{p.price}</span>
                   <span className="text-muted"> {p.period}</span>
@@ -169,7 +169,7 @@ export default function Membership() {
             ))}
           </div>
           <div className="mt-12 text-center">
-            <h3 className="text-xl font-bold text-ink mb-4">Be the first to know</h3>
+            <h3 className="text-xl font-medium text-ink mb-4">Be the first to know</h3>
             <Waitlist />
           </div>
         </div>

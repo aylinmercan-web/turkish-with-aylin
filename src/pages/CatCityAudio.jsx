@@ -102,7 +102,7 @@ export default function CatCityAudio() {
           <img src={catCityCover} alt="Cat City İstanbul" className="w-32 rounded-lg shadow-xl rotate-[-2deg]" />
           <div className="text-center sm:text-left">
             <p lang="tr" className="text-white/90 font-semibold mb-1">Simit'in Maceraları</p>
-            <h1 className="text-3xl md:text-4xl font-extrabold text-white mb-2">
+            <h1 className="text-3xl md:text-4xl font-medium text-white mb-2">
               Cat City <span lang="tr">İstanbul</span>
             </h1>
             <p lang="tr" className="text-white font-medium">Hikâyeleri dinleyin. Yazarın kendi sesinden.</p>
@@ -122,7 +122,7 @@ export default function CatCityAudio() {
               >
                 <div className="flex items-baseline gap-3 mb-3">
                   <span className="text-xs font-bold uppercase tracking-wide text-brand">Bölüm {i + 1}</span>
-                  <h2 lang="tr" className="text-lg font-bold text-ink">{c.tr}</h2>
+                  <h2 lang="tr" className="text-lg font-medium text-ink">{c.tr}</h2>
                   <span className="text-sm text-muted">{c.en}</span>
                 </div>
                 <audio controls preload="none" src={`/audio/${folder}/cat-city-bolum-${i + 1}.mp3`} className="w-full" />

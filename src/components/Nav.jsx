@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import ThemeToggle from './ThemeToggle'
 import { currentPath } from '../utils/path'
 
@@ -16,6 +16,18 @@ const isHome = () => currentPath() === '/'
 
 export default function Nav() {
   const [open, setOpen] = useState(false)
+  const barRef = useRef(null)
+
+  useEffect(() => {
+    const bar = barRef.current
+    const keepSectionsBelowBar = () => {
+      document.documentElement.style.scrollPaddingTop = `${bar.offsetHeight}px`
+    }
+    keepSectionsBelowBar()
+    const observer = new ResizeObserver(keepSectionsBelowBar)
+    observer.observe(bar)
+    return () => observer.disconnect()
+  }, [])
   const path = currentPath()
 
   const handleClick = (e, href) => {
@@ -36,7 +48,7 @@ export default function Nav() {
 
   return (
     <div className="sticky top-0 z-40 bg-hero shadow-sm">
-      <nav className="max-w-6xl mx-auto px-6 py-3 flex items-center gap-2">
+      <nav ref={barRef} className="max-w-6xl mx-auto px-6 py-3 flex items-center gap-2">
         <a
           href="/"
           onClick={(e) => {

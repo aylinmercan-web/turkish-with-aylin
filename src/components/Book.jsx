@@ -68,7 +68,7 @@ function CatCity() {
 
       <div lang="en">
         <p className="text-xs font-bold uppercase tracking-widest text-brand mb-2">A1 Turkish reader</p>
-        <h3 className="text-3xl md:text-4xl font-extrabold text-ink mb-1">
+        <h3 className="text-3xl md:text-4xl font-medium text-ink mb-1">
           Cat City <span lang="tr">İstanbul</span>
         </h3>
         <p lang="tr" className="text-lg font-semibold text-brand mb-5">Simit'in Maceraları</p>
@@ -105,7 +105,7 @@ function CatCityA2() {
         <span className="inline-block rounded-full bg-accent px-3 py-1 text-xs font-bold uppercase tracking-wide text-deep mb-2">
           <span lang="tr">Yakında</span> · Coming soon
         </span>
-        <h3 className="text-xl md:text-2xl font-extrabold text-ink">
+        <h3 className="text-xl md:text-2xl font-medium text-ink">
           Cat City <span lang="tr">İstanbul</span> · A2
         </h3>
         <p lang="tr" className="font-semibold text-brand mb-2">Simit'in Maceraları</p>
@@ -131,7 +131,7 @@ function CaseBook() {
 
       <div lang="en">
         <p className="text-xs font-bold uppercase tracking-widest text-brand mb-2">All levels · Turkish grammar</p>
-        <h3 lang="tr" className="text-3xl md:text-4xl font-extrabold text-ink mb-1">Hangi Durum Eki?</h3>
+        <h3 lang="tr" className="text-3xl md:text-4xl font-medium text-ink mb-1">Hangi Durum Eki?</h3>
         <p className="text-lg font-semibold text-brand mb-5">Which Grammatical Case?</p>
 
         <p className="text-ink leading-relaxed mb-5">

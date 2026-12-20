@@ -67,7 +67,7 @@ function GuideCard({ guide }) {
         <p className="text-xs font-bold uppercase tracking-wider text-brand mb-1">
           {guide.label}
         </p>
-        <h3 lang={guide.titleLang} className="text-xl md:text-2xl font-bold text-ink mb-2">{guide.title}</h3>
+        <h3 lang={guide.titleLang} className="text-xl md:text-2xl font-medium text-ink mb-2">{guide.title}</h3>
         <p className="text-sm text-muted mb-5">
           {guide.text}
           {guide.more && (
@@ -139,7 +139,7 @@ function LevelTestCard() {
       </div>
       <div className="flex-1">
         <p className="text-xs font-bold uppercase tracking-wider text-brand mb-1">Free test · 30 questions · 15 minutes</p>
-        <h3 className="text-xl md:text-2xl font-bold text-ink mb-2">What's my Turkish level?</h3>
+        <h3 className="text-xl md:text-2xl font-medium text-ink mb-2">What's my Turkish level?</h3>
         <p className="text-sm text-muted mb-5">
           Grammar, vocabulary and reading from A1 to C1. You see your level as soon as you finish, with tips on what to
           work on next.

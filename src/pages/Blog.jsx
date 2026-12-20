@@ -28,7 +28,7 @@ export default function Blog() {
     <>
       <header className="bg-hero pb-12">
         <div className="max-w-4xl mx-auto px-6 pt-12 text-center">
-          <h1 className="text-3xl md:text-4xl font-extrabold text-white mb-3">Blog</h1>
+          <h1 className="text-3xl md:text-4xl font-medium text-white mb-3">Blog</h1>
           <p lang="tr" className="text-white font-medium max-w-xl mx-auto">
             Türkçe okumalar, kelimeler, dil bilgisi, dil öğrenme ipuçları ve kültür.
           </p>

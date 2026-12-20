@@ -38,7 +38,6 @@
 
 html {
   scroll-padding-top: 5.5rem;
-  @apply lg:[scroll-padding-top:4.5rem];
 }
 
 body {
@@ -47,7 +46,9 @@ body {
 }
 
 h1, h2, h3 {
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 500;
+  letter-spacing: -0.01em;
 }
 
 .btn-primary {
