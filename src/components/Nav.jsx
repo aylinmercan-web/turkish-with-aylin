@@ -8,7 +8,7 @@ const links = [
   { href: '/#book', label: 'My Books' },
   { href: '/#guides', label: 'Free Resources' },
   { href: '/blog', label: 'Blog' },
-  { href: '/membership', label: 'Membership' },
+  { href: '/membership', label: 'Aylin+' },
   { href: '/#booking', label: 'Book a Lesson' },
 ]
 
