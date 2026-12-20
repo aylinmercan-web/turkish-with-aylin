@@ -21,12 +21,15 @@ export default function BookingForm() {
   const [form, setForm] = useState(initialForm)
   const [errors, setErrors] = useState({})
   const [status, setStatus] = useState('idle')
+  const [levelFromTest, setLevelFromTest] = useState(false)
 
   useEffect(
     () =>
       onTrialRequest(() => {
         const level = new URLSearchParams(window.location.search).get('level')
-        setForm((f) => ({ ...f, type: 'trial', level: levels.includes(level) ? level : f.level }))
+        const fromTest = levels.includes(level)
+        setLevelFromTest(fromTest)
+        setForm((f) => ({ ...f, type: 'trial', level: fromTest ? level : f.level }))
         document.getElementById('booking')?.scrollIntoView({ behavior: 'smooth' })
       }),
     [],
@@ -90,7 +93,7 @@ export default function BookingForm() {
               <option value="private">Private lesson</option>
               <option value="group">Group class</option>
             </select>
-            {form.type === 'trial' && (
+            {form.type === 'trial' && !levelFromTest && (
               <p className="mt-2 text-xs text-muted">
                 Not sure of your level?{' '}
                 <a href="/level-test" className="font-semibold text-brand underline underline-offset-2">
