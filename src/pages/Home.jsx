@@ -9,7 +9,7 @@ import BlogPreview from '../components/BlogPreview'
 import FreeGuides from '../components/FreeGuides'
 import WordOfTheDay from '../components/WordOfTheDay'
 import ConjugationPractice from '../components/ConjugationPractice'
-import BookingForm from '../components/BookingForm'
+import BookingSection from '../components/booking/BookingSection'
 
 export default function Home() {
   useEffect(() => {
@@ -30,7 +30,7 @@ export default function Home() {
       <WordOfTheDay />
       <ConjugationPractice />
       <BlogPreview />
-      <BookingForm />
+      <BookingSection />
     </>
   )
 }
