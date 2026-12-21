@@ -1,5 +1,6 @@
 import { site } from '../config'
 import WhatsAppIcon from './WhatsAppIcon'
+import ExamPrepGroup from './ExamPrepGroup'
 
 const groups = [
   {
@@ -78,6 +79,8 @@ export default function GroupClasses() {
             </div>
           ))}
         </div>
+
+        <ExamPrepGroup />
 
         <p className="text-sm text-muted text-center mt-8">
           All times are Istanbul time (GMT+3).

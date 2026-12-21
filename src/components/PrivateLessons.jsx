@@ -6,6 +6,7 @@ const features = [
   'Lessons planned around your goals',
   'Grammar and all four skills, in balance',
   'All levels, from complete beginner to advanced',
+  'Preparation for Turkish proficiency exams (TYS, TÖMER)',
   '30 or 60-minute lessons at flexible times',
   'Homework and feedback',
   'All lesson materials included',
