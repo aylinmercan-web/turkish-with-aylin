@@ -7,6 +7,80 @@ export const categories = [
 
 const posts = [
   {
+    slug: 'study-medicine-in-turkey-turkish-level',
+    lang: 'en',
+    seoTitle: 'Studying Medicine in Türkiye: Which Turkish Level Do You Need?',
+    category: 'learning',
+    date: '2026-12-21',
+    minutes: 5,
+    title: 'Studying Medicine in Türkiye: Which Turkish Level Do You Need?',
+    titleEn: 'Türkiye’de tıp okumak için hangi Türkçe seviyesi gerekir?',
+    summaryTr: 'Turkish-taught or English-taught, medical students in Türkiye need Turkish. Which level you need, when you need it and how to get there.',
+    summary: 'Want to study medicine in Türkiye? A Turkish teacher explains which Turkish level medical schools ask for, why English-taught programmes need Turkish too, and how to get ready in time.',
+    blocks: [
+      {
+        t: 'Türkiye has become one of the most popular places to study medicine for students from the Middle East, Central Asia and Africa. The universities are strong, the fees are reasonable and the diploma is recognised in many countries. If you are planning to study medicine here, one question comes first: how much Turkish do you really need?',
+      },
+      { h2: 'Turkish-taught programmes: C1' },
+      {
+        t: 'If your medical programme is taught in Turkish, you will usually need C1, the second-highest level. This is higher than many other programmes, where B2 can be enough. Medical lectures, textbooks and exams are in academic Turkish, so universities want you to be ready from day one.',
+      },
+      {
+        t: 'If you don’t have a C1 certificate when you start, most universities place you in a one-year Turkish preparatory programme (Türkçe hazırlık). Getting C1 before you arrive can save you that year.',
+      },
+      { h2: 'English-taught programmes: you still need Turkish' },
+      {
+        t: 'Many students choose an English-taught programme and think they can skip Turkish. You can’t, at least not for long. In the first years, lectures are in English. But in the clinical years you work in hospitals with Turkish patients, nurses and doctors, and bedside teaching often moves into Turkish. That is why many English-taught programmes expect B2 or C1 Turkish by the clinical years.',
+      },
+      {
+        t: 'And it makes sense: you can’t take a patient’s history if you don’t understand what they are telling you. These are some of the first sentences you will use every day:',
+      },
+      {
+        examples: [
+          { tr: 'Nereniz ağrıyor?', en: 'Where does it hurt?' },
+          { tr: 'Ne zamandan beri?', en: 'Since when?' },
+          { tr: 'Ateşiniz var mı?', en: 'Do you have a fever?' },
+          { tr: 'Düzenli kullandığınız bir ilaç var mı?', en: 'Do you take any medication regularly?' },
+          { tr: 'Derin nefes alın.', en: 'Take a deep breath.' },
+        ],
+      },
+      { h2: 'How do you get in?' },
+      {
+        t: 'Language is only one part of the application. Since 2023, most universities admit international students with the TR-YÖS exam, organised by ÖSYM and held in many countries. Some also accept SAT, IB or other international results. Medicine is one of the most competitive programmes, so check the exact requirements of each university early.',
+      },
+      {
+        tip: {
+          tr: 'Türkçeye üniversiteden önce başlayın. Bir yıl kazanırsınız.',
+          en: 'Start Turkish before university. Every month you study now is a month you save later.',
+        },
+      },
+      { h2: 'How long does it take to reach C1?' },
+      {
+        t: 'From zero, reaching C1 usually takes one and a half to two years of regular study. From B2, a few focused months of exam preparation can be enough. The earlier you start, the more relaxed your first year will be.',
+      },
+      {
+        guide: {
+          title: 'Free Turkish level test',
+          text: '30 questions from A1 to C1. Find out how far you are from your goal.',
+          button: 'Take the test',
+          link: '/level-test',
+        },
+      },
+      {
+        guide: {
+          title: 'How to Prepare for the Turkish Proficiency Exam',
+          text: 'What the TYS and TÖMER exams look like, and how to prepare for each part.',
+          button: 'Read the guide',
+          link: '/blog/turkish-proficiency-exam-tys-tomer',
+        },
+      },
+      { h2: 'Preparing with me' },
+      {
+        t: 'In 1-to-1 lessons I can help you from your first words all the way to exam level. I am also planning a TYS & TÖMER exam camp for students at B2 level or above. If you are not sure where to start, write to me and tell me your level and your plans.',
+      },
+    ],
+  },
+  {
     slug: 'turkish-proficiency-exam-tys-tomer',
     lang: 'en',
     seoTitle: 'How to Prepare for the Turkish Proficiency Exam (TYS & TÖMER)',
