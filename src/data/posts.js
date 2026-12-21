@@ -7,6 +7,102 @@ export const categories = [
 
 const posts = [
   {
+    slug: 'turkish-proficiency-exam-tys-tomer',
+    lang: 'en',
+    seoTitle: 'How to Prepare for the Turkish Proficiency Exam (TYS & TÖMER)',
+    category: 'learning',
+    date: '2026-12-21',
+    minutes: 6,
+    title: 'How to Prepare for the Turkish Proficiency Exam',
+    titleEn: 'Türkçe yeterlik sınavına nasıl hazırlanılır?',
+    summaryTr: 'Planning to study in Türkiye? What the TYS and TÖMER exams are, which level universities ask for, and how to prepare for each part.',
+    summary: 'Planning to study in Türkiye? A Turkish teacher explains the TYS and TÖMER exams, which level universities ask for, and how to prepare for reading, listening, writing and speaking.',
+    blocks: [
+      {
+        t: 'Every year thousands of international students come to Türkiye for a bachelor’s, a master’s or a medical degree. If your programme is taught in Turkish, your university will ask you to prove your level with a Turkish proficiency certificate. More and more of my new students write to me with exactly this goal, so here is what you need to know.',
+      },
+      { h2: 'Which level do you need?' },
+      {
+        t: 'Most universities ask for B2 or C1. Many ask for C1 for programmes taught in Turkish. Some accept B2 and expect you to reach C1 before you graduate. The rules differ from university to university and from programme to programme, so always check the official page of the university you are applying to.',
+      },
+      {
+        t: 'If you don’t have the certificate yet, most universities first place you in a Turkish preparatory year (Türkçe hazırlık). A good exam result can save you that year.',
+      },
+      { h2: 'TYS: the Turkish Proficiency Exam' },
+      {
+        t: 'TYS (Türkçe Yeterlik Sınavı) is the exam of the Yunus Emre Institute. It takes place in Türkiye and at Yunus Emre Institute centres around the world, a few times a year. It tests four skills: reading, listening, writing and speaking, and the whole exam takes about three hours.',
+      },
+      {
+        t: 'Every skill counts. You need at least half of the points in each part, so a strong reading score cannot make up for a weak speaking score. Depending on your total score, you receive a B2, C1 or C2 certificate.',
+      },
+      { h2: 'TÖMER exams' },
+      {
+        t: 'TÖMER is not one single exam. Many Turkish universities have their own Turkish language centre, often called TÖMER, and each centre runs its own proficiency exam. The best known is Ankara University TÖMER, founded in 1984; its exam is now also offered internationally under the name TürkYet. Score bands and the validity of the certificate differ between centres, so find out which certificates your university accepts before you register.',
+      },
+      { h2: 'How to prepare for each part' },
+      {
+        t: 'Reading. The texts at B2 and C1 are longer and more formal than everyday Turkish. Read news articles, opinion columns and short academic texts every day. After each text, say the main idea in one sentence.',
+      },
+      {
+        t: 'Listening. Listen to the news, interviews and podcasts in Turkish, not only conversations. Try listening once without the transcript, then once with it, and write down the phrases you missed.',
+      },
+      {
+        t: 'Writing. For many students this is the weakest part. Practise short opinion essays with a clear plan: an introduction, two or three arguments and a conclusion. Learn the linking words that make your text flow:',
+      },
+      {
+        examples: [
+          { tr: 'Öncelikle', en: 'First of all' },
+          { tr: 'Bunun yanı sıra', en: 'In addition to this' },
+          { tr: 'Buna karşın', en: 'On the other hand' },
+          { tr: 'Örneğin', en: 'For example' },
+          { tr: 'Sonuç olarak', en: 'In conclusion' },
+        ],
+      },
+      {
+        t: 'Speaking. You will need to describe, compare and give your opinion. Choose a topic, set a timer for two minutes and speak without stopping. Record yourself and listen back. It feels strange at first, but it works.',
+      },
+      {
+        t: 'Grammar. At this level the exam expects complex sentences: participles (‑An, ‑DIK), conditionals, the passive and causative, and reported speech. If these still feel shaky, work on them before you start exam practice.',
+      },
+      {
+        tip: {
+          tr: 'Sınavdan önce en az iki tam deneme sınavı çözün, süre tutarak.',
+          en: 'Before exam day, do at least two full practice exams with a timer. Knowing the format and the timing is half the work.',
+        },
+      },
+      { h2: 'How long does it take?' },
+      {
+        t: 'If you are already at B2, two or three months of focused preparation is usually enough to get used to the format and raise your score. If you are around B1, plan for more time: moving up a whole level takes several months of regular study. Start with your real level, not the level you hope to have.',
+      },
+      {
+        guide: {
+          title: 'Free Turkish level test',
+          text: '30 questions from A1 to C1. Find out where you are before you plan your preparation.',
+          button: 'Take the test',
+          link: '/level-test',
+        },
+      },
+      { h2: 'Preparing with me' },
+      {
+        t: 'I am planning a 3-month intensive exam camp for TYS and TÖMER: a small group on Zoom, twice a week, for students at B2 level or above. You can join the waitlist and I will let you know when the group opens. You can also prepare with me in 1-to-1 lessons.',
+      },
+      {
+        guide: {
+          title: 'TYS & TÖMER Exam Camp',
+          text: 'Small group, 12 weeks, 4 hours a week. Join the waitlist to be the first to know.',
+          button: 'Join the waitlist',
+          link: '/#groups',
+        },
+      },
+      {
+        source: {
+          tr: 'Official information on TYS: Yunus Emre Institute, tys.yee.org.tr',
+          url: 'https://tys.yee.org.tr',
+        },
+      },
+    ],
+  },
+  {
     slug: 'is-turkish-hard-to-learn',
     lang: 'en',
     seoTitle: 'Is Turkish Hard to Learn? An Honest Answer from a Turkish Teacher',
