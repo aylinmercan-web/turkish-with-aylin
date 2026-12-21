@@ -3,12 +3,22 @@ import { onTrialRequest } from '../../utils/trial'
 import { levels } from '../../data/levelTest'
 import { site } from '../../config'
 import LessonCalendar from './LessonCalendar'
+import LessonInfo from './LessonInfo'
 import BookingForm from '../BookingForm'
 
+const privateText = 'A 1-to-1 lesson planned around your goals: speaking, grammar, exam preparation or whatever you need.'
+
 const lessons = [
-  { id: 'trial', label: 'Free trial', duration: '25 min', calLink: 'turkishwithaylin/free-trial-lesson' },
-  { id: 'private30', label: 'Private lesson', duration: '30 min', calLink: 'turkishwithaylin/private-lesson-30-min' },
-  { id: 'private60', label: 'Private lesson', duration: '60 min', calLink: 'turkishwithaylin/private-lesson-60-min' },
+  {
+    id: 'trial',
+    label: 'Free trial',
+    title: 'Free trial lesson',
+    duration: '25 min',
+    text: "A free lesson to get to know each other. We'll talk about your goals, check your level and plan your lessons.",
+    calLink: 'turkishwithaylin/free-trial-lesson',
+  },
+  { id: 'private30', label: 'Private lesson', title: 'Private lesson', duration: '30 min', text: privateText, calLink: 'turkishwithaylin/private-lesson-30-min' },
+  { id: 'private60', label: 'Private lesson', title: 'Private lesson', duration: '60 min', text: privateText, calLink: 'turkishwithaylin/private-lesson-60-min' },
 ]
 
 function LessonTabs({ selected, onSelect }) {
@@ -54,14 +64,13 @@ export default function BookingSection() {
       <div className="max-w-5xl mx-auto">
         <h2 className="section-title mb-2 text-center">Book a Lesson</h2>
         <p className="text-muted mb-8 text-center">
-          Choose a lesson and pick a time. You'll see my free slots in your own time zone.
+          Choose a lesson and pick a time. My free slots are shown in your own time zone.
         </p>
 
         <LessonTabs selected={selected} onSelect={setSelected} />
 
-        <div className="bg-card rounded-2xl border border-line overflow-hidden">
-          <LessonCalendar calLink={lesson.calLink} notes={level && `Level test result: ${level}`} />
-        </div>
+        <LessonInfo lesson={lesson} />
+        <LessonCalendar calLink={lesson.calLink} notes={level && `Level test result: ${level}`} />
 
         <p className="text-sm text-muted text-center mt-6">
           Group class or a question?{' '}

@@ -24,7 +24,7 @@ export default function LessonCalendar({ calLink, notes }) {
 
   useEffect(() => {
     getCalApi({ namespace }).then((cal) => {
-      cal('ui', { theme, cssVarsPerTheme: brandColors, hideEventTypeDetails: false, layout: 'month_view' })
+      cal('ui', { theme, cssVarsPerTheme: brandColors, hideEventTypeDetails: true, layout: 'month_view' })
     })
   }, [theme])
 
