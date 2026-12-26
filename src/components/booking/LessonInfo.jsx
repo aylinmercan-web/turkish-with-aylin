@@ -13,7 +13,7 @@ export default function LessonInfo({ lesson }) {
 
       <div className="sm:border-l border-line sm:pl-8">
         <p className="text-sm font-semibold text-ink">
-          {lesson.title} · {lesson.duration} · Live on Zoom
+          {[lesson.title, lesson.duration, lesson.price !== 'Free' && lesson.price, 'Live on Zoom'].filter(Boolean).join(' · ')}
         </p>
         <p className="text-sm text-muted leading-relaxed">{lesson.text}</p>
       </div>

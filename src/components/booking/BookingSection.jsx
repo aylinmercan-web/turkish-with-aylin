@@ -5,6 +5,7 @@ import { site } from '../../config'
 import LessonCalendar from './LessonCalendar'
 import LessonInfo from './LessonInfo'
 import BookingForm from '../BookingForm'
+import { priceFor } from '../../data/prices'
 
 const privateText = 'A 1-to-1 lesson planned around your goals: speaking, grammar, exam preparation or whatever you need.'
 
@@ -15,10 +16,11 @@ const lessons = [
     title: 'Free trial lesson',
     duration: '25 min',
     text: "A free lesson to get to know each other. We'll talk about your goals, check your level and plan your lessons.",
+    price: 'Free',
     calLink: 'turkishwithaylin/free-trial-lesson',
   },
-  { id: 'private30', label: 'Private lesson', title: 'Private lesson', duration: '30 min', text: privateText, calLink: 'turkishwithaylin/private-lesson-30-min' },
-  { id: 'private60', label: 'Private lesson', title: 'Private lesson', duration: '60 min', text: privateText, calLink: 'turkishwithaylin/private-lesson-60-min' },
+  { id: 'private30', label: 'Private lesson', title: 'Private lesson', duration: '30 min', price: `$${priceFor('30 min')}`, text: privateText, calLink: 'turkishwithaylin/private-lesson-30-min' },
+  { id: 'private60', label: 'Private lesson', title: 'Private lesson', duration: '60 min', price: `$${priceFor('60 min')}`, text: privateText, calLink: 'turkishwithaylin/private-lesson-60-min' },
 ]
 
 function LessonTabs({ selected, onSelect }) {
@@ -34,7 +36,9 @@ function LessonTabs({ selected, onSelect }) {
           }`}
         >
           <span className="block text-sm font-semibold">{l.label}</span>
-          <span className={`block text-xs ${selected === l.id ? 'text-white/80' : 'text-muted'}`}>{l.duration}</span>
+          <span className={`block text-xs ${selected === l.id ? 'text-white/80' : 'text-muted'}`}>
+            {l.duration} · {l.price}
+          </span>
         </button>
       ))}
     </div>

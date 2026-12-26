@@ -1,6 +1,7 @@
 import { site } from '../config'
 import WhatsAppIcon from './WhatsAppIcon'
 import TrialBanner from './TrialBanner'
+import PrivatePrices from './PrivatePrices'
 
 const focuses = [
   { title: 'General Turkish', text: 'Grammar and all four skills, in balance' },
@@ -53,6 +54,7 @@ export default function PrivateLessons() {
           </div>
 
           <div className="mt-6 md:mt-0 flex flex-col gap-3 md:w-56 flex-shrink-0">
+            <PrivatePrices />
             <a href="#booking" onClick={toForm} className="btn-primary">
               Book a 1-to-1 lesson
             </a>

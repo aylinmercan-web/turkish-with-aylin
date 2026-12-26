@@ -7,7 +7,7 @@ import EmailField from '../components/forms/EmailField'
 export const membershipMeta = {
   title: 'Turkish with Aylin+ (Plus): Weekly Turkish Video Lessons | Membership',
   description:
-    'Turkish with Aylin Plus: a short Turkish video lesson and an interactive listening every week, one free 45-minute Speaking Club a month and 10% off private lessons. $7 a month.',
+    'Turkish with Aylin Plus: a short Turkish video lesson and an interactive listening every week, and one free 45-minute Speaking Club a month. $7 a month.',
 }
 
 const included = [
@@ -26,11 +26,6 @@ const included = [
     title: 'One free 45-minute Speaking Club every month',
     text: 'A live online speaking session for members, once a month. It doesn’t carry over to the next month.',
   },
-  {
-    icon: '🏷️',
-    title: '10% off private lessons',
-    text: 'On the lesson price, as long as you are a member.',
-  },
 ]
 
 const compare = [
@@ -41,7 +36,6 @@ const compare = [
   ['Members-only video lessons', false, true],
   ['Weekly interactive listening', false, true],
   ['Monthly 45-minute Speaking Club', false, true],
-  ['10% off private lessons', false, true],
 ]
 
 const plans = [{ name: 'Monthly', price: '$7', period: '/ month', note: 'Cancel any time.' }]
@@ -96,7 +90,7 @@ export default function Membership() {
       <section className="px-6 py-12 bg-mint/40">
         <div className="max-w-4xl mx-auto">
           <h2 className="section-title mb-8 text-center">What members get</h2>
-          <div className="grid sm:grid-cols-2 gap-4 max-w-3xl mx-auto">
+          <div className="grid sm:grid-cols-3 gap-4 max-w-4xl mx-auto">
             {included.map((i) => (
               <div key={i.title} className="rounded-2xl border border-line bg-card p-5 shadow-sm">
                 <div className="text-3xl mb-2">{i.icon}</div>
