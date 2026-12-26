@@ -32,7 +32,7 @@ export default function Footer() {
       <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
         <span className="inline-flex items-center gap-2">
           <TurkishFlag className="h-3 w-[18px] rounded-[2px]" />
-          <span className="font-serif text-ink">Turkish with <em>Aylin</em></span>
+          <span className="font-serif text-ink">Turkish with <span className="font-script text-[1.6em] leading-none">Aylin</span></span>
           · Turkish lessons and learning resources
         </span>
         <FooterLinks />

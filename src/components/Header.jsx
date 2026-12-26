@@ -1,4 +1,4 @@
-import profilFoto from '../assets/profil.jpeg'
+import portre from '../assets/portre.webp'
 
 const stats = [
   { value: '10+', label: 'Years Teaching' },
@@ -13,8 +13,8 @@ function scrollTo(e, href) {
 
 export default function Header() {
   return (
-    <header className="bg-hero flex items-center md:min-h-[78svh] bg-[radial-gradient(ellipse_at_top_left,rgba(255,255,255,0.08),transparent_60%)]">
-      <div className="w-full max-w-6xl mx-auto px-6 py-12 md:py-14 flex flex-col-reverse md:flex-row md:items-center gap-12 md:gap-16">
+    <header className="relative overflow-hidden bg-hero flex items-center md:min-h-[78svh] bg-[radial-gradient(ellipse_at_top_left,rgba(255,255,255,0.08),transparent_60%)]">
+      <div className="relative w-full max-w-6xl mx-auto px-6 py-12 md:py-14 flex flex-col-reverse md:flex-row md:items-center gap-12 md:gap-16">
         <div className="flex-1 text-center md:text-left">
           <p className="hero-up text-[11px] md:text-xs font-semibold tracking-[0.14em] md:tracking-[0.22em] uppercase text-accent mb-5">
             Turkish teacher &amp; communication coach
@@ -58,17 +58,11 @@ export default function Header() {
           </dl>
         </div>
 
-        <div style={{ animationDelay: '200ms' }} className="hero-up w-full max-w-[215px] md:max-w-[330px] lg:max-w-[390px] mx-auto md:mx-0 flex-shrink-0">
-          <div className="rounded-t-full rounded-b-md p-[3px] bg-accent/80 shadow-2xl">
-            <img
-              src={profilFoto}
-              alt="Aylin Mercan"
-              className="w-full aspect-[4/5] object-cover object-top rounded-t-full rounded-b-[5px]"
-              loading="eager"
-            />
-          </div>
+        <div className="md:hidden">
+          <img src={portre} alt="Aylin Mercan" className="hero-portrait w-[260px] mx-auto -mb-12" loading="eager" />
         </div>
       </div>
+      <img src={portre} alt="" aria-hidden="true" className="hero-portrait hidden md:block absolute right-[3%] bottom-0 h-[92%] w-auto" loading="eager" />
     </header>
   )
 }

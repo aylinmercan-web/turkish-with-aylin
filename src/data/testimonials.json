@@ -1,19 +1,48 @@
 [
   {
+    "id": 6,
+    "name": "Benjamin",
+    "lessons": "106 Turkish lessons",
+    "text": "I highly recommend Aylin as a Turkish teacher. She is very reliable and her conversation classes are well structured and very demanding (in the best possible way). I will never forget our first lesson where she made me speak for almost the whole duration of the class. Something I have never done before with another teacher. 😱 That was when I realized that I am capable of so much more than I thought. I decided to stick with her and since then I've made great progress. Thank you Aylin, you're the best! 😊",
+    "date": "Dec 9, 2025",
+    "highlight": "her conversation classes are well structured and very demanding",
+    "country": "DE"
+  },
+  {
     "id": 1,
     "name": "Judith Baker",
     "lessons": "103 Turkish lessons",
     "text": "AyLin is truly extraordinary. Her experience and professionalism immediately made an impact on my progress. I have worked with many teachers across four languages and AyLin is among the best.",
     "date": "Nov 22, 2022",
-    "highlight": "I have worked with many teachers across four languages and AyLin is among the best."
+    "highlight": "I have worked with many teachers across four languages and AyLin is among the best.",
+    "country": "US"
   },
   {
-    "id": 2,
-    "name": "Jose Escarce",
-    "lessons": "68 Turkish lessons",
-    "text": "All the lessons with Aylin are excellent and this one was no exception. We do many different things during the lessons, including studying grammar topic, reading and conversation, which makes for a superb experience. She also gives me homework assignments, which every couple of weeks include writing a short essay. This is extremely helpful as well. I recommend Aylin highly.",
-    "date": "Apr 19, 2025",
-    "highlight": "We do many different things during the lessons"
+    "id": 9,
+    "name": "Barbara Charra",
+    "lessons": "67 Turkish lessons",
+    "country": "GB",
+    "text": "Aylin is a fantastic teacher. I have been learning Turkish with her for a year now and she is very calm and explains very well. Her lessons are fun. I would definitely recommend learning with her!",
+    "date": "Dec 11, 2026",
+    "highlight": "she is very calm and explains very well"
+  },
+  {
+    "id": 5,
+    "name": "Anna Matsuba",
+    "lessons": "240 Turkish lessons",
+    "text": "I have taken over 200 lessons with Aylin. I have had some setbacks, convinced I could never learn Turkish. She has been encouraging and patient, repeating subjects that I struggled with and incorporating reading at a level I could handle. I would recommend her to anyone considering learning Turkish.",
+    "highlight": "She has been encouraging and patient",
+    "country": "US"
+  },
+  {
+    "id": 13,
+    "name": "Stavroula",
+    "lessons": "176 Turkish lessons",
+    "country": "GR",
+    "text": "Aylin's passion, expertise, and dedication to teaching Turkish combine to create a learning experience that is not only effective but also deeply enriching. In only a few lessons, I have done an enormous progress. Aylin has a way of making complex grammar rules, easy to understand. Learning with Aylin is a rewarding journey that I highly recommend.",
+    "date": "Jul 7, 2024",
+    "highlight": "In only a few lessons, I have done an enormous progress.",
+    "photo": "stavroula"
   },
   {
     "id": 3,
@@ -21,7 +50,44 @@
     "lessons": "78 Turkish lessons",
     "text": "Aylin is a great teacher! I've been studying Turkish language for over a year and had 5 teachers already. Aylin is by far the best! She explains well, gives good examples, encourages learning, makes learning fun and is flexible to suit my busy and ever changing schedule. She also has good materials and resources to ensure your learning. I am sure that Aylin will help you on your Turkish learning experience! She is a real teacher!",
     "date": "Mar 6, 2026",
-    "highlight": "Aylin is by far the best!"
+    "highlight": "Aylin is by far the best!",
+    "country": "US"
+  },
+  {
+    "id": 10,
+    "name": "John Murray",
+    "lessons": "25 Turkish lessons",
+    "country": "IE",
+    "text": "Aylın is an excellent teacher. She is very personable, prepares very well for the classes, explains everything very well, has a very friendly manner and is excellent in all respects. I would highly recommend Aylın as a Turkish teacher.",
+    "date": "Jun 24, 2026",
+    "highlight": "explains everything very well, has a very friendly manner"
+  },
+  {
+    "id": 2,
+    "name": "Jose Escarce",
+    "lessons": "68 Turkish lessons",
+    "text": "All the lessons with Aylin are excellent and this one was no exception. We do many different things during the lessons, including studying grammar topic, reading and conversation, which makes for a superb experience. She also gives me homework assignments, which every couple of weeks include writing a short essay. This is extremely helpful as well. I recommend Aylin highly.",
+    "date": "Apr 19, 2025",
+    "highlight": "We do many different things during the lessons",
+    "country": "US"
+  },
+  {
+    "id": 11,
+    "name": "Daria Muftakhova",
+    "lessons": "123 Turkish lessons",
+    "country": "RU",
+    "text": "Aylin is a perfect teacher if you want to start or continue learning Turkish. I began with her at the beginner level, and now, 1.5 years later, I’m still studying with her — but already at the advanced level. She explains every topic very clearly and precisely, and she is always calm, patient, and supportive. Every lesson is different: one day we focus on grammar, another day we practice speaking or listening. You will never be bored — instead, you’ll feel encouraged and truly satisfied with your progress in Turkish.",
+    "date": "Nov 29, 2025",
+    "highlight": "already at the advanced level"
+  },
+  {
+    "id": 7,
+    "name": "Julia Mizubayashi",
+    "lessons": "84 Turkish lessons",
+    "text": "Aylın is very professional and committed. She speaks very clearly and communicates openly. She sticks to Turkish almost all the time during the lesson, unless we really need to use English for my comprehension. We are working on the Yeni Istanbul textbook which allows me work on various types of exercises with her. Güzel derslerin için çok teşekkür ederim Aylın!",
+    "date": "Jun 11, 2025",
+    "highlight": "She sticks to Turkish almost all the time during the lesson",
+    "country": "JP"
   },
   {
     "id": 4,
@@ -29,6 +95,16 @@
     "lessons": "62 Turkish lessons",
     "text": "AyLin is one of the most effective teachers I've worked with. She really understands language learning, both from a theoretical perspective and how to put a plan into practice. I highly recommend working with her over an extended period of time.",
     "date": "Aug 21, 2022",
-    "highlight": "She really understands language learning"
+    "highlight": "She really understands language learning",
+    "country": "US"
+  },
+  {
+    "id": 12,
+    "name": "jkelly",
+    "lessons": "29 Turkish lessons",
+    "country": "CA",
+    "text": "I just came back from a trip to Turkey. My husband's family was so impressed with the way I could speak Turkish. I thank Aylin for her lessons. Without her I would not have been able to communicate the way I did. Aylin is an amazing teacher!!!",
+    "date": "Jun 30, 2023",
+    "highlight": "My husband's family was so impressed with the way I could speak Turkish."
   }
 ]

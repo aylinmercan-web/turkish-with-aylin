@@ -231,3 +231,17 @@ h1, h2, h3 {
     animation: none;
   }
 }
+
+.hero-portrait {
+  -webkit-mask-image: linear-gradient(to right, transparent 9%, #000 24%, #000 76%, transparent 91%), linear-gradient(to top, transparent 0, #000 25%);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to right, transparent 9%, #000 24%, #000 76%, transparent 91%), linear-gradient(to top, transparent 0, #000 25%);
+  mask-composite: intersect;
+}
+
+@media (min-width: 768px) {
+  .hero-portrait {
+    -webkit-mask-image: linear-gradient(to right, transparent 9%, #000 24%, #000 76%, transparent 91%);
+    mask-image: linear-gradient(to right, transparent 9%, #000 24%, #000 76%, transparent 91%);
+  }
+}
