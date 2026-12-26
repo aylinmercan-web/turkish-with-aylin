@@ -11,7 +11,7 @@ const groups = [
     info: ['Live on Zoom', '4–12 students', 'Evening group: Mon & Wed, 9 pm', 'Weekend group: Sat & Sun, 11 am', 'Twice a week × 2 hours (4 hours a week)', '4 months', 'Lesson materials included'],
     price: '$99',
     note: 'per month · 16 hours',
-    start: '4 January',
+    start: 'January 2027',
   },
   {
     level: 'A2',
@@ -20,7 +20,7 @@ const groups = [
     info: ['Live on Zoom', '4–12 students', 'Tue & Thu, 9 pm', 'Twice a week × 2 hours (4 hours a week)', '4 months', 'Lesson materials included'],
     price: '$99',
     note: 'per month · 16 hours',
-    start: '5 January',
+    start: 'January 2027',
   },
   {
     level: 'B1–B2',
@@ -72,6 +72,9 @@ export default function GroupClasses() {
                   <li key={i}>{i}</li>
                 ))}
               </ul>
+              {g.start && (
+                <p className="text-xs text-muted mb-3">The course will start once a minimum of 4 students have enrolled.</p>
+              )}
               {site.whatsapp && (
                 <a
                   href={whatsappLink(g.level, g.start)}
