@@ -1,5 +1,4 @@
 import testimonials from '../data/testimonials.json'
-import { site } from '../config'
 import TestimonialCard from './TestimonialCard'
 
 export default function Testimonials() {
@@ -16,18 +15,6 @@ export default function Testimonials() {
           ))}
         </div>
       </div>
-
-      <p className="text-xs text-muted text-center mt-8 px-6">
-        Real reviews from my students on italki.
-        {site.italki && (
-          <>
-            {' '}
-            <a href={site.italki} target="_blank" rel="noreferrer" className="text-brand font-semibold underline">
-              See all reviews
-            </a>
-          </>
-        )}
-      </p>
     </section>
   )
 }

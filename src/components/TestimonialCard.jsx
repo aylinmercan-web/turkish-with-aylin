@@ -1,8 +1,9 @@
 import { CA, DE, GB, GR, IE, JP, RU, US } from 'country-flag-icons/react/3x2'
+import julia from '../assets/julia.webp'
 import stavroula from '../assets/stavroula.webp'
 
 const flags = { CA, DE, GB, GR, IE, JP, RU, US }
-const photos = { stavroula }
+const photos = { julia, stavroula }
 
 function HighlightedText({ text, highlight }) {
   const start = highlight ? text.indexOf(highlight) : -1
@@ -41,7 +42,7 @@ export default function TestimonialCard({ item }) {
         <Avatar name={item.name} country={item.country} photo={item.photo} />
         <span>
           <span className="block font-semibold text-ink text-sm">{item.name}</span>
-          <span className="block text-xs text-muted">{item.lessons} · italki</span>
+          <span className="block text-xs text-muted">{item.lessons}</span>
         </span>
       </figcaption>
       <blockquote className="text-ink text-sm leading-relaxed line-clamp-6">
