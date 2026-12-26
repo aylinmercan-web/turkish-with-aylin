@@ -1,28 +1,34 @@
 import { site } from '../config'
 import WhatsAppIcon from './WhatsAppIcon'
 import ExamPrepGroup from './ExamPrepGroup'
+import PriceTag from './PriceTag'
 
 const groups = [
   {
     level: 'A1',
     title: 'Beginners',
     text: 'Start from zero: greetings, numbers, everyday phrases and the basics of Turkish grammar, step by step.',
-    info: ['Live on Zoom', '4–12 students', 'Evening group: Mon & Wed, 9 pm', 'Weekend group: Sat & Sun, 11 am', 'Twice a week × 90 min (3 hours a week)', '4 months', '$80 / month (12 hours)', 'Lesson materials included'],
+    info: ['Live on Zoom', '4–12 students', 'Evening group: Mon & Wed, 9 pm', 'Weekend group: Sat & Sun, 11 am', 'Twice a week × 2 hours (4 hours a week)', '4 months', 'Lesson materials included'],
+    price: '$99',
+    note: 'per month · 16 hours',
     start: '4 January',
   },
   {
     level: 'A2',
     title: 'Elementary',
     text: 'Build on the basics: talk about your day, your plans and your past, and handle everyday situations in Turkish.',
-    info: ['Live on Zoom', '4–12 students', 'Tue & Thu, 9 pm', 'Twice a week × 90 min (3 hours a week)', '4 months', '$80 / month (12 hours)', 'Lesson materials included'],
+    info: ['Live on Zoom', '4–12 students', 'Tue & Thu, 9 pm', 'Twice a week × 2 hours (4 hours a week)', '4 months', 'Lesson materials included'],
+    price: '$99',
+    note: 'per month · 16 hours',
     start: '5 January',
   },
   {
     level: 'B1–B2',
     title: 'Conversation Club',
     text: 'Speaking and listening only: real-life topics, discussions and role plays to help you speak fluently and confidently.',
-    info: ['Live on Zoom', '4–8 students', 'Fridays, 9 pm (90 minutes)', 'Join anytime, no end date', '$60 / month (4 lessons, 6 hours)'],
-    tag: 'Every Friday',
+    info: ['Live on Zoom', '4–8 students', 'Once a week × 90 min', 'Join anytime, no end date'],
+    price: '$60',
+    note: 'per month · 6 hours',
   },
 ]
 
@@ -47,14 +53,15 @@ export default function GroupClasses() {
           Learn together with other students in small groups. A fun way to practise more and keep motivated.
         </p>
 
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-3 gap-x-6 gap-y-16 pt-10">
           {groups.map((g) => (
-            <div key={g.level} className="bg-card rounded-2xl border border-line p-6 shadow-sm flex flex-col">
+            <div key={g.level} className="relative bg-card rounded-2xl border border-line p-6 shadow-sm flex flex-col">
+              <PriceTag price={g.price} note={g.note} />
               <div className="flex items-center gap-2 mb-3">
                 <span className="rounded-lg bg-accent px-3 py-1 text-sm font-extrabold text-deep">{g.level}</span>
-                {(g.start || g.tag) && (
+                {g.start && (
                   <span className="whitespace-nowrap rounded-full bg-primary px-3 py-1 text-xs font-bold uppercase tracking-wide text-white">
-                    {g.start ? `New group · ${g.start}` : g.tag}
+                    New group · {g.start}
                   </span>
                 )}
               </div>
