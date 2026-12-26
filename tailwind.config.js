@@ -38,6 +38,8 @@ export default {
         display: ['Poppins', 'sans-serif'],
         serif: ['Fraunces', 'Georgia', 'serif'],
         body: ['Inter', 'sans-serif'],
+        hand: ['Caveat', 'cursive'],
+        script: ['Sacramento', 'cursive'],
       },
     },
   },

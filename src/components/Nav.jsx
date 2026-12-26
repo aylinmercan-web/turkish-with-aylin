@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import ThemeToggle from './ThemeToggle'
 import { currentPath } from '../utils/path'
+import Logo from './Logo'
 
 const links = [
   { href: '/#about', label: 'About' },
@@ -59,14 +60,7 @@ export default function Nav() {
           }}
           className="mr-auto flex items-center gap-2 text-white font-bold text-lg"
         >
-          <span className="flex flex-col whitespace-nowrap">
-            <span className="font-serif font-medium text-[1.35rem] leading-none tracking-[-0.01em]">
-              Turkish with <em lang="tr" className="font-serif font-normal italic text-accent">Aylin</em>
-            </span>
-            <span className="mt-1.5 border-t border-accent/50 pt-1 text-[10px] font-medium tracking-[0.2em] text-white/75">
-              Real Turkish. Real Progress.
-            </span>
-          </span>
+          <Logo />
         </a>
 
         <div className="hidden lg:flex items-center gap-1.5">

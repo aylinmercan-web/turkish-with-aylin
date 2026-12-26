@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import Header from '../components/Header'
 import About from '../components/About'
+import SoundFamiliar from '../components/SoundFamiliar'
 import GroupClasses from '../components/GroupClasses'
 import PrivateLessons from '../components/PrivateLessons'
 import Testimonials from '../components/Testimonials'
@@ -21,6 +22,7 @@ export default function Home() {
   return (
     <>
       <Header />
+      <SoundFamiliar />
       <About />
       <Testimonials />
       <PrivateLessons />
