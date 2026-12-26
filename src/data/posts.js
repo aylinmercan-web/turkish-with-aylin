@@ -1134,6 +1134,13 @@ const posts = [
         },
       },
       {
+        video: {
+          id: '-YIaAkfhXWs',
+          title: 'Simit Nasıl Yapılır? (1977)',
+          caption: 'Simit Nasıl Yapılır? (1977) · How Is Simit Made? (1977). Video: TRT Arşiv (YouTube)',
+        },
+      },
+      {
         p: {
           tr: 'Simidi her yerde bulabilirsiniz: fırınlarda, kafelerde ve sokakta. Simitçiler simitleri kırmızı arabalarda ya da başlarının üstündeki tablalarda satar. Simit ucuz, lezzetli ve pratiktir. Bu yüzden öğrenciler de çalışanlar da simidi çok sever.',
           en: 'You can find simit everywhere: in bakeries, in cafés and on the street. Simit sellers (simitçi) sell them from red carts or from trays on their heads. Simit is cheap, tasty and practical, so students and workers alike love it.',
