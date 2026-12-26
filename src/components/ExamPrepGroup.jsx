@@ -3,6 +3,7 @@ import useEmailForm from '../hooks/useEmailForm'
 import EmailField from './forms/EmailField'
 import { sendForm } from '../api/axiosInstance'
 import { site } from '../config'
+import PrivacyNote from './forms/PrivacyNote'
 
 const exams = ['TYS', 'TÖMER', 'University exam', 'Not sure yet']
 
@@ -115,6 +116,7 @@ export default function ExamPrepGroup() {
                   and I'll tell you how to get ready.
                 </p>
               )}
+              <PrivacyNote dark />
             </>
           )}
         </form>

@@ -5,6 +5,7 @@ import { questions, levels, displayLevel } from '../../data/levelTest'
 import useEmailForm from '../../hooks/useEmailForm'
 import EmailField from '../forms/EmailField'
 import NewsletterCheckbox from '../forms/NewsletterCheckbox'
+import PrivacyNote from '../forms/PrivacyNote'
 
 export default function EmailGate({ score, onDone }) {
   const [news, setNews] = useState(false)
@@ -35,6 +36,7 @@ export default function EmailGate({ score, onDone }) {
       <form onSubmit={form.handleSubmit} noValidate className="max-w-md mx-auto text-left">
         <EmailField form={form} buttonText="See my level →" />
         <NewsletterCheckbox checked={news} onChange={setNews} />
+        <PrivacyNote />
       </form>
     </div>
   )

@@ -3,6 +3,7 @@ import { setPageMeta } from '../utils/meta'
 import { sendForm } from '../api/axiosInstance'
 import useEmailForm from '../hooks/useEmailForm'
 import EmailField from '../components/forms/EmailField'
+import PrivacyNote from '../components/forms/PrivacyNote'
 
 export const membershipMeta = {
   title: 'Turkish with Aylin+ (Plus): Weekly Turkish Video Lessons | Membership',
@@ -60,6 +61,7 @@ function Waitlist() {
   return (
     <form onSubmit={form.handleSubmit} noValidate className="max-w-md mx-auto">
       <EmailField form={form} buttonText="Notify me" />
+      <PrivacyNote className="text-center" />
     </form>
   )
 }

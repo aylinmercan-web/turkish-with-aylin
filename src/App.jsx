@@ -4,6 +4,8 @@ import Post from './pages/Post'
 import CatCityAudio from './pages/CatCityAudio'
 import Membership from './pages/Membership'
 import LevelTest from './pages/LevelTest'
+import LegalPage from './pages/LegalPage'
+import { legalPageFor } from './data/legal'
 import Nav from './components/Nav'
 import Footer from './components/Footer'
 import TrialBanner from './components/TrialBanner'
@@ -17,6 +19,7 @@ function getPage() {
   if (path === '/membership') return <Membership />
   if (path === '/level-test') return <LevelTest />
   if (path === '/cat-city/dinle') return <CatCityAudio />
+  if (legalPageFor(path)) return <LegalPage page={legalPageFor(path)} />
   if (path.startsWith('/blog/')) return <Post slug={path.split('/')[2]} />
   return <Home />
 }

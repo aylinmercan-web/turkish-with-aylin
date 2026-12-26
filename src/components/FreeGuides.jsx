@@ -6,6 +6,7 @@ import { subscribeWordOfTheDay } from '../api/newsletter'
 import useEmailForm from '../hooks/useEmailForm'
 import EmailField from './forms/EmailField'
 import NewsletterCheckbox from './forms/NewsletterCheckbox'
+import PrivacyNote from './forms/PrivacyNote'
 
 const guides = [
   {
@@ -102,6 +103,7 @@ function GuideCard({ guide }) {
               onChange={setNews}
               text="Yes, send me the free Turkish Word of the Day email, and tell me about new free guides. Unsubscribe at any time."
             />
+            <PrivacyNote />
           </form>
         )}
       </div>

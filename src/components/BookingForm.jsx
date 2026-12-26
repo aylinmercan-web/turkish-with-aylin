@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { sendForm } from '../api/axiosInstance'
 import { isValidEmail } from '../utils/validation'
+import PrivacyNote from './forms/PrivacyNote'
 
 const initialForm = { name: '', email: '', type: 'group', level: '', date: '', reason: '', message: '' }
 
@@ -124,6 +125,7 @@ export default function BookingForm() {
       {status === 'error' && (
         <p className="text-sm text-red-600 dark:text-red-400 text-center">Something went wrong, please try again.</p>
       )}
+      <PrivacyNote className="text-center" />
     </form>
   )
 }

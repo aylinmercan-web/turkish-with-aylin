@@ -5,6 +5,7 @@ import { blogMeta } from './pages/Blog'
 import { catCityAudioMeta } from './pages/CatCityAudio'
 import { membershipMeta } from './pages/Membership'
 import { levelTestMeta } from './pages/LevelTest'
+import { legalPages } from './data/legal'
 
 export const siteUrl = 'https://turkishwithaylin.com'
 
@@ -19,6 +20,7 @@ export const pages = [
   { path: '/membership', ...membershipMeta },
   { path: '/level-test', ...levelTestMeta },
   { path: '/cat-city/dinle', ...catCityAudioMeta, noindex: true },
+  ...legalPages.map((p) => ({ path: p.path, title: `${p.title} | Turkish with Aylin`, description: p.description })),
   ...posts.map((p) => ({
     path: `/blog/${p.slug}`,
     title: `${p.seoTitle || `${p.title} (${p.titleEn})`} | Turkish with Aylin`,

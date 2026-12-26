@@ -1,5 +1,6 @@
 import { site } from '../config'
 import TurkishFlag from './TurkishFlag'
+import { legalPages } from '../data/legal'
 
 function FooterLinks() {
   return (
@@ -37,7 +38,14 @@ export default function Footer() {
         </span>
         <FooterLinks />
       </div>
-      <p className="mt-3 text-center text-xs">© {new Date().getFullYear()} Turkish with Aylin. All rights reserved.</p>
+      <nav aria-label="Legal" className="mt-4 flex flex-wrap justify-center gap-x-4 gap-y-1 text-xs">
+        {legalPages.map((p) => (
+          <a key={p.path} href={p.path} className="hover:text-brand underline">
+            {p.label}
+          </a>
+        ))}
+      </nav>
+      <p className="mt-2 text-center text-xs">© {new Date().getFullYear()} Turkish with Aylin. All rights reserved.</p>
     </footer>
   )
 }

@@ -1,6 +1,7 @@
 import { subscribeWordOfTheDay } from '../api/newsletter'
 import useEmailForm from '../hooks/useEmailForm'
 import EmailField from './forms/EmailField'
+import PrivacyNote from './forms/PrivacyNote'
 
 export function WordSignup({ dark = false }) {
   const form = useEmailForm(subscribeWordOfTheDay)
@@ -24,6 +25,7 @@ export function WordSignup({ dark = false }) {
         buttonClassName="rounded-lg bg-primary px-5 py-3 text-sm font-bold text-white shadow hover:bg-primary-dark"
       />
       <p className={`mt-2 text-xs ${dark ? 'text-white/80' : 'text-muted'}`}>One email a day. Unsubscribe any time.</p>
+      <PrivacyNote dark={dark} className="!mt-1" />
     </form>
   )
 }
