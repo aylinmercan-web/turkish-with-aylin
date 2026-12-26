@@ -183,10 +183,10 @@ export default function Post({ slug }) {
           <div className="mt-6 mb-3">
             <PostMeta post={post} long />
           </div>
-          <h1 lang={post.lang || 'tr'} className="text-3xl md:text-4xl font-medium text-ink">
+          <h1 lang={post.titleLang || post.lang || 'tr'} className="text-3xl md:text-4xl font-medium text-ink">
             {post.title}
           </h1>
-          <p lang={post.lang === 'en' ? 'tr' : 'en'} className="text-lg text-muted mt-1 mb-6">{post.titleEn}</p>
+          <p lang={(post.titleLang || post.lang) === 'en' ? 'tr' : 'en'} className="text-lg text-muted mt-1 mb-6">{post.titleEn}</p>
 
           {post.lang !== 'en' && (
           <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-mint border border-line px-4 py-3 mb-4">

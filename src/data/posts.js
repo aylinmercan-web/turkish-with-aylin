@@ -1108,6 +1108,68 @@ const posts = [
     },
   },
   {
+    slug: 'simit',
+    seoTitle: 'What Is Simit? Turkey’s Famous Sesame Bread – A2 Turkish Reading',
+    category: 'culture',
+    date: '2026-12-26',
+    level: 'A2',
+    minutes: 3,
+    titleLang: 'en',
+    title: 'What Is Simit? Turkey’s Famous Sesame Bread',
+    titleEn: 'Simit Neden Bu Kadar Meşhur?',
+    summaryTr: 'Susamlı, çıtır ve her köşede: Türkiye’nin en sevilen sokak lezzeti simidi tanıyalım.',
+    summary: 'What is simit, the “Turkish bagel”? An easy A2 Turkish reading about Turkey’s favourite street food, with English translation and key words.',
+    blocks: [
+      { image: { src: '/blog/simit.jpg', alt: 'Simit, çay ve beyaz peynir', caption: 'Simit, çay ve beyaz peynir · Simit, tea and white cheese' } },
+      {
+        p: {
+          tr: 'Türkiye’de sabah sokağa çıkınca ilk gördüğünüz şeylerden biri simittir. Simit, yuvarlak ve susamlı bir ekmektir. Dışı çıtır, içi yumuşaktır.',
+          en: 'When you go out on the street in Turkey in the morning, one of the first things you see is simit. Simit is a round bread covered in sesame seeds. It is crispy outside and soft inside.',
+        },
+      },
+      {
+        p: {
+          tr: 'Simit nasıl yapılır? Hamur halka şeklinde yapılır, önce pekmezli suya, sonra susama batırılır ve fırında pişirilir. Pekmez simide o güzel kahverengi rengini verir.',
+          en: 'How is simit made? The dough is shaped into a ring, dipped first in water mixed with grape molasses (pekmez), then in sesame seeds, and baked in the oven. The molasses gives simit its lovely brown colour.',
+        },
+      },
+      {
+        p: {
+          tr: 'Simidi her yerde bulabilirsiniz: fırınlarda, kafelerde ve sokakta. Simitçiler simitleri kırmızı arabalarda ya da başlarının üstündeki tablalarda satar. Simit ucuz, lezzetli ve pratiktir. Bu yüzden öğrenciler de çalışanlar da simidi çok sever.',
+          en: 'You can find simit everywhere: in bakeries, in cafés and on the street. Simit sellers (simitçi) sell them from red carts or from trays on their heads. Simit is cheap, tasty and practical, so students and workers alike love it.',
+        },
+      },
+      {
+        p: {
+          tr: 'Simit en çok kahvaltıda yenir. Yanında çay, beyaz peynir, domates ve zeytin olur. Bazı insanlar simidi ortadan ikiye keser ve içine peynir ya da Nutella sürer.',
+          en: 'Simit is eaten mostly at breakfast, with tea, white cheese, tomatoes and olives. Some people cut it in half and spread cheese or Nutella inside.',
+        },
+      },
+      {
+        p: {
+          tr: 'Her şehrin simidi biraz farklıdır. Ankara simidi daha ince ve çıtırdır. İzmir’de ise simide “gevrek” derler. Peki siz hiç simit yediniz mi?',
+          en: 'Every city’s simit is a little different. Ankara simit is thinner and crispier. In İzmir, people call simit “gevrek”. So, have you ever eaten simit?',
+        },
+      },
+    ],
+    glossary: [
+      ['simit', 'sesame bread ring'],
+      ['susam', 'sesame'],
+      ['çıtır', 'crispy'],
+      ['yumuşak', 'soft'],
+      ['hamur', 'dough'],
+      ['pekmez', 'grape molasses'],
+      ['fırın', 'bakery; oven'],
+      ['simitçi', 'simit seller'],
+      ['tabla', 'tray'],
+      ['Bir simit, lütfen.', 'One simit, please.'],
+    ],
+    note: {
+      tr: 'İstanbul’da vapura binerseniz, insanların martılara simit attığını görebilirsiniz. Martılar simidi havada yakalar!',
+      en: 'If you take a ferry in Istanbul, you may see people throwing pieces of simit to the seagulls. The seagulls catch it in the air!',
+    },
+  },
+  {
     slug: 'cay-saati',
     seoTitle: 'Turkish Tea Time – A1 Turkish Reading',
     category: 'culture',

@@ -37,10 +37,10 @@ export default function PostCard({ post }) {
       <div className="mb-3">
         <PostMeta post={post} />
       </div>
-      <h3 lang={post.lang || 'tr'} className="text-lg font-medium text-ink">
+      <h3 lang={post.titleLang || post.lang || 'tr'} className="text-lg font-medium text-ink">
         {post.title}
       </h3>
-      <p lang={post.lang === 'en' ? 'tr' : 'en'} className="text-xs text-muted mb-3">{post.titleEn}</p>
+      <p lang={(post.titleLang || post.lang) === 'en' ? 'tr' : 'en'} className="text-xs text-muted mb-3">{post.titleEn}</p>
       <p lang={post.lang || 'tr'} className="text-sm text-ink leading-relaxed flex-1">
         {post.summaryTr}
       </p>
