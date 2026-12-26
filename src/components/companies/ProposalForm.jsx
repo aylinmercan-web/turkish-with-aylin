@@ -3,7 +3,9 @@ import { sendForm } from '../../api/axiosInstance'
 import { isValidEmail } from '../../utils/validation'
 import PrivacyNote from '../forms/PrivacyNote'
 
-const initialForm = { name: '', organization: '', email: '', learners: '', message: '' }
+const formats = ['One-to-one lessons', 'Small-group lessons', 'Both', 'Not sure yet']
+
+const initialForm = { name: '', organization: '', email: '', learners: '', format: '', message: '' }
 
 function validate(form) {
   const errors = {}
@@ -37,6 +39,7 @@ export default function ProposalForm() {
         Organization: form.organization,
         email: form.email,
         'Number of learners': form.learners || '-',
+        'Preferred format': form.format || '-',
         Message: form.message || '-',
       })
       setStatus('success')
@@ -67,7 +70,7 @@ export default function ProposalForm() {
           <input id="organization" name="organization" value={form.organization} onChange={handleChange} className="field-input" />
           {errors.organization && <p className="field-error">{errors.organization}</p>}
         </div>
-        <div>
+        <div className="sm:col-span-2">
           <label className="field-label" htmlFor="email">Work email</label>
           <input id="email" name="email" type="email" value={form.email} onChange={handleChange} className="field-input" placeholder="you@company.com" />
           {errors.email && <p className="field-error">{errors.email}</p>}
@@ -75,6 +78,15 @@ export default function ProposalForm() {
         <div>
           <label className="field-label" htmlFor="learners">Number of learners (optional)</label>
           <input id="learners" name="learners" value={form.learners} onChange={handleChange} className="field-input" placeholder="e.g. 5" />
+        </div>
+        <div>
+          <label className="field-label" htmlFor="format">Preferred format (optional)</label>
+          <select id="format" name="format" value={form.format} onChange={handleChange} className="field-input">
+            <option value="">Select...</option>
+            {formats.map((f) => (
+              <option key={f}>{f}</option>
+            ))}
+          </select>
         </div>
       </div>
       <div>
