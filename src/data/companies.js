@@ -1,11 +1,13 @@
 export const companiesMeta = {
   title: 'Turkish for Companies & Organizations | Corporate Turkish Lessons Online',
   description:
-    'Online Turkish lessons for international teams, embassies and organizations. Private or small-group classes planned around your team’s work, with an experienced native teacher.',
+    'Online Turkish lessons for international teams in Türkiye and abroad, embassies and organizations. Private or small-group classes planned around your team’s work, with an experienced native teacher.',
 }
 
 export const audiences = [
   'Companies with international employees in Türkiye',
+  'Turkish companies with international teams or overseas offices',
+  'Professionals working with Turkish-speaking clients and business partners',
   'Embassies, consulates and international organizations',
   'Universities and research institutes',
   'Teams preparing to relocate to Türkiye',

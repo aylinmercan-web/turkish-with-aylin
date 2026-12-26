@@ -30,8 +30,8 @@ export default function Companies() {
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent mb-4">For companies &amp; organizations</p>
             <h1 className="font-serif text-3xl md:text-5xl font-medium leading-tight mb-5">Turkish for Companies &amp; Organizations</h1>
             <p className="text-white/85 text-lg leading-relaxed mb-8">
-              Online Turkish training to help your international team communicate confidently, at work and in everyday
-              life in Türkiye.
+              Online Turkish training to help your international team communicate confidently with Turkish colleagues,
+              clients and partners, wherever they work.
             </p>
             <a href="#proposal" className="inline-flex rounded-lg bg-accent px-6 py-3 font-bold text-deep shadow-md hover:bg-accent-light">
               Request a Proposal
