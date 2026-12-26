@@ -8,19 +8,21 @@ const groups = [
     level: 'A1',
     title: 'Beginners',
     text: 'Start from zero: greetings, numbers, everyday phrases and the basics of Turkish grammar, step by step.',
-    info: ['Live on Zoom', '4–12 students', 'Evening group: Mon & Wed, 9 pm', 'Weekend group: Sat & Sun, 11 am', 'Twice a week × 2 hours (4 hours a week)', '4 months', 'Lesson materials included'],
+    info: ['Live on Zoom', '4–12 students', 'Weekday evening or weekend options', 'Twice a week × 2 hours (4 hours a week)', '4 months', 'Lesson materials included'],
     price: '$99',
     note: 'per month · 16 hours',
     start: 'January 2027',
+    minNote: 'The course will start once a minimum of 4 students have enrolled.',
   },
   {
     level: 'A2',
     title: 'Elementary',
     text: 'Build on the basics: talk about your day, your plans and your past, and handle everyday situations in Turkish.',
-    info: ['Live on Zoom', '4–12 students', 'Tue & Thu, 9 pm', 'Twice a week × 2 hours (4 hours a week)', '4 months', 'Lesson materials included'],
+    info: ['Live on Zoom', '4–12 students', 'Weekday evening or weekend options', 'Twice a week × 2 hours (4 hours a week)', '4 months', 'Lesson materials included'],
     price: '$99',
     note: 'per month · 16 hours',
     start: 'January 2027',
+    minNote: 'The course will start once a minimum of 4 students have enrolled.',
   },
   {
     level: 'B1–B2',
@@ -29,6 +31,7 @@ const groups = [
     info: ['Live on Zoom', '4–8 students', 'Once a week × 90 min', 'Join anytime, no end date'],
     price: '$60',
     note: 'per month · 6 hours',
+    minNote: 'The club will start once a minimum of 4 students have joined.',
   },
 ]
 
@@ -72,9 +75,7 @@ export default function GroupClasses() {
                   <li key={i}>{i}</li>
                 ))}
               </ul>
-              {g.start && (
-                <p className="text-xs text-muted mb-3">The course will start once a minimum of 4 students have enrolled.</p>
-              )}
+              {g.minNote && <p className="text-xs text-muted mb-3">{g.minNote}</p>}
               {site.whatsapp && (
                 <a
                   href={whatsappLink(g.level, g.start)}
@@ -93,9 +94,6 @@ export default function GroupClasses() {
         <ExamPrepGroup />
 
         <p className="text-sm text-muted text-center mt-8">
-          All times are Istanbul time (GMT+3).
-        </p>
-        <p className="text-sm text-muted text-center mt-2">
           Prefer email?{' '}
           <a href="#booking" onClick={toForm} className="text-brand font-semibold underline">
             Use the form
