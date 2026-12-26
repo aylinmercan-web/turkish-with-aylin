@@ -6,9 +6,9 @@ import Logo from './Logo'
 const links = [
   { href: '/#about', label: 'About' },
   { href: '/#lessons', label: 'Lessons' },
-  { href: '/#book', label: 'My Books' },
-  { href: '/#guides', label: 'Free Resources' },
+  { href: '/#book', label: 'Resources' },
   { href: '/blog', label: 'Blog' },
+  { href: '/turkish-for-companies', label: 'For Companies' },
   { href: '/membership', label: 'Aylin+' },
   { href: '/#booking', label: 'Book a Lesson' },
 ]
@@ -39,7 +39,7 @@ export default function Nav() {
   }
 
   const linkStyle = (href) => {
-    const active = (href === '/blog' && path.startsWith('/blog')) || (href === '/membership' && path === '/membership')
+    const active = (href === '/blog' && path.startsWith('/blog')) || (href === '/membership' && path === '/membership') || (href === '/turkish-for-companies' && path === '/turkish-for-companies')
     if (href === '/#booking')
       return 'whitespace-nowrap rounded-full bg-accent px-4 py-1.5 text-sm font-semibold text-deep shadow-sm hover:bg-accent-light transition-colors'
     if (href === '/membership')
