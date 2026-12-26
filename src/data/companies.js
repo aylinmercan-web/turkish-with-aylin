@@ -16,7 +16,7 @@ export const audiences = [
 export const offers = [
   'Turkish lessons planned around your team’s goals',
   'Private or small-group lessons',
-  'Workplace Turkish: meetings, emails and phone calls',
+  'Business Turkish: meetings, emails, phone calls and professional communication',
   'Everyday Turkish for life in Türkiye',
   'Turkish culture and cross-cultural communication',
   'Live online lessons on Zoom, scheduled around work',
