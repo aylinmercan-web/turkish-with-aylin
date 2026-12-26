@@ -5,7 +5,7 @@ import PrivatePrices from './PrivatePrices'
 
 const focuses = [
   { title: 'General Turkish', text: 'Grammar and all four skills, in balance' },
-  { title: 'Conversational Turkish', text: 'Conversation lessons to speak with confidence' },
+  { title: 'Conversational Turkish', text: 'Topic-based free talk, no grammar, all speaking' },
   { title: 'Exam Turkish', text: 'Preparation for TYS and TÖMER' },
   { title: 'Turkish for kids', text: 'Fun 30-minute lessons for kids (7+) and teens' },
 ]

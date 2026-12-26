@@ -11,12 +11,8 @@ export default function PrivatePrices() {
           </div>
         ))}
       </dl>
-      <p className="mt-3 border-t border-line pt-3 text-xs text-muted">
-        <span className="font-semibold text-ink">
-          {packageSize}-lesson package: {packageDiscount}% off
-        </span>
-        <br />
-        {privatePrices.map((p) => `${p.duration} $${p.packagePrice}`).join(' · ')}
+      <p className="mt-3 border-t border-line pt-3 text-xs font-semibold text-ink">
+        {packageSize}-lesson package: {packageDiscount}% off
       </p>
     </div>
   )
