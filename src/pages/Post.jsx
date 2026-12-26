@@ -253,7 +253,7 @@ export default function Post({ slug }) {
               href="/#booking"
               className="inline-flex rounded-lg bg-white px-6 py-3 text-sm font-bold text-deep shadow-md hover:bg-gray-50"
             >
-              Book a Lesson
+              Book a Free Trial
             </a>
           </section>
         </article>
