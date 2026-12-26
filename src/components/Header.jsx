@@ -2,7 +2,8 @@ import portre from '../assets/portre.webp'
 
 const stats = [
   { value: '10+', label: 'Years Teaching' },
-  { value: '6,000+', label: 'Online Lessons' },
+  { value: '6,000+', label: 'Lessons Taught' },
+  { value: '400+', label: 'Students Taught' },
   { value: '2', label: 'Published Books' },
 ]
 
@@ -48,7 +49,7 @@ export default function Header() {
             </a>
           </div>
 
-          <dl style={{ animationDelay: '600ms' }} className="hero-up grid grid-cols-3 text-left border-t border-white/20 pt-6 max-w-xl mx-auto md:mx-0">
+          <dl style={{ animationDelay: '600ms' }} className="hero-up grid grid-cols-4 text-left border-t border-white/20 pt-6 max-w-2xl mx-auto md:mx-0">
             {stats.map((s, i) => (
               <div key={s.label} className={i > 0 ? 'border-l border-white/20 pl-3 md:pl-7' : 'pr-3'}>
                 <dd className="font-serif font-medium text-white text-lg sm:text-xl md:text-[1.7rem] leading-tight whitespace-nowrap">{s.value}</dd>
