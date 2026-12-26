@@ -39,6 +39,9 @@ export default function Footer() {
         <FooterLinks />
       </div>
       <nav aria-label="Legal" className="mt-4 flex flex-wrap justify-center gap-x-4 gap-y-1 text-xs">
+        <a href="/turkish-for-companies" className="hover:text-brand underline">
+          For Companies
+        </a>
         {legalPages.map((p) => (
           <a key={p.path} href={p.path} className="hover:text-brand underline">
             {p.label}

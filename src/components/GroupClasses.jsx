@@ -2,6 +2,7 @@ import { site } from '../config'
 import WhatsAppIcon from './WhatsAppIcon'
 import ExamPrepGroup from './ExamPrepGroup'
 import PriceTag from './PriceTag'
+import CompaniesTeaser from './companies/CompaniesTeaser'
 
 const groups = [
   {
@@ -31,6 +32,7 @@ const groups = [
     info: ['Live on Zoom', '4–8 students', 'Once a week × 90 min', 'Join anytime, no end date'],
     price: '$60',
     note: 'per month · 6 hours',
+    start: 'January 2027',
     minNote: 'The club will start once a minimum of 4 students have joined.',
   },
 ]
@@ -60,10 +62,10 @@ export default function GroupClasses() {
           {groups.map((g) => (
             <div key={g.level} className="relative bg-card rounded-2xl border border-line p-6 shadow-sm flex flex-col">
               <PriceTag price={g.price} note={g.note} />
-              <div className="flex items-center gap-2 mb-3">
-                <span className="rounded-lg bg-accent px-3 py-1 text-sm font-extrabold text-deep">{g.level}</span>
+              <div className="flex flex-col items-start gap-2 mb-3">
+                <span className="whitespace-nowrap rounded-lg bg-accent px-3 py-1 text-sm font-extrabold text-deep">{g.level}</span>
                 {g.start && (
-                  <span className="whitespace-nowrap rounded-full bg-primary px-3 py-1 text-xs font-bold uppercase tracking-wide text-white">
+                  <span className="whitespace-nowrap rounded-full bg-primary px-2.5 py-1 text-[11px] font-bold uppercase text-white">
                     New group · {g.start}
                   </span>
                 )}
@@ -100,6 +102,8 @@ export default function GroupClasses() {
           </a>{' '}
           and choose "Group class".
         </p>
+
+        <CompaniesTeaser />
       </div>
     </section>
   )

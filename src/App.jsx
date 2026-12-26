@@ -5,6 +5,7 @@ import CatCityAudio from './pages/CatCityAudio'
 import Membership from './pages/Membership'
 import LevelTest from './pages/LevelTest'
 import LegalPage from './pages/LegalPage'
+import Companies from './pages/Companies'
 import { legalPageFor } from './data/legal'
 import Nav from './components/Nav'
 import Footer from './components/Footer'
@@ -18,6 +19,7 @@ function getPage() {
   if (path === '/blog') return <Blog />
   if (path === '/membership') return <Membership />
   if (path === '/level-test') return <LevelTest />
+  if (path === '/turkish-for-companies') return <Companies />
   if (path === '/cat-city/dinle') return <CatCityAudio />
   if (legalPageFor(path)) return <LegalPage page={legalPageFor(path)} />
   if (path.startsWith('/blog/')) return <Post slug={path.split('/')[2]} />
@@ -28,7 +30,7 @@ function App() {
   return (
     <div>
       <Nav />
-      {currentPath() !== '/cat-city/dinle' && <TrialBanner />}
+      {!['/cat-city/dinle', '/turkish-for-companies'].includes(currentPath()) && <TrialBanner />}
       {getPage()}
       <Footer />
       <BackToTop />
