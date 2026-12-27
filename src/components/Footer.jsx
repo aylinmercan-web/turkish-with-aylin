@@ -1,5 +1,4 @@
 import { site } from '../config'
-import TurkishFlag from './TurkishFlag'
 import { legalPages } from '../data/legal'
 
 function FooterLinks() {
@@ -8,11 +7,6 @@ function FooterLinks() {
       {site.email && (
         <a href={`mailto:${site.email}`} className="hover:text-brand underline">
           {site.email}
-        </a>
-      )}
-      {site.italki && (
-        <a href={site.italki} target="_blank" rel="noreferrer" aria-label="italki" title="italki" className="inline-flex items-center hover:opacity-80">
-          <img src="/italki.png" alt="" width="24" height="24" className="h-6 w-6" />
         </a>
       )}
       {site.youtube && (
@@ -32,7 +26,6 @@ export default function Footer() {
     <footer className="px-6 pt-8 pb-28 md:pb-8 border-t border-line text-sm text-muted">
       <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
         <span className="inline-flex items-center gap-2">
-          <TurkishFlag className="h-3 w-[18px] rounded-[2px]" />
           <span className="font-serif text-ink">Turkish with <span className="font-script text-[1.6em] leading-none">Aylin</span></span>
           · Turkish lessons and learning resources
         </span>
