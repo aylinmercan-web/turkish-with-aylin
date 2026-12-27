@@ -42,7 +42,7 @@ function PriceOptions() {
   )
 }
 
-export default function ExamPrepGroup() {
+export default function ExamPrepGroup({ showLink = false }) {
   const [exam, setExam] = useState(exams[0])
   const form = useEmailForm((email) => sendForm(`Exam camp waitlist: ${exam}`, { email, Exam: exam }))
 
@@ -61,6 +61,11 @@ export default function ExamPrepGroup() {
           study at a university or medical school, or do a master's in Türkiye. We focus on the exam format,
           strategies and lots of practice in reading, listening, writing and speaking.
         </p>
+        {showLink && (
+          <a href="/tys-tomer-exam" className="inline-block -mt-3 mb-6 text-sm font-semibold text-accent underline">
+            More about TYS &amp; TÖMER preparation →
+          </a>
+        )}
         <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-2">
           {features.map((f) => (
             <li key={f} className="flex gap-2 text-sm">

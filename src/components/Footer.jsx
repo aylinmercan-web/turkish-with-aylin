@@ -35,6 +35,9 @@ export default function Footer() {
         <a href="/turkish-for-companies" className="hover:text-brand underline">
           For Companies
         </a>
+        <a href="/tys-tomer-exam" className="hover:text-brand underline">
+          TYS &amp; TÖMER Exam
+        </a>
         {legalPages.map((p) => (
           <a key={p.path} href={p.path} className="hover:text-brand underline">
             {p.label}

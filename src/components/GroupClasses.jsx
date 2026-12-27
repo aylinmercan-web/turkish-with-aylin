@@ -93,7 +93,7 @@ export default function GroupClasses() {
           ))}
         </div>
 
-        <ExamPrepGroup />
+        <ExamPrepGroup showLink />
 
         <p className="text-sm text-muted text-center mt-8">
           Prefer email?{' '}

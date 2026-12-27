@@ -7,6 +7,8 @@ import { membershipMeta } from './pages/Membership'
 import { levelTestMeta } from './pages/LevelTest'
 import { legalPages } from './data/legal'
 import { companiesMeta } from './data/companies'
+import { examMeta } from './data/examPrep'
+import { kidsMeta } from './data/kids'
 
 export const siteUrl = 'https://turkishwithaylin.com'
 
@@ -21,6 +23,8 @@ export const pages = [
   { path: '/membership', ...membershipMeta },
   { path: '/level-test', ...levelTestMeta },
   { path: '/turkish-for-companies', ...companiesMeta },
+  { path: '/tys-tomer-exam', ...examMeta },
+  { path: '/turkish-for-kids', ...kidsMeta },
   { path: '/cat-city/dinle', ...catCityAudioMeta, noindex: true },
   ...legalPages.map((p) => ({ path: p.path, title: `${p.title} | Turkish with Aylin`, description: p.description })),
   ...posts.map((p) => ({

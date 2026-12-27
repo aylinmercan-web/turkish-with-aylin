@@ -1,21 +1,9 @@
 import { useEffect } from 'react'
 import { setPageMeta } from '../utils/meta'
 import { companiesMeta, audiences, offers, steps } from '../data/companies'
+import CheckList from '../components/CheckList'
 import ProposalForm from '../components/companies/ProposalForm'
 import photo from '../assets/companies.jpg'
-
-function CheckList({ items }) {
-  return (
-    <ul className="space-y-3">
-      {items.map((item) => (
-        <li key={item} className="flex gap-3 text-ink">
-          <span aria-hidden="true" className="mt-0.5 font-bold text-brand">✓</span>
-          <span>{item}</span>
-        </li>
-      ))}
-    </ul>
-  )
-}
 
 export default function Companies() {
   useEffect(() => {

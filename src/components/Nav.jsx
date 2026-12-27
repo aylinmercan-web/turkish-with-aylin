@@ -2,10 +2,18 @@ import { useEffect, useRef, useState } from 'react'
 import ThemeToggle from './ThemeToggle'
 import { currentPath } from '../utils/path'
 import Logo from './Logo'
+import LessonsMenu from './LessonsMenu'
+
+const lessonLinks = [
+  { href: '/#lessons', label: 'Private Lessons' },
+  { href: '/#groups', label: 'Group Classes' },
+  { href: '/tys-tomer-exam', label: 'TYS & TÖMER Exam' },
+  { href: '/turkish-for-kids', label: 'Kids' },
+]
 
 const links = [
   { href: '/#about', label: 'About' },
-  { href: '/#lessons', label: 'Lessons' },
+  { href: '/#lessons', label: 'Lessons', children: lessonLinks },
   { href: '/#book', label: 'Resources' },
   { href: '/blog', label: 'Blog' },
   { href: '/turkish-for-companies', label: 'For Companies' },
@@ -39,7 +47,7 @@ export default function Nav() {
   }
 
   const linkStyle = (href) => {
-    const active = (href === '/blog' && path.startsWith('/blog')) || (href === '/membership' && path === '/membership') || (href === '/turkish-for-companies' && path === '/turkish-for-companies')
+    const active = (href === '/blog' && path.startsWith('/blog')) || (href === '/membership' && path === '/membership') || (href === '/turkish-for-companies' && path === '/turkish-for-companies') || ((href === '/tys-tomer-exam' || href === '/turkish-for-kids') && path === href)
     if (href === '/#booking')
       return 'whitespace-nowrap rounded-full bg-accent px-4 py-1.5 text-sm font-semibold text-deep shadow-sm hover:bg-accent-light transition-colors'
     if (href === '/membership')
@@ -64,11 +72,15 @@ export default function Nav() {
         </a>
 
         <div className="hidden lg:flex items-center gap-1.5">
-          {links.map((l) => (
-            <a key={l.href} href={l.href} onClick={(e) => handleClick(e, l.href)} className={linkStyle(l.href)}>
-              {l.label}
-            </a>
-          ))}
+          {links.map((l) =>
+            l.children ? (
+              <LessonsMenu key={l.href} label={l.label} items={l.children} active={l.children.some((c) => c.href === path)} buttonClass={linkStyle(l.href)} onNavigate={handleClick} />
+            ) : (
+              <a key={l.href} href={l.href} onClick={(e) => handleClick(e, l.href)} className={linkStyle(l.href)}>
+                {l.label}
+              </a>
+            ),
+          )}
         </div>
 
         <ThemeToggle />
@@ -88,11 +100,24 @@ export default function Nav() {
 
       {open && (
         <div className="lg:hidden max-w-5xl mx-auto px-6 pb-5 flex flex-wrap items-center gap-x-2 gap-y-3">
-          {links.map((l) => (
-            <a key={l.href} href={l.href} onClick={(e) => handleClick(e, l.href)} className={linkStyle(l.href)}>
-              {l.label}
-            </a>
-          ))}
+          {links.map((l) =>
+            l.children ? (
+              <div key={l.href} className="w-full">
+                <p className="mb-2 text-xs font-semibold uppercase tracking-[0.15em] text-accent">{l.label}</p>
+                <div className="flex flex-wrap gap-2 border-b border-white/15 pb-3">
+                  {l.children.map((c) => (
+                    <a key={c.href} href={c.href} onClick={(e) => handleClick(e, c.href)} className={linkStyle(c.href)}>
+                      {c.label}
+                    </a>
+                  ))}
+                </div>
+              </div>
+            ) : (
+              <a key={l.href} href={l.href} onClick={(e) => handleClick(e, l.href)} className={linkStyle(l.href)}>
+                {l.label}
+              </a>
+            ),
+          )}
         </div>
       )}
     </div>
