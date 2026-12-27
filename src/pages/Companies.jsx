@@ -4,6 +4,7 @@ import { companiesMeta, audiences, offers, steps } from '../data/companies'
 import CheckList from '../components/CheckList'
 import ProposalForm from '../components/companies/ProposalForm'
 import photo from '../assets/companies.jpg'
+import GuideTeaser from '../components/companies/GuideTeaser'
 
 export default function Companies() {
   useEffect(() => {
@@ -34,7 +35,7 @@ export default function Companies() {
           <h2 className="section-title mb-5 text-center">My Experience</h2>
           <div className="space-y-4 text-ink text-lg leading-relaxed text-center">
             <p>
-              I hold a master’s degree in Intercultural Communication and have been teaching Turkish since 2016,
+              I hold a master’s degree in Interpersonal Communication, with a thesis on cross-cultural communication, and have been teaching Turkish since 2016,
               delivering over 6,000 lessons to more than 400 students.
             </p>
             <p>
@@ -59,6 +60,7 @@ export default function Companies() {
           <div>
             <h2 className="font-serif text-2xl font-medium text-ink mb-5">What I offer</h2>
             <CheckList items={offers} />
+            <GuideTeaser />
           </div>
         </div>
       </section>

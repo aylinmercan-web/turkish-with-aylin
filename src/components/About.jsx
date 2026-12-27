@@ -3,7 +3,7 @@ const facts = [
   'Teaching online since 2020',
   'Over 6,000 online lessons',
   'BA in Translation and Interpreting',
-  'MA in Cross-Cultural Communication',
+  'MA in Interpersonal Communication (thesis on cross-cultural communication)',
   'Certificate in Teaching Turkish as a Foreign Language',
   'Native speaker from Turkey',
 ]
@@ -41,7 +41,7 @@ export default function About() {
           </p>
           <p>
             My lessons are interactive and focus on speaking, to build your <strong>confidence</strong> and{' '}
-            <strong>fluency</strong>. I use course books and online materials, with an intercultural approach, and
+            <strong>fluency</strong>. I use course books and online materials, with a cross-cultural approach, and
             I plan every lesson around your goals. And yes, we laugh a lot: humor is one of my favourite teaching tools.
           </p>
           <p>

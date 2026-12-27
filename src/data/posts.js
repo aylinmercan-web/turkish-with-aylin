@@ -7,6 +7,113 @@ export const categories = [
 
 const posts = [
   {
+    slug: 'turkish-business-etiquette',
+    lang: 'en',
+    seoTitle: 'Turkish Business Etiquette: A Guide for Foreign Professionals',
+    category: 'culture',
+    date: '2026-12-27',
+    minutes: 6,
+    title: 'Turkish Business Etiquette: A Guide for Foreign Professionals',
+    titleEn: 'Türk iş kültürü: Yabancı profesyoneller için rehber',
+    summaryTr: 'Sen or siz? Small talk, tea, feedback and everyday workplace expressions: seven things to know before you work with Turkish colleagues and clients.',
+    summary: 'Working with Turkish colleagues, clients or partners? A Turkish teacher explains seven aspects of Turkish business etiquette: building trust, sen and siz, giving feedback, meetings, hospitality and workplace expressions.',
+    blocks: [
+      {
+        t: 'Working with Turkish colleagues, clients or business partners involves more than the language. It also means understanding communication styles, professional relationships and cultural expectations. I have a master’s degree in Interpersonal Communication and wrote my thesis on cross-cultural communication, and I believe cultural skills matter as much as language skills in international business. Here are seven things every international professional should know.',
+      },
+      { h2: '1. Building trust before doing business' },
+      {
+        t: 'In many Turkish business environments, personal relationships play an important role. A first meeting may begin with a conversation about travel, family, food or your impressions of Türkiye. This is part of the meeting, not a distraction: showing interest in your partners as people helps build long-term working relationships.',
+      },
+      { h2: '2. Formality and forms of address' },
+      {
+        t: 'Turkish has two forms of “you”: sen and siz. Sen is informal, while siz is generally preferred with new business contacts, clients and senior colleagues. It is also common to use a person’s first name followed by a respectful title:',
+      },
+      {
+        examples: [
+          { tr: 'Ahmet Bey', en: 'Mr. Ahmet' },
+          { tr: 'Zeynep Hanım', en: 'Ms. Zeynep' },
+        ],
+      },
+      {
+        t: 'As relationships develop, communication may become more informal. When in doubt, follow the other person’s lead.',
+      },
+      { h2: '3. Communication styles and giving feedback' },
+      {
+        t: 'In some Turkish workplaces, disagreeing too directly can create unnecessary tension. A constructive suggestion often works better than a blunt refusal. Instead of the first sentence below, you could say the second:',
+      },
+      {
+        examples: [
+          { tr: 'Bu mümkün değil.', en: 'That’s not possible.' },
+          { tr: 'Alternatif bir çözüm üzerinde çalışabiliriz.', en: 'We could work on an alternative solution.' },
+        ],
+      },
+      {
+        t: 'Small differences like this help you negotiate, resolve conflicts and keep professional relationships positive.',
+      },
+      { h2: '4. Meetings, negotiations and decision-making' },
+      {
+        t: 'Business meetings may combine relationship-building with practical discussion. Depending on the organization, important decisions may also need approval from senior management. Be patient, but make sure responsibilities, deadlines and agreements are clear. Useful expressions:',
+      },
+      {
+        examples: [
+          { tr: 'Bu konuyu biraz daha detaylı değerlendirebilir miyiz?', en: 'Could we discuss this in more detail?' },
+          { tr: 'Ortak bir çözüm bulabileceğimizi düşünüyorum.', en: 'I think we can find a solution together.' },
+          { tr: 'Bir sonraki adımımız ne olacak?', en: 'What will our next step be?' },
+        ],
+      },
+      {
+        t: 'Following up in writing after an important meeting is especially helpful when you work across different languages and time zones.',
+      },
+      { h2: '5. Tea, coffee and hospitality' },
+      {
+        t: 'Being offered Turkish tea or coffee during a business meeting is a common gesture of hospitality. Business lunches and dinners are also a chance to get to know colleagues and partners outside a formal meeting. If you are offered something, you can say:',
+      },
+      {
+        examples: [
+          { tr: 'Çok teşekkür ederim, memnuniyetle.', en: 'Thank you very much, I’d be delighted.' },
+          { tr: 'Çok teşekkür ederim, almayayım.', en: 'Thank you very much, I’m fine. (to decline politely)' },
+        ],
+      },
+      { h2: '6. Turkish workplace expressions' },
+      {
+        t: 'Some expressions you will hear every day in Turkish workplaces have no exact English equivalent. Using them at the right moment helps you sound natural and connect with your colleagues.',
+      },
+      {
+        examples: [
+          { tr: 'Kolay gelsin.', en: 'A friendly wish that someone’s work goes easily.' },
+          { tr: 'Elinize sağlık.', en: 'Thanks for something someone has made or prepared.' },
+          { tr: 'Hayırlı olsun.', en: 'Good wishes for a new position, project or business.' },
+          { tr: 'Emeğinize sağlık.', en: 'Thanks for someone’s effort and hard work.' },
+        ],
+      },
+      { h2: '7. Avoiding cultural stereotypes' },
+      {
+        t: 'Türkiye is culturally diverse, and workplaces vary a lot across industries, generations, regions and organizations. An international tech company in İstanbul may communicate very differently from a family-owned manufacturer or a government office. So watch, listen and adapt to the people you actually work with.',
+      },
+      { h2: 'Develop your Business Turkish' },
+      {
+        t: 'Whether you work for a Turkish company in Türkiye or with Turkish-speaking colleagues abroad, knowing the professional language and the cultural expectations makes your work easier. Start with the free guide below.',
+      },
+      {
+        guide: {
+          title: 'Free PDF: Business Turkish for Professionals',
+          text: '20 essential phrases for meetings, negotiations, project updates and emails, with dialogues and exercises.',
+          button: 'Get it free',
+          link: '/#guide-business',
+        },
+      },
+      {
+        cta: {
+          tr: 'İş hayatında Türkçe konuşun!',
+          en: 'Personalized online Business Turkish lessons for professionals, companies and organizations.',
+          button: 'Explore Business Turkish lessons',
+          link: '/turkish-for-companies',
+        },
+      },
+    ],
+  },
+  {
     slug: 'study-medicine-in-turkey-turkish-level',
     lang: 'en',
     seoTitle: 'Studying Medicine in Türkiye: Which Turkish Level Do You Need?',
