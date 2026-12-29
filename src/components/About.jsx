@@ -1,3 +1,5 @@
+import IntroVideo from './IntroVideo'
+
 const facts = [
   'Teaching since 2016',
   'Teaching online since 2020',
@@ -5,6 +7,7 @@ const facts = [
   'BA in Translation and Interpreting',
   'MA in Interpersonal Communication (thesis on cross-cultural communication)',
   'Certificate in Teaching Turkish as a Foreign Language',
+  'TEFL Certificate',
   'Native speaker from Turkey',
 ]
 
@@ -15,15 +18,7 @@ export default function About() {
         <p lang="tr" className="font-hand text-2xl text-primary dark:text-accent text-center mb-1">Merhaba, sevgili öğrencim…</p>
         <h2 className="section-title mb-6 text-center !text-primary dark:!text-accent">A Little Bit About Me</h2>
 
-        <video
-          controls
-          playsInline
-          preload="none"
-          poster="/video/aylin-tanitim-v3-poster.jpg"
-          className="w-full rounded-2xl shadow-lg border border-line mb-8 bg-black aspect-video"
-        >
-          <source src="/video/aylin-tanitim-v3.mp4" type="video/mp4" />
-        </video>
+        <IntroVideo className="shadow-lg border border-line mb-8" />
 
         <ul className="flex flex-wrap justify-center gap-2 mb-8">
           {facts.map((f) => (

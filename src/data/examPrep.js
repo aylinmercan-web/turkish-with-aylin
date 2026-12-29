@@ -5,7 +5,7 @@ export const examMeta = {
 }
 
 export const audiences = [
-  'Students who need a Turkish certificate for a bachelor’s, master’s or medical degree in Türkiye',
+  'Students who need a Turkish certificate for a bachelor’s, master’s or medical degree in Turkey',
   'Learners at B2 level or above who want a B2, C1 or C2 certificate',
   'Students who want to skip the Turkish preparatory year (Türkçe hazırlık)',
   'Professionals who need an official proof of their Turkish level',

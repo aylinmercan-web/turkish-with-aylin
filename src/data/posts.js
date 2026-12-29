@@ -23,7 +23,7 @@ const posts = [
       },
       { h2: '1. Building trust before doing business' },
       {
-        t: 'In many Turkish business environments, personal relationships play an important role. A first meeting may begin with a conversation about travel, family, food or your impressions of Türkiye. This is part of the meeting, not a distraction: showing interest in your partners as people helps build long-term working relationships.',
+        t: 'In many Turkish business environments, personal relationships play an important role. A first meeting may begin with a conversation about travel, family, food or your impressions of Turkey. This is part of the meeting, not a distraction: showing interest in your partners as people helps build long-term working relationships.',
       },
       { h2: '2. Formality and forms of address' },
       {
@@ -89,11 +89,11 @@ const posts = [
       },
       { h2: '7. Avoiding cultural stereotypes' },
       {
-        t: 'Türkiye is culturally diverse, and workplaces vary a lot across industries, generations, regions and organizations. An international tech company in İstanbul may communicate very differently from a family-owned manufacturer or a government office. So watch, listen and adapt to the people you actually work with.',
+        t: 'Turkey is culturally diverse, and workplaces vary a lot across industries, generations, regions and organizations. An international tech company in İstanbul may communicate very differently from a family-owned manufacturer or a government office. So watch, listen and adapt to the people you actually work with.',
       },
       { h2: 'Develop your Business Turkish' },
       {
-        t: 'Whether you work for a Turkish company in Türkiye or with Turkish-speaking colleagues abroad, knowing the professional language and the cultural expectations makes your work easier. Start with the free guide below.',
+        t: 'Whether you work for a Turkish company in Turkey or with Turkish-speaking colleagues abroad, knowing the professional language and the cultural expectations makes your work easier. Start with the free guide below.',
       },
       {
         guide: {
@@ -116,17 +116,17 @@ const posts = [
   {
     slug: 'study-medicine-in-turkey-turkish-level',
     lang: 'en',
-    seoTitle: 'Studying Medicine in Türkiye: Which Turkish Level Do You Need?',
+    seoTitle: 'Studying Medicine in Turkey: Which Turkish Level Do You Need?',
     category: 'learning',
     date: '2026-12-21',
     minutes: 5,
-    title: 'Studying Medicine in Türkiye: Which Turkish Level Do You Need?',
+    title: 'Studying Medicine in Turkey: Which Turkish Level Do You Need?',
     titleEn: 'Türkiye’de tıp okumak için hangi Türkçe seviyesi gerekir?',
-    summaryTr: 'Turkish-taught or English-taught, medical students in Türkiye need Turkish. Which level you need, when you need it and how to get there.',
-    summary: 'Want to study medicine in Türkiye? A Turkish teacher explains which Turkish level medical schools ask for, why English-taught programmes need Turkish too, and how to get ready in time.',
+    summaryTr: 'Turkish-taught or English-taught, medical students in Turkey need Turkish. Which level you need, when you need it and how to get there.',
+    summary: 'Want to study medicine in Turkey? A Turkish teacher explains which Turkish level medical schools ask for, why English-taught programmes need Turkish too, and how to get ready in time.',
     blocks: [
       {
-        t: 'Türkiye has become one of the most popular places to study medicine for students from the Middle East, Central Asia and Africa. The universities are strong, the fees are reasonable and the diploma is recognised in many countries. If you are planning to study medicine here, one question comes first: how much Turkish do you really need?',
+        t: 'Turkey has become one of the most popular places to study medicine for students from the Middle East, Central Asia and Africa. The universities are strong, the fees are reasonable and the diploma is recognised in many countries. If you are planning to study medicine here, one question comes first: how much Turkish do you really need?',
       },
       { h2: 'Turkish-taught programmes: C1' },
       {
@@ -196,11 +196,11 @@ const posts = [
     minutes: 6,
     title: 'How to Prepare for the Turkish Proficiency Exam',
     titleEn: 'Türkçe yeterlik sınavına nasıl hazırlanılır?',
-    summaryTr: 'Planning to study in Türkiye? What the TYS and TÖMER exams are, which level universities ask for, and how to prepare for each part.',
-    summary: 'Planning to study in Türkiye? A Turkish teacher explains the TYS and TÖMER exams, which level universities ask for, and how to prepare for reading, listening, writing and speaking.',
+    summaryTr: 'Planning to study in Turkey? What the TYS and TÖMER exams are, which level universities ask for, and how to prepare for each part.',
+    summary: 'Planning to study in Turkey? A Turkish teacher explains the TYS and TÖMER exams, which level universities ask for, and how to prepare for reading, listening, writing and speaking.',
     blocks: [
       {
-        t: 'Every year thousands of international students come to Türkiye for a bachelor’s, a master’s or a medical degree. If your programme is taught in Turkish, your university will ask you to prove your level with a Turkish proficiency certificate. More and more of my new students write to me with exactly this goal, so here is what you need to know.',
+        t: 'Every year thousands of international students come to Turkey for a bachelor’s, a master’s or a medical degree. If your programme is taught in Turkish, your university will ask you to prove your level with a Turkish proficiency certificate. More and more of my new students write to me with exactly this goal, so here is what you need to know.',
       },
       { h2: 'Which level do you need?' },
       {
@@ -211,7 +211,7 @@ const posts = [
       },
       { h2: 'TYS: the Turkish Proficiency Exam' },
       {
-        t: 'TYS (Türkçe Yeterlik Sınavı) is the exam of the Yunus Emre Institute. It takes place in Türkiye and at Yunus Emre Institute centres around the world, a few times a year. It tests four skills: reading, listening, writing and speaking, and the whole exam takes about three hours.',
+        t: 'TYS (Türkçe Yeterlik Sınavı) is the exam of the Yunus Emre Institute. It takes place in Turkey and at Yunus Emre Institute centres around the world, a few times a year. It tests four skills: reading, listening, writing and speaking, and the whole exam takes about three hours.',
       },
       {
         t: 'Every skill counts. You need at least half of the points in each part, so a strong reading score cannot make up for a weak speaking score. Depending on your total score, you receive a B2, C1 or C2 certificate.',

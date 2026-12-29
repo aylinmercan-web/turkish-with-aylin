@@ -11,7 +11,7 @@ export const legalPages = [
     description: 'How Turkish with Aylin collects, uses and protects your personal information, and the rights you have under KVKK and the GDPR.',
     updated,
     intro: [
-      `This page explains what personal information I collect on turkishwithaylin.com, why I collect it and what you can do about it. I’m Aylin Mercan, a Turkish teacher based in Türkiye, and I’m responsible for your information (the “data controller”). You can reach me at ${email}.`,
+      `This page explains what personal information I collect on turkishwithaylin.com, why I collect it and what you can do about it. I’m Aylin Mercan, a Turkish teacher based in Turkey, and I’m responsible for your information (the “data controller”). You can reach me at ${email}.`,
     ],
     sections: [
       {
@@ -51,7 +51,7 @@ export const legalPages = [
       },
       {
         paragraphs: [
-          'Some of these companies store data outside your country, including outside Türkiye and the European Union. These transfers rely on legal safeguards such as the providers’ standard data protection contracts or, where needed, your explicit consent.',
+          'Some of these companies store data outside your country, including outside Turkey and the European Union. These transfers rely on legal safeguards such as the providers’ standard data protection contracts or, where needed, your explicit consent.',
         ],
       },
       {
@@ -79,7 +79,7 @@ export const legalPages = [
         heading: 'Your rights',
         paragraphs: [
           'You can ask me to show, correct or delete your information, to stop using it, or to send you a copy. You can also take back your consent at any time. Write to me and I’ll answer within 30 days.',
-          'These rights come from Türkiye’s data protection law (KVKK, Article 11) and, if you live in the EU or UK, from the GDPR. You can also complain to the Turkish Personal Data Protection Authority or to the authority in your country.',
+          'These rights come from Turkey’s data protection law (KVKK, Article 11) and, if you live in the EU or UK, from the GDPR. You can also complain to the Turkish Personal Data Protection Authority or to the authority in your country.',
         ],
       },
       {
@@ -147,7 +147,7 @@ export const legalPages = [
       {
         heading: 'Law',
         paragraphs: [
-          'These terms follow the laws of Türkiye. If you’re a consumer, you keep any rights your local law gives you.',
+          'These terms follow the laws of Turkey. If you’re a consumer, you keep any rights your local law gives you.',
         ],
       },
       {
@@ -210,13 +210,13 @@ export const legalPages = [
     description: 'The distance sales agreement for online Turkish lessons bought from Turkish with Aylin, under Turkish consumer law.',
     updated,
     intro: [
-      'This agreement applies when you buy online Turkish lessons from me without meeting in person. It follows Türkiye’s Consumer Protection Law No. 6502 and the Regulation on Distance Contracts.',
+      'This agreement applies when you buy online Turkish lessons from me without meeting in person. It follows Turkey’s Consumer Protection Law No. 6502 and the Regulation on Distance Contracts.',
     ],
     sections: [
       {
         heading: '1. Parties',
         list: [
-          `Service provider: Aylin Mercan (Turkish with Aylin), Türkiye. Email: ${email}. Full postal address: sent to you in writing before payment.`,
+          `Service provider: Aylin Mercan (Turkish with Aylin), Turkey. Email: ${email}. Full postal address: sent to you in writing before payment.`,
           'Student: the person who books and pays for the lessons, with the name, email and contact details given at booking.',
         ],
       },
@@ -249,7 +249,7 @@ export const legalPages = [
       {
         heading: '6. Complaints and disputes',
         paragraphs: [
-          'Please write to me first and I’ll do my best to solve the problem. If we can’t agree, consumers in Türkiye can apply to the Consumer Arbitration Committee or the Consumer Court, within the limits set each year by the Ministry of Trade. Consumers in other countries keep the rights their local law gives them.',
+          'Please write to me first and I’ll do my best to solve the problem. If we can’t agree, consumers in Turkey can apply to the Consumer Arbitration Committee or the Consumer Court, within the limits set each year by the Ministry of Trade. Consumers in other countries keep the rights their local law gives them.',
         ],
       },
       {

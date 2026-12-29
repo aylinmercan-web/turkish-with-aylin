@@ -1,4 +1,6 @@
+import { useState } from 'react'
 import portre from '../assets/portre.webp'
+import VideoModal from './VideoModal'
 
 const stats = [
   { value: '10+', label: 'Years Teaching' },
@@ -8,6 +10,8 @@ const stats = [
 ]
 
 export default function Header() {
+  const [showVideo, setShowVideo] = useState(false)
+
   return (
     <header className="relative overflow-hidden bg-hero flex items-center md:min-h-[78svh] bg-[radial-gradient(ellipse_at_top_left,rgba(255,255,255,0.08),transparent_60%)]">
       <div className="relative w-full max-w-6xl mx-auto px-6 py-12 md:py-14 flex flex-col-reverse md:flex-row md:items-center gap-12 md:gap-16">
@@ -33,13 +37,14 @@ export default function Header() {
             >
               Book a Lesson <span aria-hidden="true">→</span>
             </a>
-            <a
-              href="/about"
+            <button
+              type="button"
+              onClick={() => setShowVideo(true)}
               className="inline-flex items-center justify-center gap-2.5 rounded-lg border border-accent/70 px-6 py-3.5 text-base font-medium text-white hover:bg-white/10 transition-colors"
             >
               <svg viewBox="0 0 24 24" className="h-4 w-4 fill-accent" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" /></svg>
               Watch My Introduction
-            </a>
+            </button>
           </div>
 
           <dl style={{ animationDelay: '600ms' }} className="hero-up grid grid-cols-4 text-left border-t border-white/20 pt-6 max-w-2xl mx-auto md:mx-0">
@@ -57,6 +62,7 @@ export default function Header() {
         </div>
       </div>
       <img src={portre} alt="" aria-hidden="true" className="hero-portrait hidden md:block absolute right-[3%] bottom-0 h-[92%] w-auto" loading="eager" />
+      {showVideo && <VideoModal onClose={() => setShowVideo(false)} />}
     </header>
   )
 }

@@ -5,7 +5,7 @@ export const resourcePages = [
     title: 'Free Turkish PDF Guides | Turkish with Aylin',
     description:
       'Free Turkish PDF guides by a native Turkish teacher: survival Turkish for expats, business Turkish phrases and a free sample of the Turkish case book.',
-    teaser: 'Free PDFs for life in Türkiye, business Turkish and the Turkish cases.',
+    teaser: 'Free PDFs for life in Turkey, business Turkish and the Turkish cases.',
   },
   {
     path: '/practice',

@@ -58,7 +58,7 @@ export default function ExamPrepGroup({ showLink = false }) {
         <h3 className="font-serif text-2xl md:text-3xl font-medium mb-3">TYS &amp; TÖMER Exam Camp</h3>
         <p className="text-sm text-white/85 leading-relaxed mb-6">
           A 3-month intensive camp for students at B2 level or above who need a Turkish proficiency certificate to
-          study at a university or medical school, or do a master's in Türkiye. We focus on the exam format,
+          study at a university or medical school, or do a master's in Turkey. We focus on the exam format,
           strategies and lots of practice in reading, listening, writing and speaking.
         </p>
         {showLink && (

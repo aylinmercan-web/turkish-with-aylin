@@ -46,7 +46,7 @@ export default function Companies() {
             </p>
             <p>
               I have also taught academics affiliated with Princeton University, the University of California and
-              Boğaziçi University, as well as business executives and international professionals living in Türkiye and
+              Boğaziçi University, as well as business executives and international professionals living in Turkey and
               abroad.
             </p>
           </div>
