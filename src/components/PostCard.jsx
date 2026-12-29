@@ -13,11 +13,13 @@ export function PostMeta({ post, long = false }) {
   return (
     <div className="flex flex-wrap items-center gap-2 text-xs text-muted">
       <LevelBadge level={post.level} />
-      <span lang="tr" className="font-semibold text-brand">
-        {categoryOf(post)?.tr}
+      <span className="whitespace-nowrap">
+        <span lang="tr" className="font-semibold text-brand">
+          {categoryOf(post)?.tr}
+        </span>{' '}
+        · {categoryOf(post)?.en}
       </span>
-      <span>·</span>
-      <span>{long ? `${post.minutes} dk okuma` : `${post.minutes} dk`}</span>
+      <span className="whitespace-nowrap">· {long ? `${post.minutes} min read` : `${post.minutes} min`}</span>
       {long && (
         <>
           <span>·</span>
@@ -45,7 +47,7 @@ export default function PostCard({ post }) {
         {post.summaryTr}
       </p>
       <span lang="tr" className="mt-4 text-sm font-semibold text-brand group-hover:underline">
-        Oku →
+        Oku · Read →
       </span>
     </a>
   )

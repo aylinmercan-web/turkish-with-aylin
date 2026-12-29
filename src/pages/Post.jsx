@@ -177,7 +177,7 @@ export default function Post({ slug }) {
       <main className="px-6 py-10 md:py-14">
         <article className="max-w-2xl mx-auto">
           <a href="/blog" lang="tr" className="text-sm font-semibold text-brand hover:underline">
-            ← Tüm yazılar
+            ← Tüm yazılar · All posts
           </a>
 
           <div className="mt-6 mb-3">

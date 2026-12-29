@@ -1624,7 +1624,7 @@ export function categoryOf(post) {
   return categories.find((c) => c.id === post.category)
 }
 
-const months = ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara']
+const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
 
 export function formatDate(date) {
   const [y, m, d] = date.split('-').map(Number)

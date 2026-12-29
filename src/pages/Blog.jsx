@@ -20,7 +20,7 @@ export default function Blog() {
   const shown = active === 'all' ? sortedPosts : sortedPosts.filter((p) => p.category === active)
 
   const chip = (selected) =>
-    `rounded-full px-4 py-2 text-sm font-semibold transition-colors ${
+    `rounded-full px-4 py-1.5 text-sm font-semibold leading-tight transition-colors ${
       selected ? 'bg-primary text-white' : 'bg-card border border-line text-ink hover:border-primary'
     }`
 
@@ -40,12 +40,12 @@ export default function Blog() {
 
       <main className="px-6 py-12">
         <div lang="tr" className="max-w-4xl mx-auto flex flex-wrap justify-center gap-2 mb-10">
-          <button type="button" onClick={() => setActive('all')} className={chip(active === 'all')}>
-            Hepsi
-          </button>
-          {used.map((c) => (
-            <button key={c.id} type="button" title={c.en} onClick={() => setActive(c.id)} className={chip(active === c.id)}>
+          {[{ id: 'all', tr: 'Hepsi', en: 'All' }, ...used].map((c) => (
+            <button key={c.id} type="button" onClick={() => setActive(c.id)} className={chip(active === c.id)}>
               {c.tr}
+              <span lang="en" className={`block text-[11px] font-normal ${active === c.id ? 'text-white/75' : 'text-muted'}`}>
+                {c.en}
+              </span>
             </button>
           ))}
         </div>

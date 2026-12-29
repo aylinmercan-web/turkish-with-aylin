@@ -21,7 +21,7 @@ export default function BlogPreview() {
 
         <div className="text-center mt-8">
           <a href="/blog" lang="tr" className="text-sm font-semibold text-brand underline">
-            Tüm yazılar →
+            Tüm yazılar · All posts →
           </a>
         </div>
       </div>
