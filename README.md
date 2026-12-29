@@ -8,7 +8,7 @@ The website of my online Turkish teaching business: lesson booking, free learnin
 
 ## About the project
 
-I have been teaching Turkish since 2016, and online since 2020. I built this site to bring students to my own platform and give them free materials to keep learning between lessons. It is a live product with real users: students take the level test, book free trial lessons and contact me through its forms.
+I have been teaching since 2016, and teaching Turkish online since 2020. I built this site to bring students to my own platform and give them free materials to keep learning between lessons. It is a live product with real users: students take the level test, book free trial lessons and contact me through its forms.
 
 ## Features
 
@@ -38,7 +38,7 @@ I have been teaching Turkish since 2016, and online since 2020. I built this sit
 - **Content as data.** Blog posts, prices, testimonials, test questions and page texts live in `src/data`. Adding a blog post means adding one object to `posts.js`; the page, its meta tags and its sitemap entry are created automatically.
 - **Prerendering.** `prerender.js` renders every route to static HTML after the Vite build, so search engines see the full content of each page without running JavaScript.
 - **Lightweight routing.** Routes are resolved from the URL path in `App.jsx`, which keeps the bundle small for a site of this size.
-- **Small, reusable components.** For example, one `GuideCard` serves every free guide, and one `ResourcePage` serves all resource pages.
+- **Small, reusable components.** For example, one `GuideCard` serves every free guide, and one `SectionPage` builds every content page from a list of sections.
 
 ## Project structure
 

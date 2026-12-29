@@ -5,7 +5,7 @@ export const sectionPages = [
     path: '/about',
     title: 'About Aylin Mercan | Native Turkish Teacher | Turkish with Aylin',
     description:
-      'Meet Aylin Mercan, a qualified native Turkish teacher teaching since 2016. Interactive online lessons focused on speaking, and what her students say.',
+      'Meet Aylin Mercan, a qualified native Turkish teacher and communication coach. Interactive online lessons focused on speaking, and what her students say.',
   },
   {
     path: '/private-lessons',

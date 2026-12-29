@@ -18,7 +18,7 @@ export const pages = [
     path: '/',
     title: 'Turkish with Aylin | Online Turkish Lessons',
     description:
-      'Online Turkish lessons with Aylin Mercan, a qualified native teacher since 2016. Build confidence and fluency, and read Cat City İstanbul, an A1 Turkish reader.',
+      'Online Turkish lessons with Aylin Mercan, a qualified native Turkish teacher. Build confidence and fluency, and read Cat City İstanbul, an A1 Turkish reader.',
   },
   { path: '/blog', ...blogMeta },
   { path: '/membership', ...membershipMeta },

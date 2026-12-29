@@ -296,7 +296,7 @@ const posts = [
     summary: 'Is Turkish hard for English speakers? An honest answer from a Turkish teacher: what makes Turkish easier than you think, what really takes time, how long it takes and how to start.',
     blocks: [
       {
-        t: 'I have been teaching Turkish to learners from all over the world since 2016, and almost every new student asks me the same question in the first lesson: “Is Turkish hard?” My honest answer is: some parts are much easier than you think, and some parts really do take time. Here is what to expect.',
+        t: 'I have been teaching Turkish online to learners from all over the world since 2020, and almost every new student asks me the same question in the first lesson: “Is Turkish hard?” My honest answer is: some parts are much easier than you think, and some parts really do take time. Here is what to expect.',
       },
       { h2: 'What makes Turkish easier than you think' },
       {

@@ -36,8 +36,8 @@ export default function Companies() {
           <div className="space-y-4 text-ink text-lg leading-relaxed text-center">
             <p>
               I hold a master’s degree in Interpersonal Communication, with a thesis on cross-cultural communication. I
-              have been teaching Turkish since 2016, face to face at first and online since 2020. Since 2020 alone, I have
-              given over 6,000 online lessons, and I have taught more than 400 students of all ages and from a wide range
+              started teaching in 2016, teaching English and French at language schools and in private lessons, and
+              later moved on to teaching Turkish. Since 2020, I have given over 6,000 online Turkish lessons, and I have taught more than 400 students of all ages and from a wide range
               of professions, from all around the world.
             </p>
             <p>

@@ -35,9 +35,10 @@ export default function About() {
 
         <div className="space-y-4 text-ink leading-relaxed">
           <p>
-            I'm a qualified Turkish teacher with a Master's degree. I've been teaching Turkish since 2016, and online
-            since 2020, to students from all around the world. I grew up in İzmir and spent many of my adult years in
-            İstanbul.
+            I'm a qualified Turkish teacher and communication coach with a Master's degree in Interpersonal
+            Communication. I started teaching in 2016, teaching English and French at language schools, small tutoring
+            centres and in private lessons. Later I moved on to teaching Turkish, and I've been teaching it online since
+            2020. I still love what I do. I grew up in İzmir and spent many of my adult years in İstanbul.
           </p>
           <p>
             My lessons are interactive and focus on speaking, to build your <strong>confidence</strong> and{' '}
