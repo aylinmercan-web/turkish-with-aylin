@@ -5,11 +5,8 @@ import SoundFamiliar from '../components/SoundFamiliar'
 import GroupClasses from '../components/GroupClasses'
 import PrivateLessons from '../components/PrivateLessons'
 import Testimonials from '../components/Testimonials'
-import Book from '../components/Book'
 import BlogPreview from '../components/BlogPreview'
-import FreeGuides from '../components/FreeGuides'
-import WordOfTheDay from '../components/WordOfTheDay'
-import ConjugationPractice from '../components/ConjugationPractice'
+import ResourcesTeaser from '../components/ResourcesTeaser'
 import BookingSection from '../components/booking/BookingSection'
 
 export default function Home() {
@@ -27,10 +24,7 @@ export default function Home() {
       <Testimonials />
       <PrivateLessons />
       <GroupClasses />
-      <Book />
-      <FreeGuides />
-      <WordOfTheDay />
-      <ConjugationPractice />
+      <ResourcesTeaser />
       <BlogPreview />
       <BookingSection />
     </>

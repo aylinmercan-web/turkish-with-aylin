@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 
-export default function LessonsMenu({ label, items, active, buttonClass, onNavigate }) {
+export default function NavMenu({ label, items, active, buttonClass, onNavigate }) {
   const [open, setOpen] = useState(false)
   const ref = useRef(null)
 

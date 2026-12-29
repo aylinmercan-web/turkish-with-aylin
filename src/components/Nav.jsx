@@ -2,7 +2,8 @@ import { useEffect, useRef, useState } from 'react'
 import ThemeToggle from './ThemeToggle'
 import { currentPath } from '../utils/path'
 import Logo from './Logo'
-import LessonsMenu from './LessonsMenu'
+import NavMenu from './NavMenu'
+import { resourcePages } from '../data/resources'
 
 const lessonLinks = [
   { href: '/#lessons', label: 'Private Lessons' },
@@ -14,7 +15,7 @@ const lessonLinks = [
 const links = [
   { href: '/#about', label: 'About' },
   { href: '/#lessons', label: 'Lessons', children: lessonLinks },
-  { href: '/#book', label: 'Resources' },
+  { href: '/#resources', label: 'Resources', children: resourcePages.map((p) => ({ href: p.path, label: p.label })) },
   { href: '/blog', label: 'Blog' },
   { href: '/turkish-for-companies', label: 'For Companies' },
   { href: '/membership', label: 'Aylin+' },
@@ -47,7 +48,7 @@ export default function Nav() {
   }
 
   const linkStyle = (href) => {
-    const active = (href === '/blog' && path.startsWith('/blog')) || (href === '/membership' && path === '/membership') || (href === '/turkish-for-companies' && path === '/turkish-for-companies') || ((href === '/tys-tomer-exam' || href === '/turkish-for-kids') && path === href)
+    const active = href === '/blog' ? path.startsWith('/blog') : href === path
     if (href === '/#booking')
       return 'whitespace-nowrap rounded-full bg-accent px-4 py-1.5 text-sm font-semibold text-deep shadow-sm hover:bg-accent-light transition-colors'
     if (href === '/membership')
@@ -74,7 +75,7 @@ export default function Nav() {
         <div className="hidden lg:flex items-center gap-1.5">
           {links.map((l) =>
             l.children ? (
-              <LessonsMenu key={l.href} label={l.label} items={l.children} active={l.children.some((c) => c.href === path)} buttonClass={linkStyle(l.href)} onNavigate={handleClick} />
+              <NavMenu key={l.href} label={l.label} items={l.children} active={l.children.some((c) => c.href === path)} buttonClass={linkStyle(l.href)} onNavigate={handleClick} />
             ) : (
               <a key={l.href} href={l.href} onClick={(e) => handleClick(e, l.href)} className={linkStyle(l.href)}>
                 {l.label}

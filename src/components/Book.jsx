@@ -148,7 +148,7 @@ function CaseBook() {
           </div>
         )}
 
-        <a href="#guides" className="text-sm font-semibold text-brand underline underline-offset-4 hover:no-underline">
+        <a href="/free-guides#guide-case" className="text-sm font-semibold text-brand underline underline-offset-4 hover:no-underline">
           Not sure yet? Try 30 verbs free →
         </a>
       </div>
@@ -158,7 +158,7 @@ function CaseBook() {
 
 export default function Book() {
   return (
-    <section id="book" className="px-6 pt-8 pb-16 md:pt-8 md:pb-20 bg-cream">
+    <section id="book" className="px-6 py-16 md:py-20 bg-cream">
       <div className="max-w-4xl mx-auto">
         <div className="text-center mb-12">
           <h2 className="section-title mb-1">My Books</h2>

@@ -157,7 +157,7 @@ export default function CatCityAudio() {
             )}
             <p className="text-sm text-muted mt-8">
               <span lang="tr">Kitabın yok mu?</span>{' '}
-              <a href="/#book" className="text-brand font-semibold underline">Cat City İstanbul</a>
+              <a href="/books" className="text-brand font-semibold underline">Cat City İstanbul</a>
             </p>
           </form>
         )}

@@ -100,7 +100,7 @@ const posts = [
           title: 'Free PDF: Business Turkish for Professionals',
           text: '20 essential phrases for meetings, negotiations, project updates and emails, with dialogues and exercises.',
           button: 'Get it free',
-          link: '/#guide-business',
+          link: '/free-guides#guide-business',
         },
       },
       {
@@ -454,7 +454,7 @@ const posts = [
           title: 'Free PDF: Survival Turkish for Expats',
           text: '78 everyday phrases with short conversations and culture notes, ready to print or keep on your phone.',
           button: 'Get it free',
-          link: '/#guides',
+          link: '/free-guides',
         },
       },
       {

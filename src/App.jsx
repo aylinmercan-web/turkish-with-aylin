@@ -8,6 +8,8 @@ import LegalPage from './pages/LegalPage'
 import Companies from './pages/Companies'
 import ExamPrep from './pages/ExamPrep'
 import Kids from './pages/Kids'
+import ResourcePage from './pages/ResourcePage'
+import { resourcePage } from './data/resources'
 import { legalPageFor } from './data/legal'
 import Nav from './components/Nav'
 import Footer from './components/Footer'
@@ -24,6 +26,7 @@ function getPage() {
   if (path === '/turkish-for-companies') return <Companies />
   if (path === '/tys-tomer-exam') return <ExamPrep />
   if (path === '/turkish-for-kids') return <Kids />
+  if (resourcePage(path)) return <ResourcePage page={resourcePage(path)} />
   if (path === '/cat-city/dinle') return <CatCityAudio />
   if (legalPageFor(path)) return <LegalPage page={legalPageFor(path)} />
   if (path.startsWith('/blog/')) return <Post slug={path.split('/')[2]} />
