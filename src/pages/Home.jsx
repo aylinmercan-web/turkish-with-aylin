@@ -1,32 +1,45 @@
 import { useEffect } from 'react'
 import Header from '../components/Header'
-import About from '../components/About'
 import SoundFamiliar from '../components/SoundFamiliar'
-import GroupClasses from '../components/GroupClasses'
-import PrivateLessons from '../components/PrivateLessons'
+import AboutTeaser from '../components/AboutTeaser'
+import LessonsTeaser from '../components/LessonsTeaser'
 import Testimonials from '../components/Testimonials'
-import BlogPreview from '../components/BlogPreview'
 import ResourcesTeaser from '../components/ResourcesTeaser'
-import BookingSection from '../components/booking/BookingSection'
+import BlogPreview from '../components/BlogPreview'
+import BookCta from '../components/BookCta'
+
+const movedSections = {
+  '#about': '/about',
+  '#lessons': '/private-lessons',
+  '#groups': '/group-classes',
+  '#booking': '/book',
+  '#trial': '/book#trial',
+  '#guides': '/free-guides',
+  '#book': '/books',
+  '#conjugation': '/practice',
+  '#word-of-the-day': '/practice',
+  '#blog': '/blog',
+}
 
 export default function Home() {
   useEffect(() => {
-    if (window.location.hash) {
-      document.querySelector(window.location.hash)?.scrollIntoView()
-    }
+    const { hash, search } = window.location
+    const target = movedSections[hash]
+    if (!target) return
+    const [path, anchor] = target.split('#')
+    window.location.replace(`${path}${search}${anchor ? `#${anchor}` : ''}`)
   }, [])
 
   return (
     <>
       <Header />
       <SoundFamiliar />
-      <About />
+      <AboutTeaser />
+      <LessonsTeaser />
       <Testimonials />
-      <PrivateLessons />
-      <GroupClasses />
       <ResourcesTeaser />
       <BlogPreview />
-      <BookingSection />
+      <BookCta />
     </>
   )
 }

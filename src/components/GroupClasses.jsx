@@ -45,11 +45,6 @@ function whatsappLink(level, start) {
 }
 
 export default function GroupClasses() {
-  const toForm = (e) => {
-    e.preventDefault()
-    document.getElementById('booking')?.scrollIntoView({ behavior: 'smooth' })
-  }
-
   return (
     <section id="groups" className="px-6 py-16 md:py-20 bg-mint">
       <div className="max-w-4xl mx-auto">
@@ -97,7 +92,7 @@ export default function GroupClasses() {
 
         <p className="text-sm text-muted text-center mt-8">
           Prefer email?{' '}
-          <a href="#booking" onClick={toForm} className="text-brand font-semibold underline">
+          <a href="/book" className="text-brand font-semibold underline">
             Use the form
           </a>{' '}
           and choose "Group class".

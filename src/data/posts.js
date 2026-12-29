@@ -272,7 +272,7 @@ const posts = [
           title: 'TYS & TÖMER Exam Camp',
           text: 'Small group, 12 weeks, 4 hours a week. Join the waitlist to be the first to know.',
           button: 'Join the waitlist',
-          link: '/#groups',
+          link: '/group-classes',
         },
       },
       {

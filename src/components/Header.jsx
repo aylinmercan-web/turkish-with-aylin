@@ -7,11 +7,6 @@ const stats = [
   { value: '2', label: 'Published Books' },
 ]
 
-function scrollTo(e, href) {
-  e.preventDefault()
-  document.querySelector(href)?.scrollIntoView({ behavior: 'smooth' })
-}
-
 export default function Header() {
   return (
     <header className="relative overflow-hidden bg-hero flex items-center md:min-h-[78svh] bg-[radial-gradient(ellipse_at_top_left,rgba(255,255,255,0.08),transparent_60%)]">
@@ -33,15 +28,13 @@ export default function Header() {
 
           <div style={{ animationDelay: '450ms' }} className="hero-up flex flex-col sm:flex-row gap-3 justify-center md:justify-start mb-12">
             <a
-              href="#booking"
-              onClick={(e) => scrollTo(e, '#booking')}
+              href="/book"
               className="inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-6 py-3.5 text-base font-semibold text-deep shadow-lg hover:bg-accent-light transition-colors"
             >
               Book a Lesson <span aria-hidden="true">→</span>
             </a>
             <a
-              href="#about"
-              onClick={(e) => scrollTo(e, '#about')}
+              href="/about"
               className="inline-flex items-center justify-center gap-2.5 rounded-lg border border-accent/70 px-6 py-3.5 text-base font-medium text-white hover:bg-white/10 transition-colors"
             >
               <svg viewBox="0 0 24 24" className="h-4 w-4 fill-accent" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" /></svg>

@@ -30,7 +30,7 @@ export const options = [
     title: 'Private exam preparation',
     badge: '1-to-1',
     points: ['Planned around your exam date and weak skills', 'Flexible times', 'Start any time', 'From $25 per 60-minute lesson'],
-    href: '/#booking',
+    href: '/book',
     cta: 'Book a free trial',
   },
 ]

@@ -229,7 +229,7 @@ export default function ConjugationPractice() {
 
         <p className="text-center text-sm text-muted mt-6">
           Want to practise speaking, not just writing?{' '}
-          <a href="#booking" className="text-brand font-semibold underline">Book a lesson</a>
+          <a href="/book" className="text-brand font-semibold underline">Book a lesson</a>
         </p>
       </div>
     </section>

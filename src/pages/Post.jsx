@@ -250,7 +250,7 @@ export default function Post({ slug }) {
               Let’s talk about it in Turkish! In my lessons we read and discuss texts like this one, at your level.
             </p>
             <a
-              href="/#booking"
+              href="/book"
               className="inline-flex rounded-lg bg-white px-6 py-3 text-sm font-bold text-deep shadow-md hover:bg-gray-50"
             >
               Book a Free Trial

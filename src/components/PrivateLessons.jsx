@@ -1,6 +1,5 @@
 import { site } from '../config'
 import WhatsAppIcon from './WhatsAppIcon'
-import TrialBanner from './TrialBanner'
 import PrivatePrices from './PrivatePrices'
 
 const focuses = [
@@ -19,14 +18,8 @@ const features = [
 ]
 
 export default function PrivateLessons() {
-  const toForm = (e) => {
-    e.preventDefault()
-    document.getElementById('booking')?.scrollIntoView({ behavior: 'smooth' })
-  }
-
   return (
-    <section id="lessons" className="px-6 pb-16 md:pb-20">
-      <TrialBanner className="-mx-6 mb-16 md:mb-20" />
+    <section id="lessons" className="px-6 py-16 md:py-20">
       <div className="max-w-5xl mx-auto">
         <h2 className="section-title mb-2 text-center">1-to-1 Lessons</h2>
         <p className="text-muted mb-10 text-center max-w-xl mx-auto">
@@ -55,7 +48,7 @@ export default function PrivateLessons() {
 
           <div className="mt-6 md:mt-0 flex flex-col gap-3 md:w-56 flex-shrink-0">
             <PrivatePrices />
-            <a href="#booking" onClick={toForm} className="btn-primary">
+            <a href="/book" className="btn-primary">
               Book a 1-to-1 lesson
             </a>
             {site.whatsapp && (

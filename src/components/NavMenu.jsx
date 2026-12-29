@@ -39,9 +39,9 @@ export default function NavMenu({ label, items, active, buttonClass, onNavigate 
               <a
                 key={item.href}
                 href={item.href}
-                onClick={(e) => {
+                onClick={() => {
                   setOpen(false)
-                  onNavigate(e, item.href)
+                  onNavigate()
                 }}
                 className="block whitespace-nowrap rounded-lg px-3.5 py-2 text-sm font-medium text-ink hover:bg-soft hover:text-brand"
               >

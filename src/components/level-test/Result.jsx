@@ -14,7 +14,7 @@ export default function Result({ score, onRetake }) {
         You answered {score.total} of {questions.length} questions correctly.
       </p>
       <div className="flex flex-col sm:flex-row gap-3 justify-center">
-        <a href={`/?level=${level}#trial`} className="btn-primary px-7 py-3.5 text-base">
+        <a href={`/book?level=${level}#trial`} className="btn-primary px-7 py-3.5 text-base">
           Book your free trial lesson →
         </a>
         <button type="button" onClick={onRetake} className="rounded-lg border-2 border-line px-6 py-3 text-sm font-semibold text-ink hover:border-primary transition-colors">

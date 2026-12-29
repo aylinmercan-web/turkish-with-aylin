@@ -9,7 +9,7 @@ import { legalPages } from './data/legal'
 import { companiesMeta } from './data/companies'
 import { examMeta } from './data/examPrep'
 import { kidsMeta } from './data/kids'
-import { resourcePages } from './data/resources'
+import { sectionPages } from './data/pages'
 
 export const siteUrl = 'https://turkishwithaylin.com'
 
@@ -26,7 +26,7 @@ export const pages = [
   { path: '/turkish-for-companies', ...companiesMeta },
   { path: '/tys-tomer-exam', ...examMeta },
   { path: '/turkish-for-kids', ...kidsMeta },
-  ...resourcePages.filter((p) => p.title).map(({ path, title, description }) => ({ path, title, description })),
+  ...sectionPages.map(({ path, title, description }) => ({ path, title, description })),
   { path: '/cat-city/dinle', ...catCityAudioMeta, noindex: true },
   ...legalPages.map((p) => ({ path: p.path, title: `${p.title} | Turkish with Aylin`, description: p.description })),
   ...posts.map((p) => ({

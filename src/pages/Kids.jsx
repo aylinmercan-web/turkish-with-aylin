@@ -25,7 +25,7 @@ export default function Kids() {
               and lots of speaking.
             </p>
             <a
-              href="/#booking"
+              href="/book"
               className="inline-flex rounded-lg bg-accent px-6 py-3 font-bold text-deep shadow-md hover:bg-accent-light"
             >
               Book a Free Trial

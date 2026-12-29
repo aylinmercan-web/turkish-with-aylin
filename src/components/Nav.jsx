@@ -6,20 +6,20 @@ import NavMenu from './NavMenu'
 import { resourcePages } from '../data/resources'
 
 const lessonLinks = [
-  { href: '/#lessons', label: 'Private Lessons' },
-  { href: '/#groups', label: 'Group Classes' },
+  { href: '/private-lessons', label: 'Private Lessons' },
+  { href: '/group-classes', label: 'Group Classes' },
   { href: '/tys-tomer-exam', label: 'TYS & TÖMER Exam' },
   { href: '/turkish-for-kids', label: 'Kids' },
 ]
 
 const links = [
-  { href: '/#about', label: 'About' },
+  { href: '/about', label: 'About' },
   { href: '/#lessons', label: 'Lessons', children: lessonLinks },
   { href: '/#resources', label: 'Resources', children: resourcePages.map((p) => ({ href: p.path, label: p.label })) },
   { href: '/blog', label: 'Blog' },
   { href: '/turkish-for-companies', label: 'For Companies' },
   { href: '/membership', label: 'Aylin+' },
-  { href: '/#booking', label: 'Book a Lesson' },
+  { href: '/book', label: 'Book a Lesson' },
 ]
 
 const isHome = () => currentPath() === '/'
@@ -40,16 +40,11 @@ export default function Nav() {
   }, [])
   const path = currentPath()
 
-  const handleClick = (e, href) => {
-    setOpen(false)
-    if (!href.startsWith('/#') || !isHome()) return
-    e.preventDefault()
-    requestAnimationFrame(() => document.querySelector(href.slice(1))?.scrollIntoView({ behavior: 'smooth' }))
-  }
+  const closeMenu = () => setOpen(false)
 
   const linkStyle = (href) => {
     const active = href === '/blog' ? path.startsWith('/blog') : href === path
-    if (href === '/#booking')
+    if (href === '/book')
       return 'whitespace-nowrap rounded-full bg-accent px-4 py-1.5 text-sm font-semibold text-deep shadow-sm hover:bg-accent-light transition-colors'
     if (href === '/membership')
       return `whitespace-nowrap rounded-full border px-4 py-1.5 text-sm font-semibold transition-colors ${active ? 'border-accent border-2 bg-accent/15 text-accent' : 'border-accent/60 text-accent hover:bg-accent/10'}`
@@ -75,9 +70,9 @@ export default function Nav() {
         <div className="hidden lg:flex items-center gap-1.5">
           {links.map((l) =>
             l.children ? (
-              <NavMenu key={l.href} label={l.label} items={l.children} active={l.children.some((c) => c.href === path)} buttonClass={linkStyle(l.href)} onNavigate={handleClick} />
+              <NavMenu key={l.href} label={l.label} items={l.children} active={l.children.some((c) => c.href === path)} buttonClass={linkStyle(l.href)} onNavigate={closeMenu} />
             ) : (
-              <a key={l.href} href={l.href} onClick={(e) => handleClick(e, l.href)} className={linkStyle(l.href)}>
+              <a key={l.href} href={l.href} onClick={closeMenu} className={linkStyle(l.href)}>
                 {l.label}
               </a>
             ),
@@ -107,14 +102,14 @@ export default function Nav() {
                 <p className="mb-2 text-xs font-semibold uppercase tracking-[0.15em] text-accent">{l.label}</p>
                 <div className="flex flex-wrap gap-2 border-b border-white/15 pb-3">
                   {l.children.map((c) => (
-                    <a key={c.href} href={c.href} onClick={(e) => handleClick(e, c.href)} className={linkStyle(c.href)}>
+                    <a key={c.href} href={c.href} onClick={closeMenu} className={linkStyle(c.href)}>
                       {c.label}
                     </a>
                   ))}
                 </div>
               </div>
             ) : (
-              <a key={l.href} href={l.href} onClick={(e) => handleClick(e, l.href)} className={linkStyle(l.href)}>
+              <a key={l.href} href={l.href} onClick={closeMenu} className={linkStyle(l.href)}>
                 {l.label}
               </a>
             ),

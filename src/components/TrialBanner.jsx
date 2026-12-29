@@ -2,17 +2,15 @@ import { currentPath } from '../utils/path'
 import { requestTrialForm } from '../utils/trial'
 
 export default function TrialBanner({ className = '' }) {
-  const href = currentPath() === '/' ? '#trial' : '/#trial'
-
   const openTrial = (e) => {
-    if (currentPath() !== '/') return
+    if (currentPath() !== '/book') return
     e.preventDefault()
     requestTrialForm()
   }
 
   return (
     <a
-      href={href}
+      href="/book#trial"
       onClick={openTrial}
       className={`group block bg-accent text-deep hover:bg-accent-light transition-colors ${className}`}
     >

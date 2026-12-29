@@ -29,5 +29,3 @@ export const resourcePages = [
     teaser: 'Graded readers and a workbook on the Turkish cases.',
   },
 ]
-
-export const resourcePage = (path) => resourcePages.find((p) => p.path === path && p.title)
