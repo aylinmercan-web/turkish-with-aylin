@@ -16,7 +16,6 @@ const lessons = [
     title: 'Free trial lesson',
     duration: '25 min',
     text: "A free lesson to get to know each other. We'll talk about your goals, check your level and plan your lessons.",
-    price: 'Free',
     calLink: 'turkishwithaylin/free-trial-lesson',
   },
   { id: 'private30', label: 'Private lesson', title: 'Private lesson', duration: '30 min', price: `$${priceFor('30 min')}`, text: privateText, calLink: 'turkishwithaylin/private-lesson-30-min' },
@@ -37,7 +36,7 @@ function LessonTabs({ selected, onSelect }) {
         >
           <span className="block text-sm font-semibold">{l.label}</span>
           <span className={`block text-xs ${selected === l.id ? 'text-white/80' : 'text-muted'}`}>
-            {l.duration} · {l.price}
+            {[l.duration, l.price].filter(Boolean).join(' · ')}
           </span>
         </button>
       ))}

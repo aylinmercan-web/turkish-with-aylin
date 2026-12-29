@@ -1,6 +1,6 @@
 import { categoryOf, formatDate } from '../data/posts'
 
-export function LevelBadge({ level }) {
+function LevelBadge({ level }) {
   if (!level) return null
   return (
     <span className="rounded-md bg-primary/10 px-2 py-0.5 text-xs font-extrabold text-brand dark:bg-primary/40">
